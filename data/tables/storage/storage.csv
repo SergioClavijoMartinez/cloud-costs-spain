@@ -1,0 +1,19 @@
+cloud,place,usd_gb_month
+AWS,Spain,0.023
+AWS,Germany,0.0245
+AWS,France,0.024
+AWS,UK,0.024
+AWS,Ireland,0.023
+AWS,US East,0.023
+Azure,Spain,0.0184
+Azure,Germany,0.0196
+Azure,France,0.0192
+Azure,UK,0.0192
+Azure,Ireland,0.022
+Azure,US East,0.0208
+Google,Spain,0.023
+Google,Germany,0.023
+Google,France,0.023
+Google,UK,0.023
+Google,Belgium,0.02
+Google,US East,0.023

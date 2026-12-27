@@ -1,0 +1,30 @@
+Price per month = AVERAGE ( Prices[usd_hour] ) * 730
+
+Cheapest cloud price =
+MINX (
+    ALL ( Clouds[cloud] ),
+    CALCULATE ( [Price per month], REMOVEFILTERS ( Prices[machine] ) )
+)
+
+Extra over cheapest =
+VAR priceHere = [Price per month]
+RETURN IF ( NOT ISBLANK ( priceHere ), DIVIDE ( priceHere, [Cheapest cloud price] ) - 1 )
+
+Spain vs region =
+ROUND ( AVERAGEX (
+    Servers,
+    VAR priceHere = [Price per month]
+    VAR priceSpain = CALCULATE ( [Price per month], REMOVEFILTERS ( Regions ), Regions[region] = "Spain" )
+    RETURN IF ( NOT ISBLANK ( priceHere ), DIVIDE ( priceSpain, priceHere ) - 1 )
+), 2 )
+
+Saving with commitment =
+AVERAGEX (
+    Servers,
+    VAR priceSigned = [Price per month]
+    VAR priceFree = CALCULATE ( [Price per month], REMOVEFILTERS ( Commitments ), Commitments[commitment] = "No commitment" )
+    RETURN IF ( NOT ISBLANK ( priceSigned ), 1 - DIVIDE ( priceSigned, priceFree ) )
+)
+
+Minimum hours a week =
+IF ( NOT ISBLANK ( [Saving with commitment] ), 168 * ( 1 - [Saving with commitment] ) )

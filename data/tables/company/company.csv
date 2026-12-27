@@ -1,0 +1,5 @@
+workload,use_case,vcpu,servers,hours_needed
+Web and apps,General,4,10,730
+Databases,Memory,8,4,730
+Night processes,Compute,16,4,240
+Development and tests,General,4,12,220

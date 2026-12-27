@@ -1,0 +1,1576 @@
+use_case,chip,vcpu,memory_gb,cloud,place,machine,commitment,usd_hour
+Compute,Arm,2,4,AWS,France,c8g.large,1 year,0.06234
+Compute,Arm,2,4,AWS,France,c8g.large,3 years,0.04291
+Compute,Arm,2,4,AWS,France,c8g.large,No commitment,0.09444
+Compute,Arm,2,4,AWS,Germany,c8g.large,1 year,0.05979
+Compute,Arm,2,4,AWS,Germany,c8g.large,3 years,0.04114
+Compute,Arm,2,4,AWS,Germany,c8g.large,No commitment,0.0907
+Compute,Arm,2,4,AWS,Ireland,c8g.large,1 year,0.05646
+Compute,Arm,2,4,AWS,Ireland,c8g.large,3 years,0.03888
+Compute,Arm,2,4,AWS,Ireland,c8g.large,No commitment,0.08528
+Compute,Arm,2,4,AWS,Spain,c8g.large,1 year,0.05637
+Compute,Arm,2,4,AWS,Spain,c8g.large,3 years,0.03885
+Compute,Arm,2,4,AWS,Spain,c8g.large,No commitment,0.08526
+Compute,Arm,2,4,AWS,UK,c8g.large,1 year,0.06234
+Compute,Arm,2,4,AWS,UK,c8g.large,3 years,0.04292
+Compute,Arm,2,4,AWS,UK,c8g.large,No commitment,0.09444
+Compute,Arm,2,4,AWS,US East,c8g.large,1 year,0.05256
+Compute,Arm,2,4,AWS,US East,c8g.large,3 years,0.03505
+Compute,Arm,2,4,AWS,US East,c8g.large,No commitment,0.07976
+Compute,Arm,2,4,Azure,France,Standard_D2pls_v6,1 year,0.04280821917808219
+Compute,Arm,2,4,Azure,France,Standard_D2pls_v6,3 years,0.02758751902587519
+Compute,Arm,2,4,Azure,France,Standard_D2pls_v6,No commitment,0.0726
+Compute,Arm,2,4,Azure,Germany,Standard_D2pls_v6,1 year,0.043721461187214615
+Compute,Arm,2,4,Azure,Germany,Standard_D2pls_v6,3 years,0.02819634703196347
+Compute,Arm,2,4,Azure,Germany,Standard_D2pls_v6,No commitment,0.0742
+Compute,Arm,2,4,Azure,Ireland,Standard_D2pls_v6,1 year,0.04098173515981735
+Compute,Arm,2,4,Azure,Ireland,Standard_D2pls_v6,3 years,0.02636986301369863
+Compute,Arm,2,4,Azure,Ireland,Standard_D2pls_v6,No commitment,0.0694
+Compute,Arm,2,4,Azure,Spain,Standard_D2pls_v6,1 year,0.04098173515981735
+Compute,Arm,2,4,Azure,Spain,Standard_D2pls_v6,3 years,0.02636986301369863
+Compute,Arm,2,4,Azure,Spain,Standard_D2pls_v6,No commitment,0.0694
+Compute,Arm,2,4,Azure,UK,Standard_D2pls_v6,1 year,0.04223744292237443
+Compute,Arm,2,4,Azure,UK,Standard_D2pls_v6,3 years,0.027207001522070014
+Compute,Arm,2,4,Azure,UK,Standard_D2pls_v6,No commitment,0.0716
+Compute,Arm,2,4,Azure,US East,Standard_D2pls_v6,1 year,0.0365296803652968
+Compute,Arm,2,4,Azure,US East,Standard_D2pls_v6,3 years,0.023554033485540336
+Compute,Arm,2,4,Azure,US East,Standard_D2pls_v6,No commitment,0.062
+Compute,Arm,2,4,Google,Belgium,c4a-highcpu-2,1 year,0.05503298
+Compute,Arm,2,4,Google,Belgium,c4a-highcpu-2,3 years,0.03754752
+Compute,Arm,2,4,Google,Belgium,c4a-highcpu-2,No commitment,0.08341934
+Compute,Arm,2,4,Google,Germany,c4a-highcpu-2,1 year,0.058977999999999996
+Compute,Arm,2,4,Google,Germany,c4a-highcpu-2,3 years,0.040236
+Compute,Arm,2,4,Google,Germany,c4a-highcpu-2,No commitment,0.089398
+Compute,Arm,2,4,Google,Spain,c4a-highcpu-2,1 year,0.058977999999999996
+Compute,Arm,2,4,Google,Spain,c4a-highcpu-2,3 years,0.040236
+Compute,Arm,2,4,Google,Spain,c4a-highcpu-2,No commitment,0.089398
+Compute,Arm,2,4,Google,UK,c4a-highcpu-2,1 year,0.056976000000000006
+Compute,Arm,2,4,Google,UK,c4a-highcpu-2,3 years,0.038863999999999996
+Compute,Arm,2,4,Google,UK,c4a-highcpu-2,No commitment,0.086364
+Compute,Arm,2,4,Google,US East,c4a-highcpu-2,1 year,0.04998
+Compute,Arm,2,4,Google,US East,c4a-highcpu-2,3 years,0.0341
+Compute,Arm,2,4,Google,US East,c4a-highcpu-2,No commitment,0.07576
+Compute,Arm,4,8,AWS,France,c8g.xlarge,1 year,0.12467
+Compute,Arm,4,8,AWS,France,c8g.xlarge,3 years,0.08583
+Compute,Arm,4,8,AWS,France,c8g.xlarge,No commitment,0.18888
+Compute,Arm,4,8,AWS,Germany,c8g.xlarge,1 year,0.11958
+Compute,Arm,4,8,AWS,Germany,c8g.xlarge,3 years,0.08228
+Compute,Arm,4,8,AWS,Germany,c8g.xlarge,No commitment,0.1814
+Compute,Arm,4,8,AWS,Ireland,c8g.xlarge,1 year,0.11291
+Compute,Arm,4,8,AWS,Ireland,c8g.xlarge,3 years,0.07776
+Compute,Arm,4,8,AWS,Ireland,c8g.xlarge,No commitment,0.17056
+Compute,Arm,4,8,AWS,Spain,c8g.xlarge,1 year,0.11274
+Compute,Arm,4,8,AWS,Spain,c8g.xlarge,3 years,0.0777
+Compute,Arm,4,8,AWS,Spain,c8g.xlarge,No commitment,0.17052
+Compute,Arm,4,8,AWS,UK,c8g.xlarge,1 year,0.12469
+Compute,Arm,4,8,AWS,UK,c8g.xlarge,3 years,0.08584
+Compute,Arm,4,8,AWS,UK,c8g.xlarge,No commitment,0.18888
+Compute,Arm,4,8,AWS,US East,c8g.xlarge,1 year,0.10512
+Compute,Arm,4,8,AWS,US East,c8g.xlarge,3 years,0.0701
+Compute,Arm,4,8,AWS,US East,c8g.xlarge,No commitment,0.15952
+Compute,Arm,4,8,Azure,France,Standard_D4pls_v6,1 year,0.08561643835616438
+Compute,Arm,4,8,Azure,France,Standard_D4pls_v6,3 years,0.05517503805175038
+Compute,Arm,4,8,Azure,France,Standard_D4pls_v6,No commitment,0.145
+Compute,Arm,4,8,Azure,Germany,Standard_D4pls_v6,1 year,0.08755707762557077
+Compute,Arm,4,8,Azure,Germany,Standard_D4pls_v6,3 years,0.05639269406392694
+Compute,Arm,4,8,Azure,Germany,Standard_D4pls_v6,No commitment,0.148
+Compute,Arm,4,8,Azure,Ireland,Standard_D4pls_v6,1 year,0.08184931506849315
+Compute,Arm,4,8,Azure,Ireland,Standard_D4pls_v6,3 years,0.05273972602739726
+Compute,Arm,4,8,Azure,Ireland,Standard_D4pls_v6,No commitment,0.139
+Compute,Arm,4,8,Azure,Spain,Standard_D4pls_v6,1 year,0.08184931506849315
+Compute,Arm,4,8,Azure,Spain,Standard_D4pls_v6,3 years,0.05273972602739726
+Compute,Arm,4,8,Azure,Spain,Standard_D4pls_v6,No commitment,0.139
+Compute,Arm,4,8,Azure,UK,Standard_D4pls_v6,1 year,0.08447488584474885
+Compute,Arm,4,8,Azure,UK,Standard_D4pls_v6,3 years,0.05441400304414003
+Compute,Arm,4,8,Azure,UK,Standard_D4pls_v6,No commitment,0.143
+Compute,Arm,4,8,Azure,US East,Standard_D4pls_v6,1 year,0.07317351598173516
+Compute,Arm,4,8,Azure,US East,Standard_D4pls_v6,3 years,0.04710806697108067
+Compute,Arm,4,8,Azure,US East,Standard_D4pls_v6,No commitment,0.124
+Compute,Arm,4,8,Google,Belgium,c4a-highcpu-4,1 year,0.11006596
+Compute,Arm,4,8,Google,Belgium,c4a-highcpu-4,3 years,0.07509504
+Compute,Arm,4,8,Google,Belgium,c4a-highcpu-4,No commitment,0.16683868
+Compute,Arm,4,8,Google,Germany,c4a-highcpu-4,1 year,0.11795599999999999
+Compute,Arm,4,8,Google,Germany,c4a-highcpu-4,3 years,0.080472
+Compute,Arm,4,8,Google,Germany,c4a-highcpu-4,No commitment,0.178796
+Compute,Arm,4,8,Google,Spain,c4a-highcpu-4,1 year,0.11795599999999999
+Compute,Arm,4,8,Google,Spain,c4a-highcpu-4,3 years,0.080472
+Compute,Arm,4,8,Google,Spain,c4a-highcpu-4,No commitment,0.178796
+Compute,Arm,4,8,Google,UK,c4a-highcpu-4,1 year,0.11395200000000001
+Compute,Arm,4,8,Google,UK,c4a-highcpu-4,3 years,0.07772799999999999
+Compute,Arm,4,8,Google,UK,c4a-highcpu-4,No commitment,0.172728
+Compute,Arm,4,8,Google,US East,c4a-highcpu-4,1 year,0.09996
+Compute,Arm,4,8,Google,US East,c4a-highcpu-4,3 years,0.0682
+Compute,Arm,4,8,Google,US East,c4a-highcpu-4,No commitment,0.15152
+Compute,Arm,8,16,AWS,France,c8g.2xlarge,1 year,0.24935
+Compute,Arm,8,16,AWS,France,c8g.2xlarge,3 years,0.17165
+Compute,Arm,8,16,AWS,France,c8g.2xlarge,No commitment,0.37776
+Compute,Arm,8,16,AWS,Germany,c8g.2xlarge,1 year,0.23917
+Compute,Arm,8,16,AWS,Germany,c8g.2xlarge,3 years,0.16457
+Compute,Arm,8,16,AWS,Germany,c8g.2xlarge,No commitment,0.3628
+Compute,Arm,8,16,AWS,Ireland,c8g.2xlarge,1 year,0.22582
+Compute,Arm,8,16,AWS,Ireland,c8g.2xlarge,3 years,0.15552
+Compute,Arm,8,16,AWS,Ireland,c8g.2xlarge,No commitment,0.34112
+Compute,Arm,8,16,AWS,Spain,c8g.2xlarge,1 year,0.22548
+Compute,Arm,8,16,AWS,Spain,c8g.2xlarge,3 years,0.15541
+Compute,Arm,8,16,AWS,Spain,c8g.2xlarge,No commitment,0.34104
+Compute,Arm,8,16,AWS,UK,c8g.2xlarge,1 year,0.24938
+Compute,Arm,8,16,AWS,UK,c8g.2xlarge,3 years,0.17167
+Compute,Arm,8,16,AWS,UK,c8g.2xlarge,No commitment,0.37776
+Compute,Arm,8,16,AWS,US East,c8g.2xlarge,1 year,0.21024
+Compute,Arm,8,16,AWS,US East,c8g.2xlarge,3 years,0.1402
+Compute,Arm,8,16,AWS,US East,c8g.2xlarge,No commitment,0.31904
+Compute,Arm,8,16,Azure,France,Standard_D8pls_v6,1 year,0.17134703196347031
+Compute,Arm,8,16,Azure,France,Standard_D8pls_v6,3 years,0.11035007610350075
+Compute,Arm,8,16,Azure,France,Standard_D8pls_v6,No commitment,0.29
+Compute,Arm,8,16,Azure,Germany,Standard_D8pls_v6,1 year,0.17511415525114155
+Compute,Arm,8,16,Azure,Germany,Standard_D8pls_v6,3 years,0.11278538812785388
+Compute,Arm,8,16,Azure,Germany,Standard_D8pls_v6,No commitment,0.297
+Compute,Arm,8,16,Azure,Ireland,Standard_D8pls_v6,1 year,0.16381278538812785
+Compute,Arm,8,16,Azure,Ireland,Standard_D8pls_v6,3 years,0.10547945205479452
+Compute,Arm,8,16,Azure,Ireland,Standard_D8pls_v6,No commitment,0.278
+Compute,Arm,8,16,Azure,Spain,Standard_D8pls_v6,1 year,0.16381278538812785
+Compute,Arm,8,16,Azure,Spain,Standard_D8pls_v6,3 years,0.10547945205479452
+Compute,Arm,8,16,Azure,Spain,Standard_D8pls_v6,No commitment,0.278
+Compute,Arm,8,16,Azure,UK,Standard_D8pls_v6,1 year,0.1689497716894977
+Compute,Arm,8,16,Azure,UK,Standard_D8pls_v6,3 years,0.10882800608828005
+Compute,Arm,8,16,Azure,UK,Standard_D8pls_v6,No commitment,0.286
+Compute,Arm,8,16,Azure,US East,Standard_D8pls_v6,1 year,0.14634703196347032
+Compute,Arm,8,16,Azure,US East,Standard_D8pls_v6,3 years,0.09425418569254186
+Compute,Arm,8,16,Azure,US East,Standard_D8pls_v6,No commitment,0.248
+Compute,Arm,8,16,Google,Belgium,c4a-highcpu-8,1 year,0.22013192
+Compute,Arm,8,16,Google,Belgium,c4a-highcpu-8,3 years,0.15019008
+Compute,Arm,8,16,Google,Belgium,c4a-highcpu-8,No commitment,0.33367736
+Compute,Arm,8,16,Google,Germany,c4a-highcpu-8,1 year,0.23591199999999998
+Compute,Arm,8,16,Google,Germany,c4a-highcpu-8,3 years,0.160944
+Compute,Arm,8,16,Google,Germany,c4a-highcpu-8,No commitment,0.357592
+Compute,Arm,8,16,Google,Spain,c4a-highcpu-8,1 year,0.23591199999999998
+Compute,Arm,8,16,Google,Spain,c4a-highcpu-8,3 years,0.160944
+Compute,Arm,8,16,Google,Spain,c4a-highcpu-8,No commitment,0.357592
+Compute,Arm,8,16,Google,UK,c4a-highcpu-8,1 year,0.22790400000000002
+Compute,Arm,8,16,Google,UK,c4a-highcpu-8,3 years,0.15545599999999998
+Compute,Arm,8,16,Google,UK,c4a-highcpu-8,No commitment,0.345456
+Compute,Arm,8,16,Google,US East,c4a-highcpu-8,1 year,0.19992
+Compute,Arm,8,16,Google,US East,c4a-highcpu-8,3 years,0.1364
+Compute,Arm,8,16,Google,US East,c4a-highcpu-8,No commitment,0.30304
+Compute,Arm,16,32,AWS,France,c8g.4xlarge,1 year,0.4987
+Compute,Arm,16,32,AWS,France,c8g.4xlarge,3 years,0.34331
+Compute,Arm,16,32,AWS,France,c8g.4xlarge,No commitment,0.75552
+Compute,Arm,16,32,AWS,Germany,c8g.4xlarge,1 year,0.47833
+Compute,Arm,16,32,AWS,Germany,c8g.4xlarge,3 years,0.32913
+Compute,Arm,16,32,AWS,Germany,c8g.4xlarge,No commitment,0.7256
+Compute,Arm,16,32,AWS,Ireland,c8g.4xlarge,1 year,0.45165
+Compute,Arm,16,32,AWS,Ireland,c8g.4xlarge,3 years,0.31105
+Compute,Arm,16,32,AWS,Ireland,c8g.4xlarge,No commitment,0.68224
+Compute,Arm,16,32,AWS,Spain,c8g.4xlarge,1 year,0.45096
+Compute,Arm,16,32,AWS,Spain,c8g.4xlarge,3 years,0.31082
+Compute,Arm,16,32,AWS,Spain,c8g.4xlarge,No commitment,0.68208
+Compute,Arm,16,32,AWS,UK,c8g.4xlarge,1 year,0.49875
+Compute,Arm,16,32,AWS,UK,c8g.4xlarge,3 years,0.34335
+Compute,Arm,16,32,AWS,UK,c8g.4xlarge,No commitment,0.75552
+Compute,Arm,16,32,AWS,US East,c8g.4xlarge,1 year,0.42047
+Compute,Arm,16,32,AWS,US East,c8g.4xlarge,3 years,0.2804
+Compute,Arm,16,32,AWS,US East,c8g.4xlarge,No commitment,0.63808
+Compute,Arm,16,32,Azure,France,Standard_D16pls_v6,1 year,0.34269406392694063
+Compute,Arm,16,32,Azure,France,Standard_D16pls_v6,3 years,0.2207001522070015
+Compute,Arm,16,32,Azure,France,Standard_D16pls_v6,No commitment,0.581
+Compute,Arm,16,32,Azure,Germany,Standard_D16pls_v6,1 year,0.3502283105022831
+Compute,Arm,16,32,Azure,Germany,Standard_D16pls_v6,3 years,0.22557077625570776
+Compute,Arm,16,32,Azure,Germany,Standard_D16pls_v6,No commitment,0.594
+Compute,Arm,16,32,Azure,Ireland,Standard_D16pls_v6,1 year,0.32751141552511415
+Compute,Arm,16,32,Azure,Ireland,Standard_D16pls_v6,3 years,0.21095890410958903
+Compute,Arm,16,32,Azure,Ireland,Standard_D16pls_v6,No commitment,0.555
+Compute,Arm,16,32,Azure,Spain,Standard_D16pls_v6,1 year,0.32751141552511415
+Compute,Arm,16,32,Azure,Spain,Standard_D16pls_v6,3 years,0.21095890410958903
+Compute,Arm,16,32,Azure,Spain,Standard_D16pls_v6,No commitment,0.555
+Compute,Arm,16,32,Azure,UK,Standard_D16pls_v6,1 year,0.3378995433789954
+Compute,Arm,16,32,Azure,UK,Standard_D16pls_v6,3 years,0.2176560121765601
+Compute,Arm,16,32,Azure,UK,Standard_D16pls_v6,No commitment,0.573
+Compute,Arm,16,32,Azure,US East,Standard_D16pls_v6,1 year,0.29269406392694064
+Compute,Arm,16,32,Azure,US East,Standard_D16pls_v6,3 years,0.1884703196347032
+Compute,Arm,16,32,Azure,US East,Standard_D16pls_v6,No commitment,0.496
+Compute,Arm,16,32,Google,Belgium,c4a-highcpu-16,1 year,0.44026384
+Compute,Arm,16,32,Google,Belgium,c4a-highcpu-16,3 years,0.30038016
+Compute,Arm,16,32,Google,Belgium,c4a-highcpu-16,No commitment,0.66735472
+Compute,Arm,16,32,Google,Germany,c4a-highcpu-16,1 year,0.47182399999999997
+Compute,Arm,16,32,Google,Germany,c4a-highcpu-16,3 years,0.321888
+Compute,Arm,16,32,Google,Germany,c4a-highcpu-16,No commitment,0.715184
+Compute,Arm,16,32,Google,Spain,c4a-highcpu-16,1 year,0.47182399999999997
+Compute,Arm,16,32,Google,Spain,c4a-highcpu-16,3 years,0.321888
+Compute,Arm,16,32,Google,Spain,c4a-highcpu-16,No commitment,0.715184
+Compute,Arm,16,32,Google,UK,c4a-highcpu-16,1 year,0.45580800000000005
+Compute,Arm,16,32,Google,UK,c4a-highcpu-16,3 years,0.31091199999999997
+Compute,Arm,16,32,Google,UK,c4a-highcpu-16,No commitment,0.690912
+Compute,Arm,16,32,Google,US East,c4a-highcpu-16,1 year,0.39984
+Compute,Arm,16,32,Google,US East,c4a-highcpu-16,3 years,0.2728
+Compute,Arm,16,32,Google,US East,c4a-highcpu-16,No commitment,0.60608
+Compute,Arm,32,64,AWS,France,c8g.8xlarge,1 year,0.9974
+Compute,Arm,32,64,AWS,France,c8g.8xlarge,3 years,0.68662
+Compute,Arm,32,64,AWS,France,c8g.8xlarge,No commitment,1.51104
+Compute,Arm,32,64,AWS,Germany,c8g.8xlarge,1 year,0.95667
+Compute,Arm,32,64,AWS,Germany,c8g.8xlarge,3 years,0.65826
+Compute,Arm,32,64,AWS,Germany,c8g.8xlarge,No commitment,1.4512
+Compute,Arm,32,64,AWS,Ireland,c8g.8xlarge,1 year,0.90329
+Compute,Arm,32,64,AWS,Ireland,c8g.8xlarge,3 years,0.62209
+Compute,Arm,32,64,AWS,Ireland,c8g.8xlarge,No commitment,1.36448
+Compute,Arm,32,64,AWS,Spain,c8g.8xlarge,1 year,0.90193
+Compute,Arm,32,64,AWS,Spain,c8g.8xlarge,3 years,0.62163
+Compute,Arm,32,64,AWS,Spain,c8g.8xlarge,No commitment,1.36416
+Compute,Arm,32,64,AWS,UK,c8g.8xlarge,1 year,0.99751
+Compute,Arm,32,64,AWS,UK,c8g.8xlarge,3 years,0.6867
+Compute,Arm,32,64,AWS,UK,c8g.8xlarge,No commitment,1.51104
+Compute,Arm,32,64,AWS,US East,c8g.8xlarge,1 year,0.84095
+Compute,Arm,32,64,AWS,US East,c8g.8xlarge,3 years,0.56081
+Compute,Arm,32,64,AWS,US East,c8g.8xlarge,No commitment,1.27616
+Compute,Arm,32,64,Azure,France,Standard_D32pls_v6,1 year,0.6853881278538813
+Compute,Arm,32,64,Azure,France,Standard_D32pls_v6,3 years,0.441400304414003
+Compute,Arm,32,64,Azure,France,Standard_D32pls_v6,No commitment,1.162
+Compute,Arm,32,64,Azure,Germany,Standard_D32pls_v6,1 year,0.7004566210045662
+Compute,Arm,32,64,Azure,Germany,Standard_D32pls_v6,3 years,0.4511415525114155
+Compute,Arm,32,64,Azure,Germany,Standard_D32pls_v6,No commitment,1.187
+Compute,Arm,32,64,Azure,Ireland,Standard_D32pls_v6,1 year,0.6551369863013699
+Compute,Arm,32,64,Azure,Ireland,Standard_D32pls_v6,3 years,0.4219558599695586
+Compute,Arm,32,64,Azure,Ireland,Standard_D32pls_v6,No commitment,1.11
+Compute,Arm,32,64,Azure,Spain,Standard_D32pls_v6,1 year,0.6551369863013699
+Compute,Arm,32,64,Azure,Spain,Standard_D32pls_v6,3 years,0.4219558599695586
+Compute,Arm,32,64,Azure,Spain,Standard_D32pls_v6,No commitment,1.11
+Compute,Arm,32,64,Azure,UK,Standard_D32pls_v6,1 year,0.6759132420091324
+Compute,Arm,32,64,Azure,UK,Standard_D32pls_v6,3 years,0.4353120243531202
+Compute,Arm,32,64,Azure,UK,Standard_D32pls_v6,No commitment,1.146
+Compute,Arm,32,64,Azure,US East,Standard_D32pls_v6,1 year,0.5852739726027397
+Compute,Arm,32,64,Azure,US East,Standard_D32pls_v6,3 years,0.3769786910197869
+Compute,Arm,32,64,Azure,US East,Standard_D32pls_v6,No commitment,0.992
+Compute,Arm,32,64,Google,Belgium,c4a-highcpu-32,1 year,0.88052768
+Compute,Arm,32,64,Google,Belgium,c4a-highcpu-32,3 years,0.60076032
+Compute,Arm,32,64,Google,Belgium,c4a-highcpu-32,No commitment,1.33470944
+Compute,Arm,32,64,Google,Germany,c4a-highcpu-32,1 year,0.9436479999999999
+Compute,Arm,32,64,Google,Germany,c4a-highcpu-32,3 years,0.643776
+Compute,Arm,32,64,Google,Germany,c4a-highcpu-32,No commitment,1.430368
+Compute,Arm,32,64,Google,Spain,c4a-highcpu-32,1 year,0.9436479999999999
+Compute,Arm,32,64,Google,Spain,c4a-highcpu-32,3 years,0.643776
+Compute,Arm,32,64,Google,Spain,c4a-highcpu-32,No commitment,1.430368
+Compute,Arm,32,64,Google,UK,c4a-highcpu-32,1 year,0.9116160000000001
+Compute,Arm,32,64,Google,UK,c4a-highcpu-32,3 years,0.6218239999999999
+Compute,Arm,32,64,Google,UK,c4a-highcpu-32,No commitment,1.381824
+Compute,Arm,32,64,Google,US East,c4a-highcpu-32,1 year,0.79968
+Compute,Arm,32,64,Google,US East,c4a-highcpu-32,3 years,0.5456
+Compute,Arm,32,64,Google,US East,c4a-highcpu-32,No commitment,1.21216
+Compute,Intel,2,4,AWS,France,c7i.large,1 year,0.07001
+Compute,Intel,2,4,AWS,France,c7i.large,3 years,0.04819
+Compute,Intel,2,4,AWS,France,c7i.large,No commitment,0.10605
+Compute,Intel,2,4,AWS,Germany,c7i.large,1 year,0.06714
+Compute,Intel,2,4,AWS,Germany,c7i.large,3 years,0.0462
+Compute,Intel,2,4,AWS,Germany,c7i.large,No commitment,0.10185
+Compute,Intel,2,4,AWS,Ireland,c7i.large,1 year,0.06339
+Compute,Intel,2,4,AWS,Ireland,c7i.large,3 years,0.04366
+Compute,Intel,2,4,AWS,Ireland,c7i.large,No commitment,0.09576
+Compute,Intel,2,4,AWS,Spain,c7i.large,1 year,0.06342
+Compute,Intel,2,4,AWS,Spain,c7i.large,3 years,0.04369
+Compute,Intel,2,4,AWS,Spain,c7i.large,No commitment,0.09575
+Compute,Intel,2,4,AWS,UK,c7i.large,1 year,0.07001
+Compute,Intel,2,4,AWS,UK,c7i.large,3 years,0.04819
+Compute,Intel,2,4,AWS,UK,c7i.large,No commitment,0.10605
+Compute,Intel,2,4,AWS,US East,c7i.large,1 year,0.05904
+Compute,Intel,2,4,AWS,US East,c7i.large,3 years,0.03929
+Compute,Intel,2,4,AWS,US East,c7i.large,No commitment,0.08925
+Compute,Intel,2,4,Azure,France,Standard_D2ls_v6,1 year,0.06575342465753424
+Compute,Intel,2,4,Azure,France,Standard_D2ls_v6,3 years,0.04136225266362253
+Compute,Intel,2,4,Azure,France,Standard_D2ls_v6,No commitment,0.106
+Compute,Intel,2,4,Azure,Germany,Standard_D2ls_v6,1 year,0.06312785388127853
+Compute,Intel,2,4,Azure,Germany,Standard_D2ls_v6,3 years,0.03972602739726028
+Compute,Intel,2,4,Azure,Germany,Standard_D2ls_v6,No commitment,0.102
+Compute,Intel,2,4,Azure,Ireland,Standard_D2ls_v6,1 year,0.0593607305936073
+Compute,Intel,2,4,Azure,Ireland,Standard_D2ls_v6,3 years,0.03732876712328767
+Compute,Intel,2,4,Azure,Ireland,Standard_D2ls_v6,No commitment,0.0958
+Compute,Intel,2,4,Azure,Spain,Standard_D2ls_v6,1 year,0.06244292237442922
+Compute,Intel,2,4,Azure,Spain,Standard_D2ls_v6,3 years,0.03930745814307458
+Compute,Intel,2,4,Azure,Spain,Standard_D2ls_v6,No commitment,0.101
+Compute,Intel,2,4,Azure,UK,Standard_D2ls_v6,1 year,0.06575342465753424
+Compute,Intel,2,4,Azure,UK,Standard_D2ls_v6,3 years,0.04136225266362253
+Compute,Intel,2,4,Azure,UK,Standard_D2ls_v6,No commitment,0.106
+Compute,Intel,2,4,Azure,US East,Standard_D2ls_v6,1 year,0.055365296803652965
+Compute,Intel,2,4,Azure,US East,Standard_D2ls_v6,3 years,0.034817351598173514
+Compute,Intel,2,4,Azure,US East,Standard_D2ls_v6,No commitment,0.0893
+Compute,Intel,2,4,Google,Belgium,n4-highcpu-2,1 year,0.053095052
+Compute,Intel,2,4,Google,Belgium,n4-highcpu-2,3 years,0.037926287999999996
+Compute,Intel,2,4,Google,Belgium,n4-highcpu-2,No commitment,0.084278196
+Compute,Intel,2,4,Google,France,n4-highcpu-2,1 year,0.0559352
+Compute,Intel,2,4,Google,France,n4-highcpu-2,3 years,0.03995504
+Compute,Intel,2,4,Google,France,n4-highcpu-2,No commitment,0.0887864
+Compute,Intel,2,4,Google,Germany,n4-highcpu-2,1 year,0.056899599999999995
+Compute,Intel,2,4,Google,Germany,n4-highcpu-2,3 years,0.04064392
+Compute,Intel,2,4,Google,Germany,n4-highcpu-2,No commitment,0.0903172
+Compute,Intel,2,4,Google,Spain,n4-highcpu-2,1 year,0.056899599999999995
+Compute,Intel,2,4,Google,Spain,n4-highcpu-2,3 years,0.04064392
+Compute,Intel,2,4,Google,Spain,n4-highcpu-2,No commitment,0.0903172
+Compute,Intel,2,4,Google,UK,n4-highcpu-2,1 year,0.0549708
+Compute,Intel,2,4,Google,UK,n4-highcpu-2,3 years,0.03926616
+Compute,Intel,2,4,Google,UK,n4-highcpu-2,No commitment,0.0872556
+Compute,Intel,2,4,Google,US East,n4-highcpu-2,1 year,0.04822
+Compute,Intel,2,4,Google,US East,n4-highcpu-2,3 years,0.034444
+Compute,Intel,2,4,Google,US East,n4-highcpu-2,No commitment,0.07654
+Compute,Intel,4,8,AWS,France,c7i.xlarge,1 year,0.14002
+Compute,Intel,4,8,AWS,France,c7i.xlarge,3 years,0.09639
+Compute,Intel,4,8,AWS,France,c7i.xlarge,No commitment,0.2121
+Compute,Intel,4,8,AWS,Germany,c7i.xlarge,1 year,0.13429
+Compute,Intel,4,8,AWS,Germany,c7i.xlarge,3 years,0.0924
+Compute,Intel,4,8,AWS,Germany,c7i.xlarge,No commitment,0.2037
+Compute,Intel,4,8,AWS,Ireland,c7i.xlarge,1 year,0.12679
+Compute,Intel,4,8,AWS,Ireland,c7i.xlarge,3 years,0.08732
+Compute,Intel,4,8,AWS,Ireland,c7i.xlarge,No commitment,0.19152
+Compute,Intel,4,8,AWS,Spain,c7i.xlarge,1 year,0.12684
+Compute,Intel,4,8,AWS,Spain,c7i.xlarge,3 years,0.08737
+Compute,Intel,4,8,AWS,Spain,c7i.xlarge,No commitment,0.1915
+Compute,Intel,4,8,AWS,UK,c7i.xlarge,1 year,0.14002
+Compute,Intel,4,8,AWS,UK,c7i.xlarge,3 years,0.09639
+Compute,Intel,4,8,AWS,UK,c7i.xlarge,No commitment,0.2121
+Compute,Intel,4,8,AWS,US East,c7i.xlarge,1 year,0.11808
+Compute,Intel,4,8,AWS,US East,c7i.xlarge,3 years,0.07859
+Compute,Intel,4,8,AWS,US East,c7i.xlarge,No commitment,0.1785
+Compute,Intel,4,8,Azure,France,Standard_D4ls_v6,1 year,0.13150684931506848
+Compute,Intel,4,8,Azure,France,Standard_D4ls_v6,3 years,0.08272450532724505
+Compute,Intel,4,8,Azure,France,Standard_D4ls_v6,No commitment,0.212
+Compute,Intel,4,8,Azure,Germany,Standard_D4ls_v6,1 year,0.12625570776255707
+Compute,Intel,4,8,Azure,Germany,Standard_D4ls_v6,3 years,0.07945205479452055
+Compute,Intel,4,8,Azure,Germany,Standard_D4ls_v6,No commitment,0.204
+Compute,Intel,4,8,Azure,Ireland,Standard_D4ls_v6,1 year,0.1187214611872146
+Compute,Intel,4,8,Azure,Ireland,Standard_D4ls_v6,3 years,0.07469558599695586
+Compute,Intel,4,8,Azure,Ireland,Standard_D4ls_v6,No commitment,0.192
+Compute,Intel,4,8,Azure,Spain,Standard_D4ls_v6,1 year,0.125
+Compute,Intel,4,8,Azure,Spain,Standard_D4ls_v6,3 years,0.07861491628614917
+Compute,Intel,4,8,Azure,Spain,Standard_D4ls_v6,No commitment,0.202
+Compute,Intel,4,8,Azure,UK,Standard_D4ls_v6,1 year,0.13150684931506848
+Compute,Intel,4,8,Azure,UK,Standard_D4ls_v6,3 years,0.08272450532724505
+Compute,Intel,4,8,Azure,UK,Standard_D4ls_v6,No commitment,0.212
+Compute,Intel,4,8,Azure,US East,Standard_D4ls_v6,1 year,0.11073059360730593
+Compute,Intel,4,8,Azure,US East,Standard_D4ls_v6,3 years,0.06963470319634703
+Compute,Intel,4,8,Azure,US East,Standard_D4ls_v6,No commitment,0.179
+Compute,Intel,4,8,Google,Belgium,n4-highcpu-4,1 year,0.106190104
+Compute,Intel,4,8,Google,Belgium,n4-highcpu-4,3 years,0.07585257599999999
+Compute,Intel,4,8,Google,Belgium,n4-highcpu-4,No commitment,0.168556392
+Compute,Intel,4,8,Google,France,n4-highcpu-4,1 year,0.1118704
+Compute,Intel,4,8,Google,France,n4-highcpu-4,3 years,0.07991008
+Compute,Intel,4,8,Google,France,n4-highcpu-4,No commitment,0.1775728
+Compute,Intel,4,8,Google,Germany,n4-highcpu-4,1 year,0.11379919999999999
+Compute,Intel,4,8,Google,Germany,n4-highcpu-4,3 years,0.08128784
+Compute,Intel,4,8,Google,Germany,n4-highcpu-4,No commitment,0.1806344
+Compute,Intel,4,8,Google,Spain,n4-highcpu-4,1 year,0.11379919999999999
+Compute,Intel,4,8,Google,Spain,n4-highcpu-4,3 years,0.08128784
+Compute,Intel,4,8,Google,Spain,n4-highcpu-4,No commitment,0.1806344
+Compute,Intel,4,8,Google,UK,n4-highcpu-4,1 year,0.1099416
+Compute,Intel,4,8,Google,UK,n4-highcpu-4,3 years,0.07853232
+Compute,Intel,4,8,Google,UK,n4-highcpu-4,No commitment,0.1745112
+Compute,Intel,4,8,Google,US East,n4-highcpu-4,1 year,0.09644
+Compute,Intel,4,8,Google,US East,n4-highcpu-4,3 years,0.068888
+Compute,Intel,4,8,Google,US East,n4-highcpu-4,No commitment,0.15308
+Compute,Intel,8,16,AWS,France,c7i.2xlarge,1 year,0.28003
+Compute,Intel,8,16,AWS,France,c7i.2xlarge,3 years,0.19278
+Compute,Intel,8,16,AWS,France,c7i.2xlarge,No commitment,0.4242
+Compute,Intel,8,16,AWS,Germany,c7i.2xlarge,1 year,0.26857
+Compute,Intel,8,16,AWS,Germany,c7i.2xlarge,3 years,0.1848
+Compute,Intel,8,16,AWS,Germany,c7i.2xlarge,No commitment,0.4074
+Compute,Intel,8,16,AWS,Ireland,c7i.2xlarge,1 year,0.25357
+Compute,Intel,8,16,AWS,Ireland,c7i.2xlarge,3 years,0.17464
+Compute,Intel,8,16,AWS,Ireland,c7i.2xlarge,No commitment,0.38304
+Compute,Intel,8,16,AWS,Spain,c7i.2xlarge,1 year,0.25368
+Compute,Intel,8,16,AWS,Spain,c7i.2xlarge,3 years,0.17474
+Compute,Intel,8,16,AWS,Spain,c7i.2xlarge,No commitment,0.383
+Compute,Intel,8,16,AWS,UK,c7i.2xlarge,1 year,0.28003
+Compute,Intel,8,16,AWS,UK,c7i.2xlarge,3 years,0.19278
+Compute,Intel,8,16,AWS,UK,c7i.2xlarge,No commitment,0.4242
+Compute,Intel,8,16,AWS,US East,c7i.2xlarge,1 year,0.23616
+Compute,Intel,8,16,AWS,US East,c7i.2xlarge,3 years,0.15717
+Compute,Intel,8,16,AWS,US East,c7i.2xlarge,No commitment,0.357
+Compute,Intel,8,16,Azure,France,Standard_D8ls_v6,1 year,0.26301369863013696
+Compute,Intel,8,16,Azure,France,Standard_D8ls_v6,3 years,0.1654490106544901
+Compute,Intel,8,16,Azure,France,Standard_D8ls_v6,No commitment,0.424
+Compute,Intel,8,16,Azure,Germany,Standard_D8ls_v6,1 year,0.2526255707762557
+Compute,Intel,8,16,Azure,Germany,Standard_D8ls_v6,3 years,0.1589041095890411
+Compute,Intel,8,16,Azure,Germany,Standard_D8ls_v6,No commitment,0.407
+Compute,Intel,8,16,Azure,Ireland,Standard_D8ls_v6,1 year,0.2374429223744292
+Compute,Intel,8,16,Azure,Ireland,Standard_D8ls_v6,3 years,0.14939117199391172
+Compute,Intel,8,16,Azure,Ireland,Standard_D8ls_v6,No commitment,0.383
+Compute,Intel,8,16,Azure,Spain,Standard_D8ls_v6,1 year,0.25
+Compute,Intel,8,16,Azure,Spain,Standard_D8ls_v6,3 years,0.15722983257229833
+Compute,Intel,8,16,Azure,Spain,Standard_D8ls_v6,No commitment,0.403
+Compute,Intel,8,16,Azure,UK,Standard_D8ls_v6,1 year,0.26301369863013696
+Compute,Intel,8,16,Azure,UK,Standard_D8ls_v6,3 years,0.1654490106544901
+Compute,Intel,8,16,Azure,UK,Standard_D8ls_v6,No commitment,0.424
+Compute,Intel,8,16,Azure,US East,Standard_D8ls_v6,1 year,0.22134703196347033
+Compute,Intel,8,16,Azure,US East,Standard_D8ls_v6,3 years,0.13923135464231354
+Compute,Intel,8,16,Azure,US East,Standard_D8ls_v6,No commitment,0.357
+Compute,Intel,8,16,Google,Belgium,n4-highcpu-8,1 year,0.212380208
+Compute,Intel,8,16,Google,Belgium,n4-highcpu-8,3 years,0.15170515199999998
+Compute,Intel,8,16,Google,Belgium,n4-highcpu-8,No commitment,0.337112784
+Compute,Intel,8,16,Google,France,n4-highcpu-8,1 year,0.2237408
+Compute,Intel,8,16,Google,France,n4-highcpu-8,3 years,0.15982016
+Compute,Intel,8,16,Google,France,n4-highcpu-8,No commitment,0.3551456
+Compute,Intel,8,16,Google,Germany,n4-highcpu-8,1 year,0.22759839999999998
+Compute,Intel,8,16,Google,Germany,n4-highcpu-8,3 years,0.16257568
+Compute,Intel,8,16,Google,Germany,n4-highcpu-8,No commitment,0.3612688
+Compute,Intel,8,16,Google,Spain,n4-highcpu-8,1 year,0.22759839999999998
+Compute,Intel,8,16,Google,Spain,n4-highcpu-8,3 years,0.16257568
+Compute,Intel,8,16,Google,Spain,n4-highcpu-8,No commitment,0.3612688
+Compute,Intel,8,16,Google,UK,n4-highcpu-8,1 year,0.2198832
+Compute,Intel,8,16,Google,UK,n4-highcpu-8,3 years,0.15706464
+Compute,Intel,8,16,Google,UK,n4-highcpu-8,No commitment,0.3490224
+Compute,Intel,8,16,Google,US East,n4-highcpu-8,1 year,0.19288
+Compute,Intel,8,16,Google,US East,n4-highcpu-8,3 years,0.137776
+Compute,Intel,8,16,Google,US East,n4-highcpu-8,No commitment,0.30616
+Compute,Intel,16,32,AWS,France,c7i.4xlarge,1 year,0.56007
+Compute,Intel,16,32,AWS,France,c7i.4xlarge,3 years,0.38556
+Compute,Intel,16,32,AWS,France,c7i.4xlarge,No commitment,0.8484
+Compute,Intel,16,32,AWS,Germany,c7i.4xlarge,1 year,0.53714
+Compute,Intel,16,32,AWS,Germany,c7i.4xlarge,3 years,0.36959
+Compute,Intel,16,32,AWS,Germany,c7i.4xlarge,No commitment,0.8148
+Compute,Intel,16,32,AWS,Ireland,c7i.4xlarge,1 year,0.50715
+Compute,Intel,16,32,AWS,Ireland,c7i.4xlarge,3 years,0.34927
+Compute,Intel,16,32,AWS,Ireland,c7i.4xlarge,No commitment,0.76608
+Compute,Intel,16,32,AWS,Spain,c7i.4xlarge,1 year,0.50735
+Compute,Intel,16,32,AWS,Spain,c7i.4xlarge,3 years,0.34948
+Compute,Intel,16,32,AWS,Spain,c7i.4xlarge,No commitment,0.766
+Compute,Intel,16,32,AWS,UK,c7i.4xlarge,1 year,0.56007
+Compute,Intel,16,32,AWS,UK,c7i.4xlarge,3 years,0.38556
+Compute,Intel,16,32,AWS,UK,c7i.4xlarge,No commitment,0.8484
+Compute,Intel,16,32,AWS,US East,c7i.4xlarge,1 year,0.47231
+Compute,Intel,16,32,AWS,US East,c7i.4xlarge,3 years,0.31435
+Compute,Intel,16,32,AWS,US East,c7i.4xlarge,No commitment,0.714
+Compute,Intel,16,32,Azure,France,Standard_D16ls_v6,1 year,0.5260273972602739
+Compute,Intel,16,32,Azure,France,Standard_D16ls_v6,3 years,0.3308980213089802
+Compute,Intel,16,32,Azure,France,Standard_D16ls_v6,No commitment,0.848
+Compute,Intel,16,32,Azure,Germany,Standard_D16ls_v6,1 year,0.5052511415525114
+Compute,Intel,16,32,Azure,Germany,Standard_D16ls_v6,3 years,0.3178082191780822
+Compute,Intel,16,32,Azure,Germany,Standard_D16ls_v6,No commitment,0.815
+Compute,Intel,16,32,Azure,Ireland,Standard_D16ls_v6,1 year,0.475
+Compute,Intel,16,32,Azure,Ireland,Standard_D16ls_v6,3 years,0.29878234398782344
+Compute,Intel,16,32,Azure,Ireland,Standard_D16ls_v6,No commitment,0.766
+Compute,Intel,16,32,Azure,Spain,Standard_D16ls_v6,1 year,0.5
+Compute,Intel,16,32,Azure,Spain,Standard_D16ls_v6,3 years,0.3144977168949772
+Compute,Intel,16,32,Azure,Spain,Standard_D16ls_v6,No commitment,0.806
+Compute,Intel,16,32,Azure,UK,Standard_D16ls_v6,1 year,0.5260273972602739
+Compute,Intel,16,32,Azure,UK,Standard_D16ls_v6,3 years,0.3308980213089802
+Compute,Intel,16,32,Azure,UK,Standard_D16ls_v6,No commitment,0.848
+Compute,Intel,16,32,Azure,US East,Standard_D16ls_v6,1 year,0.44269406392694066
+Compute,Intel,16,32,Azure,US East,Standard_D16ls_v6,3 years,0.2785007610350076
+Compute,Intel,16,32,Azure,US East,Standard_D16ls_v6,No commitment,0.714
+Compute,Intel,16,32,Google,Belgium,n4-highcpu-16,1 year,0.424760416
+Compute,Intel,16,32,Google,Belgium,n4-highcpu-16,3 years,0.30341030399999996
+Compute,Intel,16,32,Google,Belgium,n4-highcpu-16,No commitment,0.674225568
+Compute,Intel,16,32,Google,France,n4-highcpu-16,1 year,0.4474816
+Compute,Intel,16,32,Google,France,n4-highcpu-16,3 years,0.31964032
+Compute,Intel,16,32,Google,France,n4-highcpu-16,No commitment,0.7102912
+Compute,Intel,16,32,Google,Germany,n4-highcpu-16,1 year,0.45519679999999996
+Compute,Intel,16,32,Google,Germany,n4-highcpu-16,3 years,0.32515136
+Compute,Intel,16,32,Google,Germany,n4-highcpu-16,No commitment,0.7225376
+Compute,Intel,16,32,Google,Spain,n4-highcpu-16,1 year,0.45519679999999996
+Compute,Intel,16,32,Google,Spain,n4-highcpu-16,3 years,0.32515136
+Compute,Intel,16,32,Google,Spain,n4-highcpu-16,No commitment,0.7225376
+Compute,Intel,16,32,Google,UK,n4-highcpu-16,1 year,0.4397664
+Compute,Intel,16,32,Google,UK,n4-highcpu-16,3 years,0.31412928
+Compute,Intel,16,32,Google,UK,n4-highcpu-16,No commitment,0.6980448
+Compute,Intel,16,32,Google,US East,n4-highcpu-16,1 year,0.38576
+Compute,Intel,16,32,Google,US East,n4-highcpu-16,3 years,0.275552
+Compute,Intel,16,32,Google,US East,n4-highcpu-16,No commitment,0.61232
+Compute,Intel,32,64,AWS,France,c7i.8xlarge,1 year,1.12013
+Compute,Intel,32,64,AWS,France,c7i.8xlarge,3 years,0.77112
+Compute,Intel,32,64,AWS,France,c7i.8xlarge,No commitment,1.6968
+Compute,Intel,32,64,AWS,Germany,c7i.8xlarge,1 year,1.07428
+Compute,Intel,32,64,AWS,Germany,c7i.8xlarge,3 years,0.73919
+Compute,Intel,32,64,AWS,Germany,c7i.8xlarge,No commitment,1.6296
+Compute,Intel,32,64,AWS,Ireland,c7i.8xlarge,1 year,1.0143
+Compute,Intel,32,64,AWS,Ireland,c7i.8xlarge,3 years,0.69855
+Compute,Intel,32,64,AWS,Ireland,c7i.8xlarge,No commitment,1.53216
+Compute,Intel,32,64,AWS,Spain,c7i.8xlarge,1 year,1.0147
+Compute,Intel,32,64,AWS,Spain,c7i.8xlarge,3 years,0.69897
+Compute,Intel,32,64,AWS,Spain,c7i.8xlarge,No commitment,1.532
+Compute,Intel,32,64,AWS,UK,c7i.8xlarge,1 year,1.12013
+Compute,Intel,32,64,AWS,UK,c7i.8xlarge,3 years,0.77112
+Compute,Intel,32,64,AWS,UK,c7i.8xlarge,No commitment,1.6968
+Compute,Intel,32,64,AWS,US East,c7i.8xlarge,1 year,0.94462
+Compute,Intel,32,64,AWS,US East,c7i.8xlarge,3 years,0.62869
+Compute,Intel,32,64,AWS,US East,c7i.8xlarge,No commitment,1.428
+Compute,Intel,32,64,Azure,France,Standard_D32ls_v6,1 year,1.0521689497716895
+Compute,Intel,32,64,Azure,France,Standard_D32ls_v6,3 years,0.6617960426179604
+Compute,Intel,32,64,Azure,France,Standard_D32ls_v6,No commitment,1.697
+Compute,Intel,32,64,Azure,Germany,Standard_D32ls_v6,1 year,1.0105022831050228
+Compute,Intel,32,64,Azure,Germany,Standard_D32ls_v6,3 years,0.6356164383561644
+Compute,Intel,32,64,Azure,Germany,Standard_D32ls_v6,No commitment,1.63
+Compute,Intel,32,64,Azure,Ireland,Standard_D32ls_v6,1 year,0.9498858447488584
+Compute,Intel,32,64,Azure,Ireland,Standard_D32ls_v6,3 years,0.5975266362252664
+Compute,Intel,32,64,Azure,Ireland,Standard_D32ls_v6,No commitment,1.532
+Compute,Intel,32,64,Azure,Spain,Standard_D32ls_v6,1 year,0.9998858447488584
+Compute,Intel,32,64,Azure,Spain,Standard_D32ls_v6,3 years,0.6289954337899544
+Compute,Intel,32,64,Azure,Spain,Standard_D32ls_v6,No commitment,1.613
+Compute,Intel,32,64,Azure,UK,Standard_D32ls_v6,1 year,1.0521689497716895
+Compute,Intel,32,64,Azure,UK,Standard_D32ls_v6,3 years,0.6617960426179604
+Compute,Intel,32,64,Azure,UK,Standard_D32ls_v6,No commitment,1.697
+Compute,Intel,32,64,Azure,US East,Standard_D32ls_v6,1 year,0.8855022831050229
+Compute,Intel,32,64,Azure,US East,Standard_D32ls_v6,3 years,0.5569634703196347
+Compute,Intel,32,64,Azure,US East,Standard_D32ls_v6,No commitment,1.428
+Compute,Intel,32,64,Google,Belgium,n4-highcpu-32,1 year,0.849520832
+Compute,Intel,32,64,Google,Belgium,n4-highcpu-32,3 years,0.6068206079999999
+Compute,Intel,32,64,Google,Belgium,n4-highcpu-32,No commitment,1.348451136
+Compute,Intel,32,64,Google,France,n4-highcpu-32,1 year,0.8949632
+Compute,Intel,32,64,Google,France,n4-highcpu-32,3 years,0.63928064
+Compute,Intel,32,64,Google,France,n4-highcpu-32,No commitment,1.4205824
+Compute,Intel,32,64,Google,Germany,n4-highcpu-32,1 year,0.9103935999999999
+Compute,Intel,32,64,Google,Germany,n4-highcpu-32,3 years,0.65030272
+Compute,Intel,32,64,Google,Germany,n4-highcpu-32,No commitment,1.4450752
+Compute,Intel,32,64,Google,Spain,n4-highcpu-32,1 year,0.9103935999999999
+Compute,Intel,32,64,Google,Spain,n4-highcpu-32,3 years,0.65030272
+Compute,Intel,32,64,Google,Spain,n4-highcpu-32,No commitment,1.4450752
+Compute,Intel,32,64,Google,UK,n4-highcpu-32,1 year,0.8795328
+Compute,Intel,32,64,Google,UK,n4-highcpu-32,3 years,0.62825856
+Compute,Intel,32,64,Google,UK,n4-highcpu-32,No commitment,1.3960896
+Compute,Intel,32,64,Google,US East,n4-highcpu-32,1 year,0.77152
+Compute,Intel,32,64,Google,US East,n4-highcpu-32,3 years,0.551104
+Compute,Intel,32,64,Google,US East,n4-highcpu-32,No commitment,1.22464
+General,Arm,2,8,AWS,France,m8g.large,1 year,0.06907
+General,Arm,2,8,AWS,France,m8g.large,3 years,0.04771
+General,Arm,2,8,AWS,France,m8g.large,No commitment,0.10472
+General,Arm,2,8,AWS,Germany,m8g.large,1 year,0.07114
+General,Arm,2,8,AWS,Germany,m8g.large,3 years,0.04878
+General,Arm,2,8,AWS,Germany,m8g.large,No commitment,0.10754
+General,Arm,2,8,AWS,Ireland,m8g.large,1 year,0.06618
+General,Arm,2,8,AWS,Ireland,m8g.large,3 years,0.04538
+General,Arm,2,8,AWS,Ireland,m8g.large,No commitment,0.10004
+General,Arm,2,8,AWS,Spain,m8g.large,1 year,0.06606
+General,Arm,2,8,AWS,Spain,m8g.large,3 years,0.04526
+General,Arm,2,8,AWS,Spain,m8g.large,No commitment,0.09998
+General,Arm,2,8,AWS,UK,m8g.large,1 year,0.06855
+General,Arm,2,8,AWS,UK,m8g.large,3 years,0.0472
+General,Arm,2,8,AWS,UK,m8g.large,No commitment,0.1038
+General,Arm,2,8,AWS,US East,m8g.large,1 year,0.05938
+General,Arm,2,8,AWS,US East,m8g.large,3 years,0.04072
+General,Arm,2,8,AWS,US East,m8g.large,No commitment,0.08976
+General,Arm,2,8,Azure,France,Standard_D2ps_v6,1 year,0.048401826484018265
+General,Arm,2,8,Azure,France,Standard_D2ps_v6,3 years,0.031164383561643836
+General,Arm,2,8,Azure,France,Standard_D2ps_v6,No commitment,0.082
+General,Arm,2,8,Azure,Germany,Standard_D2ps_v6,1 year,0.04942922374429224
+General,Arm,2,8,Azure,Germany,Standard_D2ps_v6,3 years,0.03184931506849315
+General,Arm,2,8,Azure,Germany,Standard_D2ps_v6,No commitment,0.0838
+General,Arm,2,8,Azure,Ireland,Standard_D2ps_v6,1 year,0.046232876712328765
+General,Arm,2,8,Azure,Ireland,Standard_D2ps_v6,3 years,0.029794520547945205
+General,Arm,2,8,Azure,Ireland,Standard_D2ps_v6,No commitment,0.0784
+General,Arm,2,8,Azure,Spain,Standard_D2ps_v6,1 year,0.046232876712328765
+General,Arm,2,8,Azure,Spain,Standard_D2ps_v6,3 years,0.029794520547945205
+General,Arm,2,8,Azure,Spain,Standard_D2ps_v6,No commitment,0.0784
+General,Arm,2,8,Azure,UK,Standard_D2ps_v6,1 year,0.0478310502283105
+General,Arm,2,8,Azure,UK,Standard_D2ps_v6,3 years,0.03078386605783866
+General,Arm,2,8,Azure,UK,Standard_D2ps_v6,No commitment,0.081
+General,Arm,2,8,Azure,US East,Standard_D2ps_v6,1 year,0.041438356164383565
+General,Arm,2,8,Azure,US East,Standard_D2ps_v6,3 years,0.02667427701674277
+General,Arm,2,8,Azure,US East,Standard_D2ps_v6,No commitment,0.0702
+General,Arm,2,8,Google,Belgium,c4a-standard-2,1 year,0.06520714
+General,Arm,2,8,Google,Belgium,c4a-standard-2,3 years,0.04450648
+General,Arm,2,8,Google,Belgium,c4a-standard-2,No commitment,0.09887878
+General,Arm,2,8,Google,Germany,c4a-standard-2,1 year,0.069882
+General,Arm,2,8,Google,Germany,c4a-standard-2,3 years,0.047692
+General,Arm,2,8,Google,Germany,c4a-standard-2,No commitment,0.105966
+General,Arm,2,8,Google,Spain,c4a-standard-2,1 year,0.069882
+General,Arm,2,8,Google,Spain,c4a-standard-2,3 years,0.047692
+General,Arm,2,8,Google,Spain,c4a-standard-2,No commitment,0.105966
+General,Arm,2,8,Google,UK,c4a-standard-2,1 year,0.067508
+General,Arm,2,8,Google,UK,c4a-standard-2,3 years,0.046068000000000005
+General,Arm,2,8,Google,UK,c4a-standard-2,No commitment,0.102368
+General,Arm,2,8,Google,US East,c4a-standard-2,1 year,0.05922
+General,Arm,2,8,Google,US East,c4a-standard-2,3 years,0.04042
+General,Arm,2,8,Google,US East,c4a-standard-2,No commitment,0.0898
+General,Arm,4,16,AWS,France,m8g.xlarge,1 year,0.13813
+General,Arm,4,16,AWS,France,m8g.xlarge,3 years,0.09543
+General,Arm,4,16,AWS,France,m8g.xlarge,No commitment,0.20944
+General,Arm,4,16,AWS,Germany,m8g.xlarge,1 year,0.14228
+General,Arm,4,16,AWS,Germany,m8g.xlarge,3 years,0.09756
+General,Arm,4,16,AWS,Germany,m8g.xlarge,No commitment,0.21508
+General,Arm,4,16,AWS,Ireland,m8g.xlarge,1 year,0.13235
+General,Arm,4,16,AWS,Ireland,m8g.xlarge,3 years,0.09076
+General,Arm,4,16,AWS,Ireland,m8g.xlarge,No commitment,0.20008
+General,Arm,4,16,AWS,Spain,m8g.xlarge,1 year,0.13212
+General,Arm,4,16,AWS,Spain,m8g.xlarge,3 years,0.09052
+General,Arm,4,16,AWS,Spain,m8g.xlarge,No commitment,0.19996
+General,Arm,4,16,AWS,UK,m8g.xlarge,1 year,0.13711
+General,Arm,4,16,AWS,UK,m8g.xlarge,3 years,0.09439
+General,Arm,4,16,AWS,UK,m8g.xlarge,No commitment,0.2076
+General,Arm,4,16,AWS,US East,m8g.xlarge,1 year,0.11875
+General,Arm,4,16,AWS,US East,m8g.xlarge,3 years,0.08143
+General,Arm,4,16,AWS,US East,m8g.xlarge,No commitment,0.17952
+General,Arm,4,16,Azure,France,Standard_D4ps_v6,1 year,0.09680365296803653
+General,Arm,4,16,Azure,France,Standard_D4ps_v6,3 years,0.06232876712328767
+General,Arm,4,16,Azure,France,Standard_D4ps_v6,No commitment,0.164
+General,Arm,4,16,Azure,Germany,Standard_D4ps_v6,1 year,0.09885844748858448
+General,Arm,4,16,Azure,Germany,Standard_D4ps_v6,3 years,0.0636986301369863
+General,Arm,4,16,Azure,Germany,Standard_D4ps_v6,No commitment,0.168
+General,Arm,4,16,Azure,Ireland,Standard_D4ps_v6,1 year,0.09246575342465753
+General,Arm,4,16,Azure,Ireland,Standard_D4ps_v6,3 years,0.05958904109589041
+General,Arm,4,16,Azure,Ireland,Standard_D4ps_v6,No commitment,0.157
+General,Arm,4,16,Azure,Spain,Standard_D4ps_v6,1 year,0.09246575342465753
+General,Arm,4,16,Azure,Spain,Standard_D4ps_v6,3 years,0.05958904109589041
+General,Arm,4,16,Azure,Spain,Standard_D4ps_v6,No commitment,0.157
+General,Arm,4,16,Azure,UK,Standard_D4ps_v6,1 year,0.09554794520547945
+General,Arm,4,16,Azure,UK,Standard_D4ps_v6,3 years,0.06156773211567732
+General,Arm,4,16,Azure,UK,Standard_D4ps_v6,No commitment,0.162
+General,Arm,4,16,Azure,US East,Standard_D4ps_v6,1 year,0.08287671232876713
+General,Arm,4,16,Azure,US East,Standard_D4ps_v6,3 years,0.05334855403348554
+General,Arm,4,16,Azure,US East,Standard_D4ps_v6,No commitment,0.14
+General,Arm,4,16,Google,Belgium,c4a-standard-4,1 year,0.13041428
+General,Arm,4,16,Google,Belgium,c4a-standard-4,3 years,0.08901296
+General,Arm,4,16,Google,Belgium,c4a-standard-4,No commitment,0.19775756
+General,Arm,4,16,Google,Germany,c4a-standard-4,1 year,0.139764
+General,Arm,4,16,Google,Germany,c4a-standard-4,3 years,0.095384
+General,Arm,4,16,Google,Germany,c4a-standard-4,No commitment,0.211932
+General,Arm,4,16,Google,Spain,c4a-standard-4,1 year,0.139764
+General,Arm,4,16,Google,Spain,c4a-standard-4,3 years,0.095384
+General,Arm,4,16,Google,Spain,c4a-standard-4,No commitment,0.211932
+General,Arm,4,16,Google,UK,c4a-standard-4,1 year,0.135016
+General,Arm,4,16,Google,UK,c4a-standard-4,3 years,0.09213600000000001
+General,Arm,4,16,Google,UK,c4a-standard-4,No commitment,0.204736
+General,Arm,4,16,Google,US East,c4a-standard-4,1 year,0.11844
+General,Arm,4,16,Google,US East,c4a-standard-4,3 years,0.08084
+General,Arm,4,16,Google,US East,c4a-standard-4,No commitment,0.1796
+General,Arm,8,32,AWS,France,m8g.2xlarge,1 year,0.27627
+General,Arm,8,32,AWS,France,m8g.2xlarge,3 years,0.19085
+General,Arm,8,32,AWS,France,m8g.2xlarge,No commitment,0.41888
+General,Arm,8,32,AWS,Germany,m8g.2xlarge,1 year,0.28455
+General,Arm,8,32,AWS,Germany,m8g.2xlarge,3 years,0.19512
+General,Arm,8,32,AWS,Germany,m8g.2xlarge,No commitment,0.43016
+General,Arm,8,32,AWS,Ireland,m8g.2xlarge,1 year,0.26471
+General,Arm,8,32,AWS,Ireland,m8g.2xlarge,3 years,0.18151
+General,Arm,8,32,AWS,Ireland,m8g.2xlarge,No commitment,0.40016
+General,Arm,8,32,AWS,Spain,m8g.2xlarge,1 year,0.26424
+General,Arm,8,32,AWS,Spain,m8g.2xlarge,3 years,0.18103
+General,Arm,8,32,AWS,Spain,m8g.2xlarge,No commitment,0.39992
+General,Arm,8,32,AWS,UK,m8g.2xlarge,1 year,0.27422
+General,Arm,8,32,AWS,UK,m8g.2xlarge,3 years,0.18878
+General,Arm,8,32,AWS,UK,m8g.2xlarge,No commitment,0.4152
+General,Arm,8,32,AWS,US East,m8g.2xlarge,1 year,0.2375
+General,Arm,8,32,AWS,US East,m8g.2xlarge,3 years,0.16286
+General,Arm,8,32,AWS,US East,m8g.2xlarge,No commitment,0.35904
+General,Arm,8,32,Azure,France,Standard_D8ps_v6,1 year,0.1934931506849315
+General,Arm,8,32,Azure,France,Standard_D8ps_v6,3 years,0.12465753424657534
+General,Arm,8,32,Azure,France,Standard_D8ps_v6,No commitment,0.328
+General,Arm,8,32,Azure,Germany,Standard_D8ps_v6,1 year,0.19771689497716896
+General,Arm,8,32,Azure,Germany,Standard_D8ps_v6,3 years,0.1273592085235921
+General,Arm,8,32,Azure,Germany,Standard_D8ps_v6,No commitment,0.335
+General,Arm,8,32,Azure,Ireland,Standard_D8ps_v6,1 year,0.18504566210045661
+General,Arm,8,32,Azure,Ireland,Standard_D8ps_v6,3 years,0.11917808219178082
+General,Arm,8,32,Azure,Ireland,Standard_D8ps_v6,No commitment,0.314
+General,Arm,8,32,Azure,Spain,Standard_D8ps_v6,1 year,0.18504566210045661
+General,Arm,8,32,Azure,Spain,Standard_D8ps_v6,3 years,0.11917808219178082
+General,Arm,8,32,Azure,Spain,Standard_D8ps_v6,No commitment,0.314
+General,Arm,8,32,Azure,UK,Standard_D8ps_v6,1 year,0.19121004566210045
+General,Arm,8,32,Azure,UK,Standard_D8ps_v6,3 years,0.12313546423135464
+General,Arm,8,32,Azure,UK,Standard_D8ps_v6,No commitment,0.324
+General,Arm,8,32,Azure,US East,Standard_D8ps_v6,1 year,0.1656392694063927
+General,Arm,8,32,Azure,US East,Standard_D8ps_v6,3 years,0.10669710806697108
+General,Arm,8,32,Azure,US East,Standard_D8ps_v6,No commitment,0.281
+General,Arm,8,32,Google,Belgium,c4a-standard-8,1 year,0.26082856
+General,Arm,8,32,Google,Belgium,c4a-standard-8,3 years,0.17802592
+General,Arm,8,32,Google,Belgium,c4a-standard-8,No commitment,0.39551512
+General,Arm,8,32,Google,Germany,c4a-standard-8,1 year,0.279528
+General,Arm,8,32,Google,Germany,c4a-standard-8,3 years,0.190768
+General,Arm,8,32,Google,Germany,c4a-standard-8,No commitment,0.423864
+General,Arm,8,32,Google,Spain,c4a-standard-8,1 year,0.279528
+General,Arm,8,32,Google,Spain,c4a-standard-8,3 years,0.190768
+General,Arm,8,32,Google,Spain,c4a-standard-8,No commitment,0.423864
+General,Arm,8,32,Google,UK,c4a-standard-8,1 year,0.270032
+General,Arm,8,32,Google,UK,c4a-standard-8,3 years,0.18427200000000002
+General,Arm,8,32,Google,UK,c4a-standard-8,No commitment,0.409472
+General,Arm,8,32,Google,US East,c4a-standard-8,1 year,0.23688
+General,Arm,8,32,Google,US East,c4a-standard-8,3 years,0.16168
+General,Arm,8,32,Google,US East,c4a-standard-8,No commitment,0.3592
+General,Arm,16,64,AWS,France,m8g.4xlarge,1 year,0.55253
+General,Arm,16,64,AWS,France,m8g.4xlarge,3 years,0.38171
+General,Arm,16,64,AWS,France,m8g.4xlarge,No commitment,0.83776
+General,Arm,16,64,AWS,Germany,m8g.4xlarge,1 year,0.5691
+General,Arm,16,64,AWS,Germany,m8g.4xlarge,3 years,0.39024
+General,Arm,16,64,AWS,Germany,m8g.4xlarge,No commitment,0.86032
+General,Arm,16,64,AWS,Ireland,m8g.4xlarge,1 year,0.52941
+General,Arm,16,64,AWS,Ireland,m8g.4xlarge,3 years,0.36303
+General,Arm,16,64,AWS,Ireland,m8g.4xlarge,No commitment,0.80032
+General,Arm,16,64,AWS,Spain,m8g.4xlarge,1 year,0.52848
+General,Arm,16,64,AWS,Spain,m8g.4xlarge,3 years,0.36207
+General,Arm,16,64,AWS,Spain,m8g.4xlarge,No commitment,0.79984
+General,Arm,16,64,AWS,UK,m8g.4xlarge,1 year,0.54844
+General,Arm,16,64,AWS,UK,m8g.4xlarge,3 years,0.37757
+General,Arm,16,64,AWS,UK,m8g.4xlarge,No commitment,0.8304
+General,Arm,16,64,AWS,US East,m8g.4xlarge,1 year,0.47501
+General,Arm,16,64,AWS,US East,m8g.4xlarge,3 years,0.32572
+General,Arm,16,64,AWS,US East,m8g.4xlarge,No commitment,0.71808
+General,Arm,16,64,Azure,France,Standard_D16ps_v6,1 year,0.386986301369863
+General,Arm,16,64,Azure,France,Standard_D16ps_v6,3 years,0.24927701674277017
+General,Arm,16,64,Azure,France,Standard_D16ps_v6,No commitment,0.656
+General,Arm,16,64,Azure,Germany,Standard_D16ps_v6,1 year,0.3955479452054795
+General,Arm,16,64,Azure,Germany,Standard_D16ps_v6,3 years,0.2547564687975647
+General,Arm,16,64,Azure,Germany,Standard_D16ps_v6,No commitment,0.67
+General,Arm,16,64,Azure,Ireland,Standard_D16ps_v6,1 year,0.37009132420091323
+General,Arm,16,64,Azure,Ireland,Standard_D16ps_v6,3 years,0.23831811263318112
+General,Arm,16,64,Azure,Ireland,Standard_D16ps_v6,No commitment,0.627
+General,Arm,16,64,Azure,Spain,Standard_D16ps_v6,1 year,0.37009132420091323
+General,Arm,16,64,Azure,Spain,Standard_D16ps_v6,3 years,0.23831811263318112
+General,Arm,16,64,Azure,Spain,Standard_D16ps_v6,No commitment,0.627
+General,Arm,16,64,Azure,UK,Standard_D16ps_v6,1 year,0.38230593607305935
+General,Arm,16,64,Azure,UK,Standard_D16ps_v6,3 years,0.24623287671232877
+General,Arm,16,64,Azure,UK,Standard_D16ps_v6,No commitment,0.648
+General,Arm,16,64,Azure,US East,Standard_D16ps_v6,1 year,0.33139269406392696
+General,Arm,16,64,Azure,US East,Standard_D16ps_v6,3 years,0.21339421613394216
+General,Arm,16,64,Azure,US East,Standard_D16ps_v6,No commitment,0.562
+General,Arm,16,64,Google,Belgium,c4a-standard-16,1 year,0.52165712
+General,Arm,16,64,Google,Belgium,c4a-standard-16,3 years,0.35605184
+General,Arm,16,64,Google,Belgium,c4a-standard-16,No commitment,0.79103024
+General,Arm,16,64,Google,Germany,c4a-standard-16,1 year,0.559056
+General,Arm,16,64,Google,Germany,c4a-standard-16,3 years,0.381536
+General,Arm,16,64,Google,Germany,c4a-standard-16,No commitment,0.847728
+General,Arm,16,64,Google,Spain,c4a-standard-16,1 year,0.559056
+General,Arm,16,64,Google,Spain,c4a-standard-16,3 years,0.381536
+General,Arm,16,64,Google,Spain,c4a-standard-16,No commitment,0.847728
+General,Arm,16,64,Google,UK,c4a-standard-16,1 year,0.540064
+General,Arm,16,64,Google,UK,c4a-standard-16,3 years,0.36854400000000004
+General,Arm,16,64,Google,UK,c4a-standard-16,No commitment,0.818944
+General,Arm,16,64,Google,US East,c4a-standard-16,1 year,0.47376
+General,Arm,16,64,Google,US East,c4a-standard-16,3 years,0.32336
+General,Arm,16,64,Google,US East,c4a-standard-16,No commitment,0.7184
+General,Arm,32,128,AWS,France,m8g.8xlarge,1 year,1.10507
+General,Arm,32,128,AWS,France,m8g.8xlarge,3 years,0.76342
+General,Arm,32,128,AWS,France,m8g.8xlarge,No commitment,1.67552
+General,Arm,32,128,AWS,Germany,m8g.8xlarge,1 year,1.1382
+General,Arm,32,128,AWS,Germany,m8g.8xlarge,3 years,0.78048
+General,Arm,32,128,AWS,Germany,m8g.8xlarge,No commitment,1.72064
+General,Arm,32,128,AWS,Ireland,m8g.8xlarge,1 year,1.05882
+General,Arm,32,128,AWS,Ireland,m8g.8xlarge,3 years,0.72605
+General,Arm,32,128,AWS,Ireland,m8g.8xlarge,No commitment,1.60064
+General,Arm,32,128,AWS,Spain,m8g.8xlarge,1 year,1.05695
+General,Arm,32,128,AWS,Spain,m8g.8xlarge,3 years,0.72413
+General,Arm,32,128,AWS,Spain,m8g.8xlarge,No commitment,1.59968
+General,Arm,32,128,AWS,UK,m8g.8xlarge,1 year,1.09688
+General,Arm,32,128,AWS,UK,m8g.8xlarge,3 years,0.75513
+General,Arm,32,128,AWS,UK,m8g.8xlarge,No commitment,1.6608
+General,Arm,32,128,AWS,US East,m8g.8xlarge,1 year,0.95002
+General,Arm,32,128,AWS,US East,m8g.8xlarge,3 years,0.65144
+General,Arm,32,128,AWS,US East,m8g.8xlarge,No commitment,1.43616
+General,Arm,32,128,Azure,France,Standard_D32ps_v6,1 year,0.7740867579908676
+General,Arm,32,128,Azure,France,Standard_D32ps_v6,3 years,0.49855403348554034
+General,Arm,32,128,Azure,France,Standard_D32ps_v6,No commitment,1.312
+General,Arm,32,128,Azure,Germany,Standard_D32ps_v6,1 year,0.791095890410959
+General,Arm,32,128,Azure,Germany,Standard_D32ps_v6,3 years,0.5095129375951294
+General,Arm,32,128,Azure,Germany,Standard_D32ps_v6,No commitment,1.341
+General,Arm,32,128,Azure,Ireland,Standard_D32ps_v6,1 year,0.7400684931506849
+General,Arm,32,128,Azure,Ireland,Standard_D32ps_v6,3 years,0.47667427701674275
+General,Arm,32,128,Azure,Ireland,Standard_D32ps_v6,No commitment,1.254
+General,Arm,32,128,Azure,Spain,Standard_D32ps_v6,1 year,0.7400684931506849
+General,Arm,32,128,Azure,Spain,Standard_D32ps_v6,3 years,0.47667427701674275
+General,Arm,32,128,Azure,Spain,Standard_D32ps_v6,No commitment,1.254
+General,Arm,32,128,Azure,UK,Standard_D32ps_v6,1 year,0.7646118721461187
+General,Arm,32,128,Azure,UK,Standard_D32ps_v6,3 years,0.49246575342465754
+General,Arm,32,128,Azure,UK,Standard_D32ps_v6,No commitment,1.296
+General,Arm,32,128,Azure,US East,Standard_D32ps_v6,1 year,0.6626712328767124
+General,Arm,32,128,Azure,US East,Standard_D32ps_v6,3 years,0.42682648401826484
+General,Arm,32,128,Azure,US East,Standard_D32ps_v6,No commitment,1.123
+General,Arm,32,128,Google,Belgium,c4a-standard-32,1 year,1.04331424
+General,Arm,32,128,Google,Belgium,c4a-standard-32,3 years,0.71210368
+General,Arm,32,128,Google,Belgium,c4a-standard-32,No commitment,1.58206048
+General,Arm,32,128,Google,Germany,c4a-standard-32,1 year,1.118112
+General,Arm,32,128,Google,Germany,c4a-standard-32,3 years,0.763072
+General,Arm,32,128,Google,Germany,c4a-standard-32,No commitment,1.695456
+General,Arm,32,128,Google,Spain,c4a-standard-32,1 year,1.118112
+General,Arm,32,128,Google,Spain,c4a-standard-32,3 years,0.763072
+General,Arm,32,128,Google,Spain,c4a-standard-32,No commitment,1.695456
+General,Arm,32,128,Google,UK,c4a-standard-32,1 year,1.080128
+General,Arm,32,128,Google,UK,c4a-standard-32,3 years,0.7370880000000001
+General,Arm,32,128,Google,UK,c4a-standard-32,No commitment,1.637888
+General,Arm,32,128,Google,US East,c4a-standard-32,1 year,0.94752
+General,Arm,32,128,Google,US East,c4a-standard-32,3 years,0.64672
+General,Arm,32,128,Google,US East,c4a-standard-32,No commitment,1.4368
+General,Intel,2,8,AWS,France,m7i.large,1 year,0.07756
+General,Intel,2,8,AWS,France,m7i.large,3 years,0.05358
+General,Intel,2,8,AWS,France,m7i.large,No commitment,0.1176
+General,Intel,2,8,AWS,Germany,m7i.large,1 year,0.07988
+General,Intel,2,8,AWS,Germany,m7i.large,3 years,0.05477
+General,Intel,2,8,AWS,Germany,m7i.large,No commitment,0.12075
+General,Intel,2,8,AWS,Ireland,m7i.large,1 year,0.07432
+General,Intel,2,8,AWS,Ireland,m7i.large,3 years,0.05096
+General,Intel,2,8,AWS,Ireland,m7i.large,No commitment,0.11235
+General,Intel,2,8,AWS,Spain,m7i.large,1 year,0.07432
+General,Intel,2,8,AWS,Spain,m7i.large,3 years,0.05096
+General,Intel,2,8,AWS,Spain,m7i.large,No commitment,0.11235
+General,Intel,2,8,AWS,UK,m7i.large,1 year,0.07698
+General,Intel,2,8,AWS,UK,m7i.large,3 years,0.05299
+General,Intel,2,8,AWS,UK,m7i.large,No commitment,0.11655
+General,Intel,2,8,AWS,US East,m7i.large,1 year,0.06668
+General,Intel,2,8,AWS,US East,m7i.large,3 years,0.04572
+General,Intel,2,8,AWS,US East,m7i.large,No commitment,0.1008
+General,Intel,2,8,Azure,France,Standard_D2s_v6,1 year,0.07294520547945206
+General,Intel,2,8,Azure,France,Standard_D2s_v6,3 years,0.04585235920852359
+General,Intel,2,8,Azure,France,Standard_D2s_v6,No commitment,0.118
+General,Intel,2,8,Azure,Germany,Standard_D2s_v6,1 year,0.07488584474885844
+General,Intel,2,8,Azure,Germany,Standard_D2s_v6,3 years,0.04710806697108067
+General,Intel,2,8,Azure,Germany,Standard_D2s_v6,No commitment,0.121
+General,Intel,2,8,Azure,Ireland,Standard_D2s_v6,1 year,0.06963470319634703
+General,Intel,2,8,Azure,Ireland,Standard_D2s_v6,3 years,0.043835616438356165
+General,Intel,2,8,Azure,Ireland,Standard_D2s_v6,No commitment,0.112
+General,Intel,2,8,Azure,Spain,Standard_D2s_v6,1 year,0.06963470319634703
+General,Intel,2,8,Azure,Spain,Standard_D2s_v6,3 years,0.043835616438356165
+General,Intel,2,8,Azure,Spain,Standard_D2s_v6,No commitment,0.112
+General,Intel,2,8,Azure,UK,Standard_D2s_v6,1 year,0.07226027397260273
+General,Intel,2,8,Azure,UK,Standard_D2s_v6,3 years,0.045471841704718415
+General,Intel,2,8,Azure,UK,Standard_D2s_v6,No commitment,0.117
+General,Intel,2,8,Azure,US East,Standard_D2s_v6,1 year,0.06244292237442922
+General,Intel,2,8,Azure,US East,Standard_D2s_v6,3 years,0.03930745814307458
+General,Intel,2,8,Azure,US East,Standard_D2s_v6,No commitment,0.101
+General,Intel,2,8,Google,Belgium,n4-standard-2,1 year,0.06291686399999999
+General,Intel,2,8,Google,Belgium,n4-standard-2,3 years,0.044942496
+General,Intel,2,8,Google,Belgium,n4-standard-2,No commitment,0.099869772
+General,Intel,2,8,Google,France,n4-standard-2,1 year,0.0662824
+General,Intel,2,8,Google,France,n4-standard-2,3 years,0.047346559999999996
+General,Intel,2,8,Google,France,n4-standard-2,No commitment,0.105212
+General,Intel,2,8,Google,Germany,n4-standard-2,1 year,0.0674252
+General,Intel,2,8,Google,Germany,n4-standard-2,3 years,0.048162880000000005
+General,Intel,2,8,Google,Germany,n4-standard-2,No commitment,0.107026
+General,Intel,2,8,Google,Spain,n4-standard-2,1 year,0.0674252
+General,Intel,2,8,Google,Spain,n4-standard-2,3 years,0.048162880000000005
+General,Intel,2,8,Google,Spain,n4-standard-2,No commitment,0.107026
+General,Intel,2,8,Google,UK,n4-standard-2,1 year,0.06513959999999999
+General,Intel,2,8,Google,UK,n4-standard-2,3 years,0.046530239999999994
+General,Intel,2,8,Google,UK,n4-standard-2,No commitment,0.103398
+General,Intel,2,8,Google,US East,n4-standard-2,1 year,0.05714
+General,Intel,2,8,Google,US East,n4-standard-2,3 years,0.040816
+General,Intel,2,8,Google,US East,n4-standard-2,No commitment,0.0907
+General,Intel,4,16,AWS,France,m7i.xlarge,1 year,0.15512
+General,Intel,4,16,AWS,France,m7i.xlarge,3 years,0.10716
+General,Intel,4,16,AWS,France,m7i.xlarge,No commitment,0.2352
+General,Intel,4,16,AWS,Germany,m7i.xlarge,1 year,0.15975
+General,Intel,4,16,AWS,Germany,m7i.xlarge,3 years,0.10954
+General,Intel,4,16,AWS,Germany,m7i.xlarge,No commitment,0.2415
+General,Intel,4,16,AWS,Ireland,m7i.xlarge,1 year,0.14864
+General,Intel,4,16,AWS,Ireland,m7i.xlarge,3 years,0.10192
+General,Intel,4,16,AWS,Ireland,m7i.xlarge,No commitment,0.2247
+General,Intel,4,16,AWS,Spain,m7i.xlarge,1 year,0.14864
+General,Intel,4,16,AWS,Spain,m7i.xlarge,3 years,0.10192
+General,Intel,4,16,AWS,Spain,m7i.xlarge,No commitment,0.2247
+General,Intel,4,16,AWS,UK,m7i.xlarge,1 year,0.15396
+General,Intel,4,16,AWS,UK,m7i.xlarge,3 years,0.10597
+General,Intel,4,16,AWS,UK,m7i.xlarge,No commitment,0.2331
+General,Intel,4,16,AWS,US East,m7i.xlarge,1 year,0.13336
+General,Intel,4,16,AWS,US East,m7i.xlarge,3 years,0.09145
+General,Intel,4,16,AWS,US East,m7i.xlarge,No commitment,0.2016
+General,Intel,4,16,Azure,France,Standard_D4s_v6,1 year,0.14577625570776256
+General,Intel,4,16,Azure,France,Standard_D4s_v6,3 years,0.0917427701674277
+General,Intel,4,16,Azure,France,Standard_D4s_v6,No commitment,0.235
+General,Intel,4,16,Azure,Germany,Standard_D4s_v6,1 year,0.14977168949771688
+General,Intel,4,16,Azure,Germany,Standard_D4s_v6,3 years,0.09417808219178082
+General,Intel,4,16,Azure,Germany,Standard_D4s_v6,No commitment,0.242
+General,Intel,4,16,Azure,Ireland,Standard_D4s_v6,1 year,0.13926940639269406
+General,Intel,4,16,Azure,Ireland,Standard_D4s_v6,3 years,0.08763318112633181
+General,Intel,4,16,Azure,Ireland,Standard_D4s_v6,No commitment,0.225
+General,Intel,4,16,Azure,Spain,Standard_D4s_v6,1 year,0.13926940639269406
+General,Intel,4,16,Azure,Spain,Standard_D4s_v6,3 years,0.08763318112633181
+General,Intel,4,16,Azure,Spain,Standard_D4s_v6,No commitment,0.225
+General,Intel,4,16,Azure,UK,Standard_D4s_v6,1 year,0.14452054794520547
+General,Intel,4,16,Azure,UK,Standard_D4s_v6,3 years,0.09090563165905631
+General,Intel,4,16,Azure,UK,Standard_D4s_v6,No commitment,0.233
+General,Intel,4,16,Azure,US East,Standard_D4s_v6,1 year,0.125
+General,Intel,4,16,Azure,US East,Standard_D4s_v6,3 years,0.07861491628614917
+General,Intel,4,16,Azure,US East,Standard_D4s_v6,No commitment,0.202
+General,Intel,4,16,Google,Belgium,n4-standard-4,1 year,0.12583372799999998
+General,Intel,4,16,Google,Belgium,n4-standard-4,3 years,0.089884992
+General,Intel,4,16,Google,Belgium,n4-standard-4,No commitment,0.199739544
+General,Intel,4,16,Google,France,n4-standard-4,1 year,0.1325648
+General,Intel,4,16,Google,France,n4-standard-4,3 years,0.09469311999999999
+General,Intel,4,16,Google,France,n4-standard-4,No commitment,0.210424
+General,Intel,4,16,Google,Germany,n4-standard-4,1 year,0.1348504
+General,Intel,4,16,Google,Germany,n4-standard-4,3 years,0.09632576000000001
+General,Intel,4,16,Google,Germany,n4-standard-4,No commitment,0.214052
+General,Intel,4,16,Google,Spain,n4-standard-4,1 year,0.1348504
+General,Intel,4,16,Google,Spain,n4-standard-4,3 years,0.09632576000000001
+General,Intel,4,16,Google,Spain,n4-standard-4,No commitment,0.214052
+General,Intel,4,16,Google,UK,n4-standard-4,1 year,0.13027919999999998
+General,Intel,4,16,Google,UK,n4-standard-4,3 years,0.09306047999999999
+General,Intel,4,16,Google,UK,n4-standard-4,No commitment,0.206796
+General,Intel,4,16,Google,US East,n4-standard-4,1 year,0.11428
+General,Intel,4,16,Google,US East,n4-standard-4,3 years,0.081632
+General,Intel,4,16,Google,US East,n4-standard-4,No commitment,0.1814
+General,Intel,8,32,AWS,France,m7i.2xlarge,1 year,0.31025
+General,Intel,8,32,AWS,France,m7i.2xlarge,3 years,0.21433
+General,Intel,8,32,AWS,France,m7i.2xlarge,No commitment,0.4704
+General,Intel,8,32,AWS,Germany,m7i.2xlarge,1 year,0.3195
+General,Intel,8,32,AWS,Germany,m7i.2xlarge,3 years,0.21909
+General,Intel,8,32,AWS,Germany,m7i.2xlarge,No commitment,0.483
+General,Intel,8,32,AWS,Ireland,m7i.2xlarge,1 year,0.29728
+General,Intel,8,32,AWS,Ireland,m7i.2xlarge,3 years,0.20385
+General,Intel,8,32,AWS,Ireland,m7i.2xlarge,No commitment,0.4494
+General,Intel,8,32,AWS,Spain,m7i.2xlarge,1 year,0.29728
+General,Intel,8,32,AWS,Spain,m7i.2xlarge,3 years,0.20385
+General,Intel,8,32,AWS,Spain,m7i.2xlarge,No commitment,0.4494
+General,Intel,8,32,AWS,UK,m7i.2xlarge,1 year,0.30793
+General,Intel,8,32,AWS,UK,m7i.2xlarge,3 years,0.21195
+General,Intel,8,32,AWS,UK,m7i.2xlarge,No commitment,0.4662
+General,Intel,8,32,AWS,US East,m7i.2xlarge,1 year,0.26672
+General,Intel,8,32,AWS,US East,m7i.2xlarge,3 years,0.18289
+General,Intel,8,32,AWS,US East,m7i.2xlarge,No commitment,0.4032
+General,Intel,8,32,Azure,France,Standard_D8s_v6,1 year,0.2916666666666667
+General,Intel,8,32,Azure,France,Standard_D8s_v6,3 years,0.18344748858447488
+General,Intel,8,32,Azure,France,Standard_D8s_v6,No commitment,0.47
+General,Intel,8,32,Azure,Germany,Standard_D8s_v6,1 year,0.29942922374429226
+General,Intel,8,32,Azure,Germany,Standard_D8s_v6,3 years,0.18839421613394217
+General,Intel,8,32,Azure,Germany,Standard_D8s_v6,No commitment,0.483
+General,Intel,8,32,Azure,Ireland,Standard_D8s_v6,1 year,0.27865296803652967
+General,Intel,8,32,Azure,Ireland,Standard_D8s_v6,3 years,0.17526636225266362
+General,Intel,8,32,Azure,Ireland,Standard_D8s_v6,No commitment,0.449
+General,Intel,8,32,Azure,Spain,Standard_D8s_v6,1 year,0.27865296803652967
+General,Intel,8,32,Azure,Spain,Standard_D8s_v6,3 years,0.17526636225266362
+General,Intel,8,32,Azure,Spain,Standard_D8s_v6,No commitment,0.449
+General,Intel,8,32,Azure,UK,Standard_D8s_v6,1 year,0.28904109589041094
+General,Intel,8,32,Azure,UK,Standard_D8s_v6,3 years,0.18184931506849314
+General,Intel,8,32,Azure,UK,Standard_D8s_v6,No commitment,0.466
+General,Intel,8,32,Azure,US East,Standard_D8s_v6,1 year,0.25
+General,Intel,8,32,Azure,US East,Standard_D8s_v6,3 years,0.15722983257229833
+General,Intel,8,32,Azure,US East,Standard_D8s_v6,No commitment,0.403
+General,Intel,8,32,Google,Belgium,n4-standard-8,1 year,0.25166745599999996
+General,Intel,8,32,Google,Belgium,n4-standard-8,3 years,0.179769984
+General,Intel,8,32,Google,Belgium,n4-standard-8,No commitment,0.399479088
+General,Intel,8,32,Google,France,n4-standard-8,1 year,0.2651296
+General,Intel,8,32,Google,France,n4-standard-8,3 years,0.18938623999999998
+General,Intel,8,32,Google,France,n4-standard-8,No commitment,0.420848
+General,Intel,8,32,Google,Germany,n4-standard-8,1 year,0.2697008
+General,Intel,8,32,Google,Germany,n4-standard-8,3 years,0.19265152000000002
+General,Intel,8,32,Google,Germany,n4-standard-8,No commitment,0.428104
+General,Intel,8,32,Google,Spain,n4-standard-8,1 year,0.2697008
+General,Intel,8,32,Google,Spain,n4-standard-8,3 years,0.19265152000000002
+General,Intel,8,32,Google,Spain,n4-standard-8,No commitment,0.428104
+General,Intel,8,32,Google,UK,n4-standard-8,1 year,0.26055839999999997
+General,Intel,8,32,Google,UK,n4-standard-8,3 years,0.18612095999999997
+General,Intel,8,32,Google,UK,n4-standard-8,No commitment,0.413592
+General,Intel,8,32,Google,US East,n4-standard-8,1 year,0.22856
+General,Intel,8,32,Google,US East,n4-standard-8,3 years,0.163264
+General,Intel,8,32,Google,US East,n4-standard-8,No commitment,0.3628
+General,Intel,16,64,AWS,France,m7i.4xlarge,1 year,0.62049
+General,Intel,16,64,AWS,France,m7i.4xlarge,3 years,0.42866
+General,Intel,16,64,AWS,France,m7i.4xlarge,No commitment,0.9408
+General,Intel,16,64,AWS,Germany,m7i.4xlarge,1 year,0.63901
+General,Intel,16,64,AWS,Germany,m7i.4xlarge,3 years,0.43818
+General,Intel,16,64,AWS,Germany,m7i.4xlarge,No commitment,0.966
+General,Intel,16,64,AWS,Ireland,m7i.4xlarge,1 year,0.59456
+General,Intel,16,64,AWS,Ireland,m7i.4xlarge,3 years,0.4077
+General,Intel,16,64,AWS,Ireland,m7i.4xlarge,No commitment,0.8988
+General,Intel,16,64,AWS,Spain,m7i.4xlarge,1 year,0.59456
+General,Intel,16,64,AWS,Spain,m7i.4xlarge,3 years,0.4077
+General,Intel,16,64,AWS,Spain,m7i.4xlarge,No commitment,0.8988
+General,Intel,16,64,AWS,UK,m7i.4xlarge,1 year,0.61585
+General,Intel,16,64,AWS,UK,m7i.4xlarge,3 years,0.42389
+General,Intel,16,64,AWS,UK,m7i.4xlarge,No commitment,0.9324
+General,Intel,16,64,AWS,US East,m7i.4xlarge,1 year,0.53343
+General,Intel,16,64,AWS,US East,m7i.4xlarge,3 years,0.36578
+General,Intel,16,64,AWS,US East,m7i.4xlarge,No commitment,0.8064
+General,Intel,16,64,Azure,France,Standard_D16s_v6,1 year,0.5833333333333334
+General,Intel,16,64,Azure,France,Standard_D16s_v6,3 years,0.36689497716894975
+General,Intel,16,64,Azure,France,Standard_D16s_v6,No commitment,0.941
+General,Intel,16,64,Azure,Germany,Standard_D16s_v6,1 year,0.5989726027397261
+General,Intel,16,64,Azure,Germany,Standard_D16s_v6,3 years,0.37678843226788433
+General,Intel,16,64,Azure,Germany,Standard_D16s_v6,No commitment,0.966
+General,Intel,16,64,Azure,Ireland,Standard_D16s_v6,1 year,0.5573059360730593
+General,Intel,16,64,Azure,Ireland,Standard_D16s_v6,3 years,0.35057077625570776
+General,Intel,16,64,Azure,Ireland,Standard_D16s_v6,No commitment,0.899
+General,Intel,16,64,Azure,Spain,Standard_D16s_v6,1 year,0.5573059360730593
+General,Intel,16,64,Azure,Spain,Standard_D16s_v6,3 years,0.35057077625570776
+General,Intel,16,64,Azure,Spain,Standard_D16s_v6,No commitment,0.899
+General,Intel,16,64,Azure,UK,Standard_D16s_v6,1 year,0.5780821917808219
+General,Intel,16,64,Azure,UK,Standard_D16s_v6,3 years,0.36366057838660576
+General,Intel,16,64,Azure,UK,Standard_D16s_v6,No commitment,0.932
+General,Intel,16,64,Azure,US East,Standard_D16s_v6,1 year,0.5
+General,Intel,16,64,Azure,US East,Standard_D16s_v6,3 years,0.3144977168949772
+General,Intel,16,64,Azure,US East,Standard_D16s_v6,No commitment,0.806
+General,Intel,16,64,Google,Belgium,n4-standard-16,1 year,0.5033349119999999
+General,Intel,16,64,Google,Belgium,n4-standard-16,3 years,0.359539968
+General,Intel,16,64,Google,Belgium,n4-standard-16,No commitment,0.798958176
+General,Intel,16,64,Google,France,n4-standard-16,1 year,0.5302592
+General,Intel,16,64,Google,France,n4-standard-16,3 years,0.37877247999999997
+General,Intel,16,64,Google,France,n4-standard-16,No commitment,0.841696
+General,Intel,16,64,Google,Germany,n4-standard-16,1 year,0.5394016
+General,Intel,16,64,Google,Germany,n4-standard-16,3 years,0.38530304000000004
+General,Intel,16,64,Google,Germany,n4-standard-16,No commitment,0.856208
+General,Intel,16,64,Google,Spain,n4-standard-16,1 year,0.5394016
+General,Intel,16,64,Google,Spain,n4-standard-16,3 years,0.38530304000000004
+General,Intel,16,64,Google,Spain,n4-standard-16,No commitment,0.856208
+General,Intel,16,64,Google,UK,n4-standard-16,1 year,0.5211167999999999
+General,Intel,16,64,Google,UK,n4-standard-16,3 years,0.37224191999999995
+General,Intel,16,64,Google,UK,n4-standard-16,No commitment,0.827184
+General,Intel,16,64,Google,US East,n4-standard-16,1 year,0.45712
+General,Intel,16,64,Google,US East,n4-standard-16,3 years,0.326528
+General,Intel,16,64,Google,US East,n4-standard-16,No commitment,0.7256
+General,Intel,32,128,AWS,France,m7i.8xlarge,1 year,1.24098
+General,Intel,32,128,AWS,France,m7i.8xlarge,3 years,0.85731
+General,Intel,32,128,AWS,France,m7i.8xlarge,No commitment,1.8816
+General,Intel,32,128,AWS,Germany,m7i.8xlarge,1 year,1.27802
+General,Intel,32,128,AWS,Germany,m7i.8xlarge,3 years,0.87636
+General,Intel,32,128,AWS,Germany,m7i.8xlarge,No commitment,1.932
+General,Intel,32,128,AWS,Ireland,m7i.8xlarge,1 year,1.18911
+General,Intel,32,128,AWS,Ireland,m7i.8xlarge,3 years,0.81539
+General,Intel,32,128,AWS,Ireland,m7i.8xlarge,No commitment,1.7976
+General,Intel,32,128,AWS,Spain,m7i.8xlarge,1 year,1.18911
+General,Intel,32,128,AWS,Spain,m7i.8xlarge,3 years,0.81539
+General,Intel,32,128,AWS,Spain,m7i.8xlarge,No commitment,1.7976
+General,Intel,32,128,AWS,UK,m7i.8xlarge,1 year,1.23171
+General,Intel,32,128,AWS,UK,m7i.8xlarge,3 years,0.84779
+General,Intel,32,128,AWS,UK,m7i.8xlarge,No commitment,1.8648
+General,Intel,32,128,AWS,US East,m7i.8xlarge,1 year,1.06687
+General,Intel,32,128,AWS,US East,m7i.8xlarge,3 years,0.73157
+General,Intel,32,128,AWS,US East,m7i.8xlarge,No commitment,1.6128
+General,Intel,32,128,Azure,France,Standard_D32s_v6,1 year,1.166552511415525
+General,Intel,32,128,Azure,France,Standard_D32s_v6,3 years,0.73382800608828
+General,Intel,32,128,Azure,France,Standard_D32s_v6,No commitment,1.882
+General,Intel,32,128,Azure,Germany,Standard_D32s_v6,1 year,1.1979452054794522
+General,Intel,32,128,Azure,Germany,Standard_D32s_v6,3 years,0.7535388127853881
+General,Intel,32,128,Azure,Germany,Standard_D32s_v6,No commitment,1.932
+General,Intel,32,128,Azure,Ireland,Standard_D32s_v6,1 year,1.1146118721461187
+General,Intel,32,128,Azure,Ireland,Standard_D32s_v6,3 years,0.7011415525114155
+General,Intel,32,128,Azure,Ireland,Standard_D32s_v6,No commitment,1.798
+General,Intel,32,128,Azure,Spain,Standard_D32s_v6,1 year,1.1146118721461187
+General,Intel,32,128,Azure,Spain,Standard_D32s_v6,3 years,0.7011415525114155
+General,Intel,32,128,Azure,Spain,Standard_D32s_v6,No commitment,1.798
+General,Intel,32,128,Azure,UK,Standard_D32s_v6,1 year,1.1562785388127854
+General,Intel,32,128,Azure,UK,Standard_D32s_v6,3 years,0.7273211567732115
+General,Intel,32,128,Azure,UK,Standard_D32s_v6,No commitment,1.865
+General,Intel,32,128,Azure,US East,Standard_D32s_v6,1 year,0.9998858447488584
+General,Intel,32,128,Azure,US East,Standard_D32s_v6,3 years,0.6289954337899544
+General,Intel,32,128,Azure,US East,Standard_D32s_v6,No commitment,1.613
+General,Intel,32,128,Google,Belgium,n4-standard-32,1 year,1.0066698239999998
+General,Intel,32,128,Google,Belgium,n4-standard-32,3 years,0.719079936
+General,Intel,32,128,Google,Belgium,n4-standard-32,No commitment,1.597916352
+General,Intel,32,128,Google,France,n4-standard-32,1 year,1.0605184
+General,Intel,32,128,Google,France,n4-standard-32,3 years,0.7575449599999999
+General,Intel,32,128,Google,France,n4-standard-32,No commitment,1.683392
+General,Intel,32,128,Google,Germany,n4-standard-32,1 year,1.0788032
+General,Intel,32,128,Google,Germany,n4-standard-32,3 years,0.7706060800000001
+General,Intel,32,128,Google,Germany,n4-standard-32,No commitment,1.712416
+General,Intel,32,128,Google,Spain,n4-standard-32,1 year,1.0788032
+General,Intel,32,128,Google,Spain,n4-standard-32,3 years,0.7706060800000001
+General,Intel,32,128,Google,Spain,n4-standard-32,No commitment,1.712416
+General,Intel,32,128,Google,UK,n4-standard-32,1 year,1.0422335999999999
+General,Intel,32,128,Google,UK,n4-standard-32,3 years,0.7444838399999999
+General,Intel,32,128,Google,UK,n4-standard-32,No commitment,1.654368
+General,Intel,32,128,Google,US East,n4-standard-32,1 year,0.91424
+General,Intel,32,128,Google,US East,n4-standard-32,3 years,0.653056
+General,Intel,32,128,Google,US East,n4-standard-32,No commitment,1.4512
+Memory,Arm,2,16,AWS,France,r8g.large,1 year,0.09174
+Memory,Arm,2,16,AWS,France,r8g.large,3 years,0.06256
+Memory,Arm,2,16,AWS,France,r8g.large,No commitment,0.13838
+Memory,Arm,2,16,AWS,Germany,r8g.large,1 year,0.09401
+Memory,Arm,2,16,AWS,Germany,r8g.large,3 years,0.06447
+Memory,Arm,2,16,AWS,Germany,r8g.large,No commitment,0.14212
+Memory,Arm,2,16,AWS,Ireland,r8g.large,1 year,0.08721
+Memory,Arm,2,16,AWS,Ireland,r8g.large,3 years,0.0598
+Memory,Arm,2,16,AWS,Ireland,r8g.large,No commitment,0.13184
+Memory,Arm,2,16,AWS,Spain,r8g.large,1 year,0.0872
+Memory,Arm,2,16,AWS,Spain,r8g.large,3 years,0.05976
+Memory,Arm,2,16,AWS,Spain,r8g.large,No commitment,0.13178
+Memory,Arm,2,16,AWS,UK,r8g.large,1 year,0.09174
+Memory,Arm,2,16,AWS,UK,r8g.large,3 years,0.06256
+Memory,Arm,2,16,AWS,UK,r8g.large,No commitment,0.13838
+Memory,Arm,2,16,AWS,US East,r8g.large,1 year,0.07794
+Memory,Arm,2,16,AWS,US East,r8g.large,3 years,0.05344
+Memory,Arm,2,16,AWS,US East,r8g.large,No commitment,0.11782
+Memory,Arm,2,16,Azure,France,Standard_E2ps_v6,1 year,0.06358447488584475
+Memory,Arm,2,16,Azure,France,Standard_E2ps_v6,3 years,0.04098173515981735
+Memory,Arm,2,16,Azure,France,Standard_E2ps_v6,No commitment,0.108
+Memory,Arm,2,16,Azure,Germany,Standard_E2ps_v6,1 year,0.06506849315068493
+Memory,Arm,2,16,Azure,Germany,Standard_E2ps_v6,3 years,0.04189497716894977
+Memory,Arm,2,16,Azure,Germany,Standard_E2ps_v6,No commitment,0.11
+Memory,Arm,2,16,Azure,Ireland,Standard_E2ps_v6,1 year,0.060730593607305934
+Memory,Arm,2,16,Azure,Ireland,Standard_E2ps_v6,3 years,0.039155251141552515
+Memory,Arm,2,16,Azure,Ireland,Standard_E2ps_v6,No commitment,0.103
+Memory,Arm,2,16,Azure,Spain,Standard_E2ps_v6,1 year,0.060730593607305934
+Memory,Arm,2,16,Azure,Spain,Standard_E2ps_v6,3 years,0.039155251141552515
+Memory,Arm,2,16,Azure,Spain,Standard_E2ps_v6,No commitment,0.103
+Memory,Arm,2,16,Azure,UK,Standard_E2ps_v6,1 year,0.06267123287671234
+Memory,Arm,2,16,Azure,UK,Standard_E2ps_v6,3 years,0.04037290715372907
+Memory,Arm,2,16,Azure,UK,Standard_E2ps_v6,No commitment,0.106
+Memory,Arm,2,16,Azure,US East,Standard_E2ps_v6,1 year,0.054452054794520546
+Memory,Arm,2,16,Azure,US East,Standard_E2ps_v6,3 years,0.03504566210045662
+Memory,Arm,2,16,Azure,US East,Standard_E2ps_v6,No commitment,0.0922
+Memory,Arm,2,16,Google,Belgium,c4a-highmem-2,1 year,0.08555546
+Memory,Arm,2,16,Google,Belgium,c4a-highmem-2,3 years,0.058424399999999994
+Memory,Arm,2,16,Google,Belgium,c4a-highmem-2,No commitment,0.12979766
+Memory,Arm,2,16,Google,Germany,c4a-highmem-2,1 year,0.09169000000000001
+Memory,Arm,2,16,Google,Germany,c4a-highmem-2,3 years,0.062604
+Memory,Arm,2,16,Google,Germany,c4a-highmem-2,No commitment,0.139102
+Memory,Arm,2,16,Google,Spain,c4a-highmem-2,1 year,0.09169000000000001
+Memory,Arm,2,16,Google,Spain,c4a-highmem-2,3 years,0.062604
+Memory,Arm,2,16,Google,Spain,c4a-highmem-2,No commitment,0.139102
+Memory,Arm,2,16,Google,UK,c4a-highmem-2,1 year,0.08857200000000001
+Memory,Arm,2,16,Google,UK,c4a-highmem-2,3 years,0.060476
+Memory,Arm,2,16,Google,UK,c4a-highmem-2,No commitment,0.134376
+Memory,Arm,2,16,Google,US East,c4a-highmem-2,1 year,0.07769999999999999
+Memory,Arm,2,16,Google,US East,c4a-highmem-2,3 years,0.05306
+Memory,Arm,2,16,Google,US East,c4a-highmem-2,No commitment,0.11788
+Memory,Arm,4,32,AWS,France,r8g.xlarge,1 year,0.18349
+Memory,Arm,4,32,AWS,France,r8g.xlarge,3 years,0.12511
+Memory,Arm,4,32,AWS,France,r8g.xlarge,No commitment,0.27676
+Memory,Arm,4,32,AWS,Germany,r8g.xlarge,1 year,0.18802
+Memory,Arm,4,32,AWS,Germany,r8g.xlarge,3 years,0.12893
+Memory,Arm,4,32,AWS,Germany,r8g.xlarge,No commitment,0.28424
+Memory,Arm,4,32,AWS,Ireland,r8g.xlarge,1 year,0.17442
+Memory,Arm,4,32,AWS,Ireland,r8g.xlarge,3 years,0.11961
+Memory,Arm,4,32,AWS,Ireland,r8g.xlarge,No commitment,0.26368
+Memory,Arm,4,32,AWS,Spain,r8g.xlarge,1 year,0.1744
+Memory,Arm,4,32,AWS,Spain,r8g.xlarge,3 years,0.11951
+Memory,Arm,4,32,AWS,Spain,r8g.xlarge,No commitment,0.26356
+Memory,Arm,4,32,AWS,UK,r8g.xlarge,1 year,0.18348
+Memory,Arm,4,32,AWS,UK,r8g.xlarge,3 years,0.12512
+Memory,Arm,4,32,AWS,UK,r8g.xlarge,No commitment,0.27676
+Memory,Arm,4,32,AWS,US East,r8g.xlarge,1 year,0.15588
+Memory,Arm,4,32,AWS,US East,r8g.xlarge,3 years,0.10689
+Memory,Arm,4,32,AWS,US East,r8g.xlarge,No commitment,0.23564
+Memory,Arm,4,32,Azure,France,Standard_E4ps_v6,1 year,0.1271689497716895
+Memory,Arm,4,32,Azure,France,Standard_E4ps_v6,3 years,0.08192541856925419
+Memory,Arm,4,32,Azure,France,Standard_E4ps_v6,No commitment,0.216
+Memory,Arm,4,32,Azure,Germany,Standard_E4ps_v6,1 year,0.1300228310502283
+Memory,Arm,4,32,Azure,Germany,Standard_E4ps_v6,3 years,0.08375190258751902
+Memory,Arm,4,32,Azure,Germany,Standard_E4ps_v6,No commitment,0.22
+Memory,Arm,4,32,Azure,Ireland,Standard_E4ps_v6,1 year,0.12157534246575342
+Memory,Arm,4,32,Azure,Ireland,Standard_E4ps_v6,3 years,0.07827245053272451
+Memory,Arm,4,32,Azure,Ireland,Standard_E4ps_v6,No commitment,0.206
+Memory,Arm,4,32,Azure,Spain,Standard_E4ps_v6,1 year,0.12157534246575342
+Memory,Arm,4,32,Azure,Spain,Standard_E4ps_v6,3 years,0.07827245053272451
+Memory,Arm,4,32,Azure,Spain,Standard_E4ps_v6,No commitment,0.206
+Memory,Arm,4,32,Azure,UK,Standard_E4ps_v6,1 year,0.12534246575342467
+Memory,Arm,4,32,Azure,UK,Standard_E4ps_v6,3 years,0.08070776255707762
+Memory,Arm,4,32,Azure,UK,Standard_E4ps_v6,No commitment,0.212
+Memory,Arm,4,32,Azure,US East,Standard_E4ps_v6,1 year,0.10878995433789955
+Memory,Arm,4,32,Azure,US East,Standard_E4ps_v6,3 years,0.07005327245053272
+Memory,Arm,4,32,Azure,US East,Standard_E4ps_v6,No commitment,0.184
+Memory,Arm,4,32,Google,Belgium,c4a-highmem-4,1 year,0.17111092
+Memory,Arm,4,32,Google,Belgium,c4a-highmem-4,3 years,0.11684879999999999
+Memory,Arm,4,32,Google,Belgium,c4a-highmem-4,No commitment,0.25959532
+Memory,Arm,4,32,Google,Germany,c4a-highmem-4,1 year,0.18338000000000002
+Memory,Arm,4,32,Google,Germany,c4a-highmem-4,3 years,0.125208
+Memory,Arm,4,32,Google,Germany,c4a-highmem-4,No commitment,0.278204
+Memory,Arm,4,32,Google,Spain,c4a-highmem-4,1 year,0.18338000000000002
+Memory,Arm,4,32,Google,Spain,c4a-highmem-4,3 years,0.125208
+Memory,Arm,4,32,Google,Spain,c4a-highmem-4,No commitment,0.278204
+Memory,Arm,4,32,Google,UK,c4a-highmem-4,1 year,0.17714400000000002
+Memory,Arm,4,32,Google,UK,c4a-highmem-4,3 years,0.120952
+Memory,Arm,4,32,Google,UK,c4a-highmem-4,No commitment,0.268752
+Memory,Arm,4,32,Google,US East,c4a-highmem-4,1 year,0.15539999999999998
+Memory,Arm,4,32,Google,US East,c4a-highmem-4,3 years,0.10612
+Memory,Arm,4,32,Google,US East,c4a-highmem-4,No commitment,0.23576
+Memory,Arm,8,64,AWS,France,r8g.2xlarge,1 year,0.36698
+Memory,Arm,8,64,AWS,France,r8g.2xlarge,3 years,0.25023
+Memory,Arm,8,64,AWS,France,r8g.2xlarge,No commitment,0.55352
+Memory,Arm,8,64,AWS,Germany,r8g.2xlarge,1 year,0.37605
+Memory,Arm,8,64,AWS,Germany,r8g.2xlarge,3 years,0.25786
+Memory,Arm,8,64,AWS,Germany,r8g.2xlarge,No commitment,0.56848
+Memory,Arm,8,64,AWS,Ireland,r8g.2xlarge,1 year,0.34885
+Memory,Arm,8,64,AWS,Ireland,r8g.2xlarge,3 years,0.23921
+Memory,Arm,8,64,AWS,Ireland,r8g.2xlarge,No commitment,0.52736
+Memory,Arm,8,64,AWS,Spain,r8g.2xlarge,1 year,0.34881
+Memory,Arm,8,64,AWS,Spain,r8g.2xlarge,3 years,0.23903
+Memory,Arm,8,64,AWS,Spain,r8g.2xlarge,No commitment,0.52712
+Memory,Arm,8,64,AWS,UK,r8g.2xlarge,1 year,0.36697
+Memory,Arm,8,64,AWS,UK,r8g.2xlarge,3 years,0.25024
+Memory,Arm,8,64,AWS,UK,r8g.2xlarge,No commitment,0.55352
+Memory,Arm,8,64,AWS,US East,r8g.2xlarge,1 year,0.31175
+Memory,Arm,8,64,AWS,US East,r8g.2xlarge,3 years,0.21377
+Memory,Arm,8,64,AWS,US East,r8g.2xlarge,No commitment,0.47128
+Memory,Arm,8,64,Azure,France,Standard_E8ps_v6,1 year,0.25445205479452054
+Memory,Arm,8,64,Azure,France,Standard_E8ps_v6,3 years,0.16385083713850837
+Memory,Arm,8,64,Azure,France,Standard_E8ps_v6,No commitment,0.431
+Memory,Arm,8,64,Azure,Germany,Standard_E8ps_v6,1 year,0.2600456621004566
+Memory,Arm,8,64,Azure,Germany,Standard_E8ps_v6,3 years,0.16750380517503805
+Memory,Arm,8,64,Azure,Germany,Standard_E8ps_v6,No commitment,0.441
+Memory,Arm,8,64,Azure,Ireland,Standard_E8ps_v6,1 year,0.2430365296803653
+Memory,Arm,8,64,Azure,Ireland,Standard_E8ps_v6,3 years,0.15654490106544902
+Memory,Arm,8,64,Azure,Ireland,Standard_E8ps_v6,No commitment,0.412
+Memory,Arm,8,64,Azure,Spain,Standard_E8ps_v6,1 year,0.2430365296803653
+Memory,Arm,8,64,Azure,Spain,Standard_E8ps_v6,3 years,0.15654490106544902
+Memory,Arm,8,64,Azure,Spain,Standard_E8ps_v6,No commitment,0.412
+Memory,Arm,8,64,Azure,UK,Standard_E8ps_v6,1 year,0.25068493150684934
+Memory,Arm,8,64,Azure,UK,Standard_E8ps_v6,3 years,0.16141552511415524
+Memory,Arm,8,64,Azure,UK,Standard_E8ps_v6,No commitment,0.425
+Memory,Arm,8,64,Azure,US East,Standard_E8ps_v6,1 year,0.2175799086757991
+Memory,Arm,8,64,Azure,US East,Standard_E8ps_v6,3 years,0.14014459665144596
+Memory,Arm,8,64,Azure,US East,Standard_E8ps_v6,No commitment,0.369
+Memory,Arm,8,64,Google,Belgium,c4a-highmem-8,1 year,0.34222184
+Memory,Arm,8,64,Google,Belgium,c4a-highmem-8,3 years,0.23369759999999998
+Memory,Arm,8,64,Google,Belgium,c4a-highmem-8,No commitment,0.51919064
+Memory,Arm,8,64,Google,Germany,c4a-highmem-8,1 year,0.36676000000000003
+Memory,Arm,8,64,Google,Germany,c4a-highmem-8,3 years,0.250416
+Memory,Arm,8,64,Google,Germany,c4a-highmem-8,No commitment,0.556408
+Memory,Arm,8,64,Google,Spain,c4a-highmem-8,1 year,0.36676000000000003
+Memory,Arm,8,64,Google,Spain,c4a-highmem-8,3 years,0.250416
+Memory,Arm,8,64,Google,Spain,c4a-highmem-8,No commitment,0.556408
+Memory,Arm,8,64,Google,UK,c4a-highmem-8,1 year,0.35428800000000005
+Memory,Arm,8,64,Google,UK,c4a-highmem-8,3 years,0.241904
+Memory,Arm,8,64,Google,UK,c4a-highmem-8,No commitment,0.537504
+Memory,Arm,8,64,Google,US East,c4a-highmem-8,1 year,0.31079999999999997
+Memory,Arm,8,64,Google,US East,c4a-highmem-8,3 years,0.21224
+Memory,Arm,8,64,Google,US East,c4a-highmem-8,No commitment,0.47152
+Memory,Arm,16,128,AWS,France,r8g.4xlarge,1 year,0.73396
+Memory,Arm,16,128,AWS,France,r8g.4xlarge,3 years,0.50046
+Memory,Arm,16,128,AWS,France,r8g.4xlarge,No commitment,1.10704
+Memory,Arm,16,128,AWS,Germany,r8g.4xlarge,1 year,0.7521
+Memory,Arm,16,128,AWS,Germany,r8g.4xlarge,3 years,0.51573
+Memory,Arm,16,128,AWS,Germany,r8g.4xlarge,No commitment,1.13696
+Memory,Arm,16,128,AWS,Ireland,r8g.4xlarge,1 year,0.6977
+Memory,Arm,16,128,AWS,Ireland,r8g.4xlarge,3 years,0.47842
+Memory,Arm,16,128,AWS,Ireland,r8g.4xlarge,No commitment,1.05472
+Memory,Arm,16,128,AWS,Spain,r8g.4xlarge,1 year,0.69762
+Memory,Arm,16,128,AWS,Spain,r8g.4xlarge,3 years,0.47805
+Memory,Arm,16,128,AWS,Spain,r8g.4xlarge,No commitment,1.05424
+Memory,Arm,16,128,AWS,UK,r8g.4xlarge,1 year,0.73393
+Memory,Arm,16,128,AWS,UK,r8g.4xlarge,3 years,0.50048
+Memory,Arm,16,128,AWS,UK,r8g.4xlarge,No commitment,1.10704
+Memory,Arm,16,128,AWS,US East,r8g.4xlarge,1 year,0.6235
+Memory,Arm,16,128,AWS,US East,r8g.4xlarge,3 years,0.42755
+Memory,Arm,16,128,AWS,US East,r8g.4xlarge,No commitment,0.94256
+Memory,Arm,16,128,Azure,France,Standard_E16ps_v6,1 year,0.5087899543378995
+Memory,Arm,16,128,Azure,France,Standard_E16ps_v6,3 years,0.32770167427701674
+Memory,Arm,16,128,Azure,France,Standard_E16ps_v6,No commitment,0.862
+Memory,Arm,16,128,Azure,Germany,Standard_E16ps_v6,1 year,0.5200913242009132
+Memory,Arm,16,128,Azure,Germany,Standard_E16ps_v6,3 years,0.3350076103500761
+Memory,Arm,16,128,Azure,Germany,Standard_E16ps_v6,No commitment,0.882
+Memory,Arm,16,128,Azure,Ireland,Standard_E16ps_v6,1 year,0.48618721461187214
+Memory,Arm,16,128,Azure,Ireland,Standard_E16ps_v6,3 years,0.31312785388127856
+Memory,Arm,16,128,Azure,Ireland,Standard_E16ps_v6,No commitment,0.824
+Memory,Arm,16,128,Azure,Spain,Standard_E16ps_v6,1 year,0.48618721461187214
+Memory,Arm,16,128,Azure,Spain,Standard_E16ps_v6,3 years,0.31312785388127856
+Memory,Arm,16,128,Azure,Spain,Standard_E16ps_v6,No commitment,0.824
+Memory,Arm,16,128,Azure,UK,Standard_E16ps_v6,1 year,0.5012557077625571
+Memory,Arm,16,128,Azure,UK,Standard_E16ps_v6,3 years,0.3228310502283105
+Memory,Arm,16,128,Azure,UK,Standard_E16ps_v6,No commitment,0.85
+Memory,Arm,16,128,Azure,US East,Standard_E16ps_v6,1 year,0.4351598173515982
+Memory,Arm,16,128,Azure,US East,Standard_E16ps_v6,3 years,0.2802891933028919
+Memory,Arm,16,128,Azure,US East,Standard_E16ps_v6,No commitment,0.738
+Memory,Arm,16,128,Google,Belgium,c4a-highmem-16,1 year,0.68444368
+Memory,Arm,16,128,Google,Belgium,c4a-highmem-16,3 years,0.46739519999999996
+Memory,Arm,16,128,Google,Belgium,c4a-highmem-16,No commitment,1.03838128
+Memory,Arm,16,128,Google,Germany,c4a-highmem-16,1 year,0.7335200000000001
+Memory,Arm,16,128,Google,Germany,c4a-highmem-16,3 years,0.500832
+Memory,Arm,16,128,Google,Germany,c4a-highmem-16,No commitment,1.112816
+Memory,Arm,16,128,Google,Spain,c4a-highmem-16,1 year,0.7335200000000001
+Memory,Arm,16,128,Google,Spain,c4a-highmem-16,3 years,0.500832
+Memory,Arm,16,128,Google,Spain,c4a-highmem-16,No commitment,1.112816
+Memory,Arm,16,128,Google,UK,c4a-highmem-16,1 year,0.7085760000000001
+Memory,Arm,16,128,Google,UK,c4a-highmem-16,3 years,0.483808
+Memory,Arm,16,128,Google,UK,c4a-highmem-16,No commitment,1.075008
+Memory,Arm,16,128,Google,US East,c4a-highmem-16,1 year,0.6215999999999999
+Memory,Arm,16,128,Google,US East,c4a-highmem-16,3 years,0.42448
+Memory,Arm,16,128,Google,US East,c4a-highmem-16,No commitment,0.94304
+Memory,Arm,32,256,AWS,France,r8g.8xlarge,1 year,1.46791
+Memory,Arm,32,256,AWS,France,r8g.8xlarge,3 years,1.00091
+Memory,Arm,32,256,AWS,France,r8g.8xlarge,No commitment,2.21408
+Memory,Arm,32,256,AWS,Germany,r8g.8xlarge,1 year,1.5042
+Memory,Arm,32,256,AWS,Germany,r8g.8xlarge,3 years,1.03145
+Memory,Arm,32,256,AWS,Germany,r8g.8xlarge,No commitment,2.27392
+Memory,Arm,32,256,AWS,Ireland,r8g.8xlarge,1 year,1.39539
+Memory,Arm,32,256,AWS,Ireland,r8g.8xlarge,3 years,0.95684
+Memory,Arm,32,256,AWS,Ireland,r8g.8xlarge,No commitment,2.10944
+Memory,Arm,32,256,AWS,Spain,r8g.8xlarge,1 year,1.39524
+Memory,Arm,32,256,AWS,Spain,r8g.8xlarge,3 years,0.9561
+Memory,Arm,32,256,AWS,Spain,r8g.8xlarge,No commitment,2.10848
+Memory,Arm,32,256,AWS,UK,r8g.8xlarge,1 year,1.46787
+Memory,Arm,32,256,AWS,UK,r8g.8xlarge,3 years,1.00096
+Memory,Arm,32,256,AWS,UK,r8g.8xlarge,No commitment,2.21408
+Memory,Arm,32,256,AWS,US East,r8g.8xlarge,1 year,1.24701
+Memory,Arm,32,256,AWS,US East,r8g.8xlarge,3 years,0.85509
+Memory,Arm,32,256,AWS,US East,r8g.8xlarge,No commitment,1.88512
+Memory,Arm,32,256,Azure,France,Standard_E32ps_v6,1 year,1.017579908675799
+Memory,Arm,32,256,Azure,France,Standard_E32ps_v6,3 years,0.655441400304414
+Memory,Arm,32,256,Azure,France,Standard_E32ps_v6,No commitment,1.725
+Memory,Arm,32,256,Azure,Germany,Standard_E32ps_v6,1 year,1.040296803652968
+Memory,Arm,32,256,Azure,Germany,Standard_E32ps_v6,3 years,0.6700152207001522
+Memory,Arm,32,256,Azure,Germany,Standard_E32ps_v6,No commitment,1.763
+Memory,Arm,32,256,Azure,Ireland,Standard_E32ps_v6,1 year,0.9723744292237443
+Memory,Arm,32,256,Azure,Ireland,Standard_E32ps_v6,3 years,0.6262557077625571
+Memory,Arm,32,256,Azure,Ireland,Standard_E32ps_v6,No commitment,1.648
+Memory,Arm,32,256,Azure,Spain,Standard_E32ps_v6,1 year,0.9723744292237443
+Memory,Arm,32,256,Azure,Spain,Standard_E32ps_v6,3 years,0.6262557077625571
+Memory,Arm,32,256,Azure,Spain,Standard_E32ps_v6,No commitment,1.648
+Memory,Arm,32,256,Azure,UK,Standard_E32ps_v6,1 year,1.0025114155251142
+Memory,Arm,32,256,Azure,UK,Standard_E32ps_v6,3 years,0.6457001522070015
+Memory,Arm,32,256,Azure,UK,Standard_E32ps_v6,No commitment,1.699
+Memory,Arm,32,256,Azure,US East,Standard_E32ps_v6,1 year,0.8703196347031964
+Memory,Arm,32,256,Azure,US East,Standard_E32ps_v6,3 years,0.5605783866057839
+Memory,Arm,32,256,Azure,US East,Standard_E32ps_v6,No commitment,1.475
+Memory,Arm,32,256,Google,Belgium,c4a-highmem-32,1 year,1.36888736
+Memory,Arm,32,256,Google,Belgium,c4a-highmem-32,3 years,0.9347903999999999
+Memory,Arm,32,256,Google,Belgium,c4a-highmem-32,No commitment,2.07676256
+Memory,Arm,32,256,Google,Germany,c4a-highmem-32,1 year,1.4670400000000001
+Memory,Arm,32,256,Google,Germany,c4a-highmem-32,3 years,1.001664
+Memory,Arm,32,256,Google,Germany,c4a-highmem-32,No commitment,2.225632
+Memory,Arm,32,256,Google,Spain,c4a-highmem-32,1 year,1.4670400000000001
+Memory,Arm,32,256,Google,Spain,c4a-highmem-32,3 years,1.001664
+Memory,Arm,32,256,Google,Spain,c4a-highmem-32,No commitment,2.225632
+Memory,Arm,32,256,Google,UK,c4a-highmem-32,1 year,1.4171520000000002
+Memory,Arm,32,256,Google,UK,c4a-highmem-32,3 years,0.967616
+Memory,Arm,32,256,Google,UK,c4a-highmem-32,No commitment,2.150016
+Memory,Arm,32,256,Google,US East,c4a-highmem-32,1 year,1.2431999999999999
+Memory,Arm,32,256,Google,US East,c4a-highmem-32,3 years,0.84896
+Memory,Arm,32,256,Google,US East,c4a-highmem-32,No commitment,1.88608
+Memory,Intel,2,16,AWS,France,r7i.large,1 year,0.10303
+Memory,Intel,2,16,AWS,France,r7i.large,3 years,0.07025
+Memory,Intel,2,16,AWS,France,r7i.large,No commitment,0.1554
+Memory,Intel,2,16,AWS,Germany,r7i.large,1 year,0.10558
+Memory,Intel,2,16,AWS,Germany,r7i.large,3 years,0.07239
+Memory,Intel,2,16,AWS,Germany,r7i.large,No commitment,0.1596
+Memory,Intel,2,16,AWS,Ireland,r7i.large,1 year,0.09794
+Memory,Intel,2,16,AWS,Ireland,r7i.large,3 years,0.06716
+Memory,Intel,2,16,AWS,Ireland,r7i.large,No commitment,0.14805
+Memory,Intel,2,16,AWS,Spain,r7i.large,1 year,0.09794
+Memory,Intel,2,16,AWS,Spain,r7i.large,3 years,0.06716
+Memory,Intel,2,16,AWS,Spain,r7i.large,No commitment,0.14805
+Memory,Intel,2,16,AWS,UK,r7i.large,1 year,0.10303
+Memory,Intel,2,16,AWS,UK,r7i.large,3 years,0.07025
+Memory,Intel,2,16,AWS,UK,r7i.large,No commitment,0.1554
+Memory,Intel,2,16,AWS,US East,r7i.large,1 year,0.08752
+Memory,Intel,2,16,AWS,US East,r7i.large,3 years,0.06001
+Memory,Intel,2,16,AWS,US East,r7i.large,No commitment,0.1323
+Memory,Intel,2,16,Azure,France,Standard_E2s_v6,1 year,0.09634703196347032
+Memory,Intel,2,16,Azure,France,Standard_E2s_v6,3 years,0.060616438356164384
+Memory,Intel,2,16,Azure,France,Standard_E2s_v6,No commitment,0.155
+Memory,Intel,2,16,Azure,Germany,Standard_E2s_v6,1 year,0.09897260273972602
+Memory,Intel,2,16,Azure,Germany,Standard_E2s_v6,3 years,0.062252663622526634
+Memory,Intel,2,16,Azure,Germany,Standard_E2s_v6,No commitment,0.16
+Memory,Intel,2,16,Azure,Ireland,Standard_E2s_v6,1 year,0.09178082191780822
+Memory,Intel,2,16,Azure,Ireland,Standard_E2s_v6,3 years,0.05772450532724505
+Memory,Intel,2,16,Azure,Ireland,Standard_E2s_v6,No commitment,0.148
+Memory,Intel,2,16,Azure,Spain,Standard_E2s_v6,1 year,0.09178082191780822
+Memory,Intel,2,16,Azure,Spain,Standard_E2s_v6,3 years,0.05772450532724505
+Memory,Intel,2,16,Azure,Spain,Standard_E2s_v6,No commitment,0.148
+Memory,Intel,2,16,Azure,UK,Standard_E2s_v6,1 year,0.09634703196347032
+Memory,Intel,2,16,Azure,UK,Standard_E2s_v6,3 years,0.060616438356164384
+Memory,Intel,2,16,Azure,UK,Standard_E2s_v6,No commitment,0.155
+Memory,Intel,2,16,Azure,US East,Standard_E2s_v6,1 year,0.08207762557077626
+Memory,Intel,2,16,Azure,US East,Standard_E2s_v6,3 years,0.051598173515981734
+Memory,Intel,2,16,Azure,US East,Standard_E2s_v6,No commitment,0.132
+Memory,Intel,2,16,Google,Belgium,n4-highmem-2,1 year,0.082560488
+Memory,Intel,2,16,Google,Belgium,n4-highmem-2,3 years,0.058974912
+Memory,Intel,2,16,Google,Belgium,n4-highmem-2,No commitment,0.131052924
+Memory,Intel,2,16,Google,France,n4-highmem-2,1 year,0.08697679999999999
+Memory,Intel,2,16,Google,France,n4-highmem-2,3 years,0.0621296
+Memory,Intel,2,16,Google,France,n4-highmem-2,No commitment,0.1380632
+Memory,Intel,2,16,Google,Germany,n4-highmem-2,1 year,0.0884764
+Memory,Intel,2,16,Google,Germany,n4-highmem-2,3 years,0.0632008
+Memory,Intel,2,16,Google,Germany,n4-highmem-2,No commitment,0.1404436
+Memory,Intel,2,16,Google,Spain,n4-highmem-2,1 year,0.0884764
+Memory,Intel,2,16,Google,Spain,n4-highmem-2,3 years,0.0632008
+Memory,Intel,2,16,Google,Spain,n4-highmem-2,No commitment,0.1404436
+Memory,Intel,2,16,Google,UK,n4-highmem-2,1 year,0.0854772
+Memory,Intel,2,16,Google,UK,n4-highmem-2,3 years,0.0610584
+Memory,Intel,2,16,Google,UK,n4-highmem-2,No commitment,0.1356828
+Memory,Intel,2,16,Google,US East,n4-highmem-2,1 year,0.07497999999999999
+Memory,Intel,2,16,Google,US East,n4-highmem-2,3 years,0.053559999999999997
+Memory,Intel,2,16,Google,US East,n4-highmem-2,No commitment,0.11902
+Memory,Intel,4,32,AWS,France,r7i.xlarge,1 year,0.20606
+Memory,Intel,4,32,AWS,France,r7i.xlarge,3 years,0.1405
+Memory,Intel,4,32,AWS,France,r7i.xlarge,No commitment,0.3108
+Memory,Intel,4,32,AWS,Germany,r7i.xlarge,1 year,0.21115
+Memory,Intel,4,32,AWS,Germany,r7i.xlarge,3 years,0.14479
+Memory,Intel,4,32,AWS,Germany,r7i.xlarge,No commitment,0.3192
+Memory,Intel,4,32,AWS,Ireland,r7i.xlarge,1 year,0.19587
+Memory,Intel,4,32,AWS,Ireland,r7i.xlarge,3 years,0.13431
+Memory,Intel,4,32,AWS,Ireland,r7i.xlarge,No commitment,0.2961
+Memory,Intel,4,32,AWS,Spain,r7i.xlarge,1 year,0.19587
+Memory,Intel,4,32,AWS,Spain,r7i.xlarge,3 years,0.13431
+Memory,Intel,4,32,AWS,Spain,r7i.xlarge,No commitment,0.2961
+Memory,Intel,4,32,AWS,UK,r7i.xlarge,1 year,0.20606
+Memory,Intel,4,32,AWS,UK,r7i.xlarge,3 years,0.1405
+Memory,Intel,4,32,AWS,UK,r7i.xlarge,No commitment,0.3108
+Memory,Intel,4,32,AWS,US East,r7i.xlarge,1 year,0.17503
+Memory,Intel,4,32,AWS,US East,r7i.xlarge,3 years,0.12002
+Memory,Intel,4,32,AWS,US East,r7i.xlarge,No commitment,0.2646
+Memory,Intel,4,32,Azure,France,Standard_E4s_v6,1 year,0.19269406392694063
+Memory,Intel,4,32,Azure,France,Standard_E4s_v6,3 years,0.12119482496194825
+Memory,Intel,4,32,Azure,France,Standard_E4s_v6,No commitment,0.311
+Memory,Intel,4,32,Azure,Germany,Standard_E4s_v6,1 year,0.19794520547945205
+Memory,Intel,4,32,Azure,Germany,Standard_E4s_v6,3 years,0.12450532724505327
+Memory,Intel,4,32,Azure,Germany,Standard_E4s_v6,No commitment,0.319
+Memory,Intel,4,32,Azure,Ireland,Standard_E4s_v6,1 year,0.18356164383561643
+Memory,Intel,4,32,Azure,Ireland,Standard_E4s_v6,3 years,0.11548706240487062
+Memory,Intel,4,32,Azure,Ireland,Standard_E4s_v6,No commitment,0.296
+Memory,Intel,4,32,Azure,Spain,Standard_E4s_v6,1 year,0.18356164383561643
+Memory,Intel,4,32,Azure,Spain,Standard_E4s_v6,3 years,0.11548706240487062
+Memory,Intel,4,32,Azure,Spain,Standard_E4s_v6,No commitment,0.296
+Memory,Intel,4,32,Azure,UK,Standard_E4s_v6,1 year,0.19269406392694063
+Memory,Intel,4,32,Azure,UK,Standard_E4s_v6,3 years,0.12119482496194825
+Memory,Intel,4,32,Azure,UK,Standard_E4s_v6,No commitment,0.311
+Memory,Intel,4,32,Azure,US East,Standard_E4s_v6,1 year,0.16404109589041097
+Memory,Intel,4,32,Azure,US East,Standard_E4s_v6,3 years,0.10319634703196347
+Memory,Intel,4,32,Azure,US East,Standard_E4s_v6,No commitment,0.265
+Memory,Intel,4,32,Google,Belgium,n4-highmem-4,1 year,0.165120976
+Memory,Intel,4,32,Google,Belgium,n4-highmem-4,3 years,0.117949824
+Memory,Intel,4,32,Google,Belgium,n4-highmem-4,No commitment,0.262105848
+Memory,Intel,4,32,Google,France,n4-highmem-4,1 year,0.17395359999999999
+Memory,Intel,4,32,Google,France,n4-highmem-4,3 years,0.1242592
+Memory,Intel,4,32,Google,France,n4-highmem-4,No commitment,0.2761264
+Memory,Intel,4,32,Google,Germany,n4-highmem-4,1 year,0.1769528
+Memory,Intel,4,32,Google,Germany,n4-highmem-4,3 years,0.1264016
+Memory,Intel,4,32,Google,Germany,n4-highmem-4,No commitment,0.2808872
+Memory,Intel,4,32,Google,Spain,n4-highmem-4,1 year,0.1769528
+Memory,Intel,4,32,Google,Spain,n4-highmem-4,3 years,0.1264016
+Memory,Intel,4,32,Google,Spain,n4-highmem-4,No commitment,0.2808872
+Memory,Intel,4,32,Google,UK,n4-highmem-4,1 year,0.1709544
+Memory,Intel,4,32,Google,UK,n4-highmem-4,3 years,0.1221168
+Memory,Intel,4,32,Google,UK,n4-highmem-4,No commitment,0.2713656
+Memory,Intel,4,32,Google,US East,n4-highmem-4,1 year,0.14995999999999998
+Memory,Intel,4,32,Google,US East,n4-highmem-4,3 years,0.10711999999999999
+Memory,Intel,4,32,Google,US East,n4-highmem-4,No commitment,0.23804
+Memory,Intel,8,64,AWS,France,r7i.2xlarge,1 year,0.41212
+Memory,Intel,8,64,AWS,France,r7i.2xlarge,3 years,0.281
+Memory,Intel,8,64,AWS,France,r7i.2xlarge,No commitment,0.6216
+Memory,Intel,8,64,AWS,Germany,r7i.2xlarge,1 year,0.4223
+Memory,Intel,8,64,AWS,Germany,r7i.2xlarge,3 years,0.28958
+Memory,Intel,8,64,AWS,Germany,r7i.2xlarge,No commitment,0.6384
+Memory,Intel,8,64,AWS,Ireland,r7i.2xlarge,1 year,0.39174
+Memory,Intel,8,64,AWS,Ireland,r7i.2xlarge,3 years,0.26862
+Memory,Intel,8,64,AWS,Ireland,r7i.2xlarge,No commitment,0.5922
+Memory,Intel,8,64,AWS,Spain,r7i.2xlarge,1 year,0.39174
+Memory,Intel,8,64,AWS,Spain,r7i.2xlarge,3 years,0.26862
+Memory,Intel,8,64,AWS,Spain,r7i.2xlarge,No commitment,0.5922
+Memory,Intel,8,64,AWS,UK,r7i.2xlarge,1 year,0.41212
+Memory,Intel,8,64,AWS,UK,r7i.2xlarge,3 years,0.281
+Memory,Intel,8,64,AWS,UK,r7i.2xlarge,No commitment,0.6216
+Memory,Intel,8,64,AWS,US East,r7i.2xlarge,1 year,0.35007
+Memory,Intel,8,64,AWS,US East,r7i.2xlarge,3 years,0.24005
+Memory,Intel,8,64,AWS,US East,r7i.2xlarge,No commitment,0.5292
+Memory,Intel,8,64,Azure,France,Standard_E8s_v6,1 year,0.38538812785388127
+Memory,Intel,8,64,Azure,France,Standard_E8s_v6,3 years,0.24242770167427702
+Memory,Intel,8,64,Azure,France,Standard_E8s_v6,No commitment,0.622
+Memory,Intel,8,64,Azure,Germany,Standard_E8s_v6,1 year,0.39577625570776254
+Memory,Intel,8,64,Azure,Germany,Standard_E8s_v6,3 years,0.24897260273972602
+Memory,Intel,8,64,Azure,Germany,Standard_E8s_v6,No commitment,0.638
+Memory,Intel,8,64,Azure,Ireland,Standard_E8s_v6,1 year,0.3672374429223744
+Memory,Intel,8,64,Azure,Ireland,Standard_E8s_v6,3 years,0.23097412480974125
+Memory,Intel,8,64,Azure,Ireland,Standard_E8s_v6,No commitment,0.592
+Memory,Intel,8,64,Azure,Spain,Standard_E8s_v6,1 year,0.3672374429223744
+Memory,Intel,8,64,Azure,Spain,Standard_E8s_v6,3 years,0.23097412480974125
+Memory,Intel,8,64,Azure,Spain,Standard_E8s_v6,No commitment,0.592
+Memory,Intel,8,64,Azure,UK,Standard_E8s_v6,1 year,0.38538812785388127
+Memory,Intel,8,64,Azure,UK,Standard_E8s_v6,3 years,0.24242770167427702
+Memory,Intel,8,64,Azure,UK,Standard_E8s_v6,No commitment,0.622
+Memory,Intel,8,64,Azure,US East,Standard_E8s_v6,1 year,0.32808219178082193
+Memory,Intel,8,64,Azure,US East,Standard_E8s_v6,3 years,0.20639269406392693
+Memory,Intel,8,64,Azure,US East,Standard_E8s_v6,No commitment,0.529
+Memory,Intel,8,64,Google,Belgium,n4-highmem-8,1 year,0.330241952
+Memory,Intel,8,64,Google,Belgium,n4-highmem-8,3 years,0.235899648
+Memory,Intel,8,64,Google,Belgium,n4-highmem-8,No commitment,0.524211696
+Memory,Intel,8,64,Google,France,n4-highmem-8,1 year,0.34790719999999997
+Memory,Intel,8,64,Google,France,n4-highmem-8,3 years,0.2485184
+Memory,Intel,8,64,Google,France,n4-highmem-8,No commitment,0.5522528
+Memory,Intel,8,64,Google,Germany,n4-highmem-8,1 year,0.3539056
+Memory,Intel,8,64,Google,Germany,n4-highmem-8,3 years,0.2528032
+Memory,Intel,8,64,Google,Germany,n4-highmem-8,No commitment,0.5617744
+Memory,Intel,8,64,Google,Spain,n4-highmem-8,1 year,0.3539056
+Memory,Intel,8,64,Google,Spain,n4-highmem-8,3 years,0.2528032
+Memory,Intel,8,64,Google,Spain,n4-highmem-8,No commitment,0.5617744
+Memory,Intel,8,64,Google,UK,n4-highmem-8,1 year,0.3419088
+Memory,Intel,8,64,Google,UK,n4-highmem-8,3 years,0.2442336
+Memory,Intel,8,64,Google,UK,n4-highmem-8,No commitment,0.5427312
+Memory,Intel,8,64,Google,US East,n4-highmem-8,1 year,0.29991999999999996
+Memory,Intel,8,64,Google,US East,n4-highmem-8,3 years,0.21423999999999999
+Memory,Intel,8,64,Google,US East,n4-highmem-8,No commitment,0.47608
+Memory,Intel,16,128,AWS,France,r7i.4xlarge,1 year,0.82423
+Memory,Intel,16,128,AWS,France,r7i.4xlarge,3 years,0.56201
+Memory,Intel,16,128,AWS,France,r7i.4xlarge,No commitment,1.2432
+Memory,Intel,16,128,AWS,Germany,r7i.4xlarge,1 year,0.8446
+Memory,Intel,16,128,AWS,Germany,r7i.4xlarge,3 years,0.57916
+Memory,Intel,16,128,AWS,Germany,r7i.4xlarge,No commitment,1.2768
+Memory,Intel,16,128,AWS,Ireland,r7i.4xlarge,1 year,0.78348
+Memory,Intel,16,128,AWS,Ireland,r7i.4xlarge,3 years,0.53724
+Memory,Intel,16,128,AWS,Ireland,r7i.4xlarge,No commitment,1.1844
+Memory,Intel,16,128,AWS,Spain,r7i.4xlarge,1 year,0.78348
+Memory,Intel,16,128,AWS,Spain,r7i.4xlarge,3 years,0.53724
+Memory,Intel,16,128,AWS,Spain,r7i.4xlarge,No commitment,1.1844
+Memory,Intel,16,128,AWS,UK,r7i.4xlarge,1 year,0.82423
+Memory,Intel,16,128,AWS,UK,r7i.4xlarge,3 years,0.56201
+Memory,Intel,16,128,AWS,UK,r7i.4xlarge,No commitment,1.2432
+Memory,Intel,16,128,AWS,US East,r7i.4xlarge,1 year,0.70013
+Memory,Intel,16,128,AWS,US East,r7i.4xlarge,3 years,0.48009
+Memory,Intel,16,128,AWS,US East,r7i.4xlarge,No commitment,1.0584
+Memory,Intel,16,128,Azure,France,Standard_E16s_v6,1 year,0.7707762557077625
+Memory,Intel,16,128,Azure,France,Standard_E16s_v6,3 years,0.48485540334855404
+Memory,Intel,16,128,Azure,France,Standard_E16s_v6,No commitment,1.243
+Memory,Intel,16,128,Azure,Germany,Standard_E16s_v6,1 year,0.7916666666666666
+Memory,Intel,16,128,Azure,Germany,Standard_E16s_v6,3 years,0.49794520547945204
+Memory,Intel,16,128,Azure,Germany,Standard_E16s_v6,No commitment,1.277
+Memory,Intel,16,128,Azure,Ireland,Standard_E16s_v6,1 year,0.7343607305936073
+Memory,Intel,16,128,Azure,Ireland,Standard_E16s_v6,3 years,0.4619482496194825
+Memory,Intel,16,128,Azure,Ireland,Standard_E16s_v6,No commitment,1.184
+Memory,Intel,16,128,Azure,Spain,Standard_E16s_v6,1 year,0.7343607305936073
+Memory,Intel,16,128,Azure,Spain,Standard_E16s_v6,3 years,0.4619482496194825
+Memory,Intel,16,128,Azure,Spain,Standard_E16s_v6,No commitment,1.184
+Memory,Intel,16,128,Azure,UK,Standard_E16s_v6,1 year,0.7707762557077625
+Memory,Intel,16,128,Azure,UK,Standard_E16s_v6,3 years,0.48485540334855404
+Memory,Intel,16,128,Azure,UK,Standard_E16s_v6,No commitment,1.243
+Memory,Intel,16,128,Azure,US East,Standard_E16s_v6,1 year,0.6561643835616439
+Memory,Intel,16,128,Azure,US East,Standard_E16s_v6,3 years,0.41278538812785387
+Memory,Intel,16,128,Azure,US East,Standard_E16s_v6,No commitment,1.058
+Memory,Intel,16,128,Google,Belgium,n4-highmem-16,1 year,0.660483904
+Memory,Intel,16,128,Google,Belgium,n4-highmem-16,3 years,0.471799296
+Memory,Intel,16,128,Google,Belgium,n4-highmem-16,No commitment,1.048423392
+Memory,Intel,16,128,Google,France,n4-highmem-16,1 year,0.6958143999999999
+Memory,Intel,16,128,Google,France,n4-highmem-16,3 years,0.4970368
+Memory,Intel,16,128,Google,France,n4-highmem-16,No commitment,1.1045056
+Memory,Intel,16,128,Google,Germany,n4-highmem-16,1 year,0.7078112
+Memory,Intel,16,128,Google,Germany,n4-highmem-16,3 years,0.5056064
+Memory,Intel,16,128,Google,Germany,n4-highmem-16,No commitment,1.1235488
+Memory,Intel,16,128,Google,Spain,n4-highmem-16,1 year,0.7078112
+Memory,Intel,16,128,Google,Spain,n4-highmem-16,3 years,0.5056064
+Memory,Intel,16,128,Google,Spain,n4-highmem-16,No commitment,1.1235488
+Memory,Intel,16,128,Google,UK,n4-highmem-16,1 year,0.6838176
+Memory,Intel,16,128,Google,UK,n4-highmem-16,3 years,0.4884672
+Memory,Intel,16,128,Google,UK,n4-highmem-16,No commitment,1.0854624
+Memory,Intel,16,128,Google,US East,n4-highmem-16,1 year,0.5998399999999999
+Memory,Intel,16,128,Google,US East,n4-highmem-16,3 years,0.42847999999999997
+Memory,Intel,16,128,Google,US East,n4-highmem-16,No commitment,0.95216
+Memory,Intel,32,256,AWS,France,r7i.8xlarge,1 year,1.64846
+Memory,Intel,32,256,AWS,France,r7i.8xlarge,3 years,1.12402
+Memory,Intel,32,256,AWS,France,r7i.8xlarge,No commitment,2.4864
+Memory,Intel,32,256,AWS,Germany,r7i.8xlarge,1 year,1.68921
+Memory,Intel,32,256,AWS,Germany,r7i.8xlarge,3 years,1.15831
+Memory,Intel,32,256,AWS,Germany,r7i.8xlarge,No commitment,2.5536
+Memory,Intel,32,256,AWS,Ireland,r7i.8xlarge,1 year,1.56696
+Memory,Intel,32,256,AWS,Ireland,r7i.8xlarge,3 years,1.07449
+Memory,Intel,32,256,AWS,Ireland,r7i.8xlarge,No commitment,2.3688
+Memory,Intel,32,256,AWS,Spain,r7i.8xlarge,1 year,1.56696
+Memory,Intel,32,256,AWS,Spain,r7i.8xlarge,3 years,1.07449
+Memory,Intel,32,256,AWS,Spain,r7i.8xlarge,No commitment,2.3688
+Memory,Intel,32,256,AWS,UK,r7i.8xlarge,1 year,1.64846
+Memory,Intel,32,256,AWS,UK,r7i.8xlarge,3 years,1.12402
+Memory,Intel,32,256,AWS,UK,r7i.8xlarge,No commitment,2.4864
+Memory,Intel,32,256,AWS,US East,r7i.8xlarge,1 year,1.40026
+Memory,Intel,32,256,AWS,US East,r7i.8xlarge,3 years,0.96018
+Memory,Intel,32,256,AWS,US East,r7i.8xlarge,No commitment,2.1168
+Memory,Intel,32,256,Azure,France,Standard_E32s_v6,1 year,1.541552511415525
+Memory,Intel,32,256,Azure,France,Standard_E32s_v6,3 years,0.9697108066971081
+Memory,Intel,32,256,Azure,France,Standard_E32s_v6,No commitment,2.486
+Memory,Intel,32,256,Azure,Germany,Standard_E32s_v6,1 year,1.5832191780821918
+Memory,Intel,32,256,Azure,Germany,Standard_E32s_v6,3 years,0.9958904109589041
+Memory,Intel,32,256,Azure,Germany,Standard_E32s_v6,No commitment,2.554
+Memory,Intel,32,256,Azure,Ireland,Standard_E32s_v6,1 year,1.4687214611872146
+Memory,Intel,32,256,Azure,Ireland,Standard_E32s_v6,3 years,0.923896499238965
+Memory,Intel,32,256,Azure,Ireland,Standard_E32s_v6,No commitment,2.369
+Memory,Intel,32,256,Azure,Spain,Standard_E32s_v6,1 year,1.4687214611872146
+Memory,Intel,32,256,Azure,Spain,Standard_E32s_v6,3 years,0.923896499238965
+Memory,Intel,32,256,Azure,Spain,Standard_E32s_v6,No commitment,2.369
+Memory,Intel,32,256,Azure,UK,Standard_E32s_v6,1 year,1.541552511415525
+Memory,Intel,32,256,Azure,UK,Standard_E32s_v6,3 years,0.9697108066971081
+Memory,Intel,32,256,Azure,UK,Standard_E32s_v6,No commitment,2.486
+Memory,Intel,32,256,Azure,US East,Standard_E32s_v6,1 year,1.3124429223744292
+Memory,Intel,32,256,Azure,US East,Standard_E32s_v6,3 years,0.8255707762557077
+Memory,Intel,32,256,Azure,US East,Standard_E32s_v6,No commitment,2.117
+Memory,Intel,32,256,Google,Belgium,n4-highmem-32,1 year,1.320967808
+Memory,Intel,32,256,Google,Belgium,n4-highmem-32,3 years,0.943598592
+Memory,Intel,32,256,Google,Belgium,n4-highmem-32,No commitment,2.096846784
+Memory,Intel,32,256,Google,France,n4-highmem-32,1 year,1.3916287999999999
+Memory,Intel,32,256,Google,France,n4-highmem-32,3 years,0.9940736
+Memory,Intel,32,256,Google,France,n4-highmem-32,No commitment,2.2090112
+Memory,Intel,32,256,Google,Germany,n4-highmem-32,1 year,1.4156224
+Memory,Intel,32,256,Google,Germany,n4-highmem-32,3 years,1.0112128
+Memory,Intel,32,256,Google,Germany,n4-highmem-32,No commitment,2.2470976
+Memory,Intel,32,256,Google,Spain,n4-highmem-32,1 year,1.4156224
+Memory,Intel,32,256,Google,Spain,n4-highmem-32,3 years,1.0112128
+Memory,Intel,32,256,Google,Spain,n4-highmem-32,No commitment,2.2470976
+Memory,Intel,32,256,Google,UK,n4-highmem-32,1 year,1.3676352
+Memory,Intel,32,256,Google,UK,n4-highmem-32,3 years,0.9769344
+Memory,Intel,32,256,Google,UK,n4-highmem-32,No commitment,2.1709248
+Memory,Intel,32,256,Google,US East,n4-highmem-32,1 year,1.1996799999999999
+Memory,Intel,32,256,Google,US East,n4-highmem-32,3 years,0.8569599999999999
+Memory,Intel,32,256,Google,US East,n4-highmem-32,No commitment,1.90432

@@ -1,0 +1,16 @@
+cloud,place,servers_compared,spain_pct_more
+AWS,Germany,30,-6.7
+AWS,France,30,-6.3
+AWS,UK,30,-6.0
+AWS,Ireland,30,0.0
+AWS,US East,30,10.1
+Azure,Germany,30,-5.8
+Azure,France,30,-4.6
+Azure,UK,30,-3.7
+Azure,Ireland,30,0.9
+Azure,US East,30,11.9
+Google,Germany,30,0.0
+Google,France,15,1.7
+Google,UK,30,3.5
+Google,Belgium,30,7.2
+Google,US East,30,18.0
