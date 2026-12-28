@@ -71,9 +71,10 @@ storage = pd.concat([
 save(storage, "storage")
 
 # Which server of each cloud is the same as the others
-# same cores, same memory and a chip of a similar age
+# same vCPU, same memory and a chip of a similar age
+# careful: in Intel one vCPU is half a core, in Arm it is a full core
 FAMILIES = [
-    # use, chip, memory per core, AWS, Azure, Google
+    # use, chip, memory per vCPU, AWS, Azure, Google
     ("General", "Intel", 4, "m7i", "Standard_D{n}s_v6", "n4-standard-{n}"),
     ("Memory", "Intel", 8, "r7i", "Standard_E{n}s_v6", "n4-highmem-{n}"),
     ("Compute", "Intel", 2, "c7i", "Standard_D{n}ls_v6", "n4-highcpu-{n}"),

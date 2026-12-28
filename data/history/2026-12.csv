@@ -1,0 +1,1576 @@
+cloud,place,machine,commitment,usd_hour
+AWS,France,c7i.2xlarge,1 year,0.28003
+AWS,France,c7i.2xlarge,3 years,0.19278
+AWS,France,c7i.2xlarge,No commitment,0.4242
+AWS,France,c7i.4xlarge,1 year,0.56007
+AWS,France,c7i.4xlarge,3 years,0.38556
+AWS,France,c7i.4xlarge,No commitment,0.8484
+AWS,France,c7i.8xlarge,1 year,1.12013
+AWS,France,c7i.8xlarge,3 years,0.77112
+AWS,France,c7i.8xlarge,No commitment,1.6968
+AWS,France,c7i.large,1 year,0.07001
+AWS,France,c7i.large,3 years,0.04819
+AWS,France,c7i.large,No commitment,0.10605
+AWS,France,c7i.xlarge,1 year,0.14002
+AWS,France,c7i.xlarge,3 years,0.09639
+AWS,France,c7i.xlarge,No commitment,0.2121
+AWS,France,c8g.2xlarge,1 year,0.24935
+AWS,France,c8g.2xlarge,3 years,0.17165
+AWS,France,c8g.2xlarge,No commitment,0.37776
+AWS,France,c8g.4xlarge,1 year,0.4987
+AWS,France,c8g.4xlarge,3 years,0.34331
+AWS,France,c8g.4xlarge,No commitment,0.75552
+AWS,France,c8g.8xlarge,1 year,0.9974
+AWS,France,c8g.8xlarge,3 years,0.68662
+AWS,France,c8g.8xlarge,No commitment,1.51104
+AWS,France,c8g.large,1 year,0.06234
+AWS,France,c8g.large,3 years,0.04291
+AWS,France,c8g.large,No commitment,0.09444
+AWS,France,c8g.xlarge,1 year,0.12467
+AWS,France,c8g.xlarge,3 years,0.08583
+AWS,France,c8g.xlarge,No commitment,0.18888
+AWS,France,m7i.2xlarge,1 year,0.31025
+AWS,France,m7i.2xlarge,3 years,0.21433
+AWS,France,m7i.2xlarge,No commitment,0.4704
+AWS,France,m7i.4xlarge,1 year,0.62049
+AWS,France,m7i.4xlarge,3 years,0.42866
+AWS,France,m7i.4xlarge,No commitment,0.9408
+AWS,France,m7i.8xlarge,1 year,1.24098
+AWS,France,m7i.8xlarge,3 years,0.85731
+AWS,France,m7i.8xlarge,No commitment,1.8816
+AWS,France,m7i.large,1 year,0.07756
+AWS,France,m7i.large,3 years,0.05358
+AWS,France,m7i.large,No commitment,0.1176
+AWS,France,m7i.xlarge,1 year,0.15512
+AWS,France,m7i.xlarge,3 years,0.10716
+AWS,France,m7i.xlarge,No commitment,0.2352
+AWS,France,m8g.2xlarge,1 year,0.27627
+AWS,France,m8g.2xlarge,3 years,0.19085
+AWS,France,m8g.2xlarge,No commitment,0.41888
+AWS,France,m8g.4xlarge,1 year,0.55253
+AWS,France,m8g.4xlarge,3 years,0.38171
+AWS,France,m8g.4xlarge,No commitment,0.83776
+AWS,France,m8g.8xlarge,1 year,1.10507
+AWS,France,m8g.8xlarge,3 years,0.76342
+AWS,France,m8g.8xlarge,No commitment,1.67552
+AWS,France,m8g.large,1 year,0.06907
+AWS,France,m8g.large,3 years,0.04771
+AWS,France,m8g.large,No commitment,0.10472
+AWS,France,m8g.xlarge,1 year,0.13813
+AWS,France,m8g.xlarge,3 years,0.09543
+AWS,France,m8g.xlarge,No commitment,0.20944
+AWS,France,r7i.2xlarge,1 year,0.41212
+AWS,France,r7i.2xlarge,3 years,0.281
+AWS,France,r7i.2xlarge,No commitment,0.6216
+AWS,France,r7i.4xlarge,1 year,0.82423
+AWS,France,r7i.4xlarge,3 years,0.56201
+AWS,France,r7i.4xlarge,No commitment,1.2432
+AWS,France,r7i.8xlarge,1 year,1.64846
+AWS,France,r7i.8xlarge,3 years,1.12402
+AWS,France,r7i.8xlarge,No commitment,2.4864
+AWS,France,r7i.large,1 year,0.10303
+AWS,France,r7i.large,3 years,0.07025
+AWS,France,r7i.large,No commitment,0.1554
+AWS,France,r7i.xlarge,1 year,0.20606
+AWS,France,r7i.xlarge,3 years,0.1405
+AWS,France,r7i.xlarge,No commitment,0.3108
+AWS,France,r8g.2xlarge,1 year,0.36698
+AWS,France,r8g.2xlarge,3 years,0.25023
+AWS,France,r8g.2xlarge,No commitment,0.55352
+AWS,France,r8g.4xlarge,1 year,0.73396
+AWS,France,r8g.4xlarge,3 years,0.50046
+AWS,France,r8g.4xlarge,No commitment,1.10704
+AWS,France,r8g.8xlarge,1 year,1.46791
+AWS,France,r8g.8xlarge,3 years,1.00091
+AWS,France,r8g.8xlarge,No commitment,2.21408
+AWS,France,r8g.large,1 year,0.09174
+AWS,France,r8g.large,3 years,0.06256
+AWS,France,r8g.large,No commitment,0.13838
+AWS,France,r8g.xlarge,1 year,0.18349
+AWS,France,r8g.xlarge,3 years,0.12511
+AWS,France,r8g.xlarge,No commitment,0.27676
+AWS,Germany,c7i.2xlarge,1 year,0.26857
+AWS,Germany,c7i.2xlarge,3 years,0.1848
+AWS,Germany,c7i.2xlarge,No commitment,0.4074
+AWS,Germany,c7i.4xlarge,1 year,0.53714
+AWS,Germany,c7i.4xlarge,3 years,0.36959
+AWS,Germany,c7i.4xlarge,No commitment,0.8148
+AWS,Germany,c7i.8xlarge,1 year,1.07428
+AWS,Germany,c7i.8xlarge,3 years,0.73919
+AWS,Germany,c7i.8xlarge,No commitment,1.6296
+AWS,Germany,c7i.large,1 year,0.06714
+AWS,Germany,c7i.large,3 years,0.0462
+AWS,Germany,c7i.large,No commitment,0.10185
+AWS,Germany,c7i.xlarge,1 year,0.13429
+AWS,Germany,c7i.xlarge,3 years,0.0924
+AWS,Germany,c7i.xlarge,No commitment,0.2037
+AWS,Germany,c8g.2xlarge,1 year,0.23917
+AWS,Germany,c8g.2xlarge,3 years,0.16457
+AWS,Germany,c8g.2xlarge,No commitment,0.3628
+AWS,Germany,c8g.4xlarge,1 year,0.47833
+AWS,Germany,c8g.4xlarge,3 years,0.32913
+AWS,Germany,c8g.4xlarge,No commitment,0.7256
+AWS,Germany,c8g.8xlarge,1 year,0.95667
+AWS,Germany,c8g.8xlarge,3 years,0.65826
+AWS,Germany,c8g.8xlarge,No commitment,1.4512
+AWS,Germany,c8g.large,1 year,0.05979
+AWS,Germany,c8g.large,3 years,0.04114
+AWS,Germany,c8g.large,No commitment,0.0907
+AWS,Germany,c8g.xlarge,1 year,0.11958
+AWS,Germany,c8g.xlarge,3 years,0.08228
+AWS,Germany,c8g.xlarge,No commitment,0.1814
+AWS,Germany,m7i.2xlarge,1 year,0.3195
+AWS,Germany,m7i.2xlarge,3 years,0.21909
+AWS,Germany,m7i.2xlarge,No commitment,0.483
+AWS,Germany,m7i.4xlarge,1 year,0.63901
+AWS,Germany,m7i.4xlarge,3 years,0.43818
+AWS,Germany,m7i.4xlarge,No commitment,0.966
+AWS,Germany,m7i.8xlarge,1 year,1.27802
+AWS,Germany,m7i.8xlarge,3 years,0.87636
+AWS,Germany,m7i.8xlarge,No commitment,1.932
+AWS,Germany,m7i.large,1 year,0.07988
+AWS,Germany,m7i.large,3 years,0.05477
+AWS,Germany,m7i.large,No commitment,0.12075
+AWS,Germany,m7i.xlarge,1 year,0.15975
+AWS,Germany,m7i.xlarge,3 years,0.10954
+AWS,Germany,m7i.xlarge,No commitment,0.2415
+AWS,Germany,m8g.2xlarge,1 year,0.28455
+AWS,Germany,m8g.2xlarge,3 years,0.19512
+AWS,Germany,m8g.2xlarge,No commitment,0.43016
+AWS,Germany,m8g.4xlarge,1 year,0.5691
+AWS,Germany,m8g.4xlarge,3 years,0.39024
+AWS,Germany,m8g.4xlarge,No commitment,0.86032
+AWS,Germany,m8g.8xlarge,1 year,1.1382
+AWS,Germany,m8g.8xlarge,3 years,0.78048
+AWS,Germany,m8g.8xlarge,No commitment,1.72064
+AWS,Germany,m8g.large,1 year,0.07114
+AWS,Germany,m8g.large,3 years,0.04878
+AWS,Germany,m8g.large,No commitment,0.10754
+AWS,Germany,m8g.xlarge,1 year,0.14228
+AWS,Germany,m8g.xlarge,3 years,0.09756
+AWS,Germany,m8g.xlarge,No commitment,0.21508
+AWS,Germany,r7i.2xlarge,1 year,0.4223
+AWS,Germany,r7i.2xlarge,3 years,0.28958
+AWS,Germany,r7i.2xlarge,No commitment,0.6384
+AWS,Germany,r7i.4xlarge,1 year,0.8446
+AWS,Germany,r7i.4xlarge,3 years,0.57916
+AWS,Germany,r7i.4xlarge,No commitment,1.2768
+AWS,Germany,r7i.8xlarge,1 year,1.68921
+AWS,Germany,r7i.8xlarge,3 years,1.15831
+AWS,Germany,r7i.8xlarge,No commitment,2.5536
+AWS,Germany,r7i.large,1 year,0.10558
+AWS,Germany,r7i.large,3 years,0.07239
+AWS,Germany,r7i.large,No commitment,0.1596
+AWS,Germany,r7i.xlarge,1 year,0.21115
+AWS,Germany,r7i.xlarge,3 years,0.14479
+AWS,Germany,r7i.xlarge,No commitment,0.3192
+AWS,Germany,r8g.2xlarge,1 year,0.37605
+AWS,Germany,r8g.2xlarge,3 years,0.25786
+AWS,Germany,r8g.2xlarge,No commitment,0.56848
+AWS,Germany,r8g.4xlarge,1 year,0.7521
+AWS,Germany,r8g.4xlarge,3 years,0.51573
+AWS,Germany,r8g.4xlarge,No commitment,1.13696
+AWS,Germany,r8g.8xlarge,1 year,1.5042
+AWS,Germany,r8g.8xlarge,3 years,1.03145
+AWS,Germany,r8g.8xlarge,No commitment,2.27392
+AWS,Germany,r8g.large,1 year,0.09401
+AWS,Germany,r8g.large,3 years,0.06447
+AWS,Germany,r8g.large,No commitment,0.14212
+AWS,Germany,r8g.xlarge,1 year,0.18802
+AWS,Germany,r8g.xlarge,3 years,0.12893
+AWS,Germany,r8g.xlarge,No commitment,0.28424
+AWS,Ireland,c7i.2xlarge,1 year,0.25357
+AWS,Ireland,c7i.2xlarge,3 years,0.17464
+AWS,Ireland,c7i.2xlarge,No commitment,0.38304
+AWS,Ireland,c7i.4xlarge,1 year,0.50715
+AWS,Ireland,c7i.4xlarge,3 years,0.34927
+AWS,Ireland,c7i.4xlarge,No commitment,0.76608
+AWS,Ireland,c7i.8xlarge,1 year,1.0143
+AWS,Ireland,c7i.8xlarge,3 years,0.69855
+AWS,Ireland,c7i.8xlarge,No commitment,1.53216
+AWS,Ireland,c7i.large,1 year,0.06339
+AWS,Ireland,c7i.large,3 years,0.04366
+AWS,Ireland,c7i.large,No commitment,0.09576
+AWS,Ireland,c7i.xlarge,1 year,0.12679
+AWS,Ireland,c7i.xlarge,3 years,0.08732
+AWS,Ireland,c7i.xlarge,No commitment,0.19152
+AWS,Ireland,c8g.2xlarge,1 year,0.22582
+AWS,Ireland,c8g.2xlarge,3 years,0.15552
+AWS,Ireland,c8g.2xlarge,No commitment,0.34112
+AWS,Ireland,c8g.4xlarge,1 year,0.45165
+AWS,Ireland,c8g.4xlarge,3 years,0.31105
+AWS,Ireland,c8g.4xlarge,No commitment,0.68224
+AWS,Ireland,c8g.8xlarge,1 year,0.90329
+AWS,Ireland,c8g.8xlarge,3 years,0.62209
+AWS,Ireland,c8g.8xlarge,No commitment,1.36448
+AWS,Ireland,c8g.large,1 year,0.05646
+AWS,Ireland,c8g.large,3 years,0.03888
+AWS,Ireland,c8g.large,No commitment,0.08528
+AWS,Ireland,c8g.xlarge,1 year,0.11291
+AWS,Ireland,c8g.xlarge,3 years,0.07776
+AWS,Ireland,c8g.xlarge,No commitment,0.17056
+AWS,Ireland,m7i.2xlarge,1 year,0.29728
+AWS,Ireland,m7i.2xlarge,3 years,0.20385
+AWS,Ireland,m7i.2xlarge,No commitment,0.4494
+AWS,Ireland,m7i.4xlarge,1 year,0.59456
+AWS,Ireland,m7i.4xlarge,3 years,0.4077
+AWS,Ireland,m7i.4xlarge,No commitment,0.8988
+AWS,Ireland,m7i.8xlarge,1 year,1.18911
+AWS,Ireland,m7i.8xlarge,3 years,0.81539
+AWS,Ireland,m7i.8xlarge,No commitment,1.7976
+AWS,Ireland,m7i.large,1 year,0.07432
+AWS,Ireland,m7i.large,3 years,0.05096
+AWS,Ireland,m7i.large,No commitment,0.11235
+AWS,Ireland,m7i.xlarge,1 year,0.14864
+AWS,Ireland,m7i.xlarge,3 years,0.10192
+AWS,Ireland,m7i.xlarge,No commitment,0.2247
+AWS,Ireland,m8g.2xlarge,1 year,0.26471
+AWS,Ireland,m8g.2xlarge,3 years,0.18151
+AWS,Ireland,m8g.2xlarge,No commitment,0.40016
+AWS,Ireland,m8g.4xlarge,1 year,0.52941
+AWS,Ireland,m8g.4xlarge,3 years,0.36303
+AWS,Ireland,m8g.4xlarge,No commitment,0.80032
+AWS,Ireland,m8g.8xlarge,1 year,1.05882
+AWS,Ireland,m8g.8xlarge,3 years,0.72605
+AWS,Ireland,m8g.8xlarge,No commitment,1.60064
+AWS,Ireland,m8g.large,1 year,0.06618
+AWS,Ireland,m8g.large,3 years,0.04538
+AWS,Ireland,m8g.large,No commitment,0.10004
+AWS,Ireland,m8g.xlarge,1 year,0.13235
+AWS,Ireland,m8g.xlarge,3 years,0.09076
+AWS,Ireland,m8g.xlarge,No commitment,0.20008
+AWS,Ireland,r7i.2xlarge,1 year,0.39174
+AWS,Ireland,r7i.2xlarge,3 years,0.26862
+AWS,Ireland,r7i.2xlarge,No commitment,0.5922
+AWS,Ireland,r7i.4xlarge,1 year,0.78348
+AWS,Ireland,r7i.4xlarge,3 years,0.53724
+AWS,Ireland,r7i.4xlarge,No commitment,1.1844
+AWS,Ireland,r7i.8xlarge,1 year,1.56696
+AWS,Ireland,r7i.8xlarge,3 years,1.07449
+AWS,Ireland,r7i.8xlarge,No commitment,2.3688
+AWS,Ireland,r7i.large,1 year,0.09794
+AWS,Ireland,r7i.large,3 years,0.06716
+AWS,Ireland,r7i.large,No commitment,0.14805
+AWS,Ireland,r7i.xlarge,1 year,0.19587
+AWS,Ireland,r7i.xlarge,3 years,0.13431
+AWS,Ireland,r7i.xlarge,No commitment,0.2961
+AWS,Ireland,r8g.2xlarge,1 year,0.34885
+AWS,Ireland,r8g.2xlarge,3 years,0.23921
+AWS,Ireland,r8g.2xlarge,No commitment,0.52736
+AWS,Ireland,r8g.4xlarge,1 year,0.6977
+AWS,Ireland,r8g.4xlarge,3 years,0.47842
+AWS,Ireland,r8g.4xlarge,No commitment,1.05472
+AWS,Ireland,r8g.8xlarge,1 year,1.39539
+AWS,Ireland,r8g.8xlarge,3 years,0.95684
+AWS,Ireland,r8g.8xlarge,No commitment,2.10944
+AWS,Ireland,r8g.large,1 year,0.08721
+AWS,Ireland,r8g.large,3 years,0.0598
+AWS,Ireland,r8g.large,No commitment,0.13184
+AWS,Ireland,r8g.xlarge,1 year,0.17442
+AWS,Ireland,r8g.xlarge,3 years,0.11961
+AWS,Ireland,r8g.xlarge,No commitment,0.26368
+AWS,Spain,c7i.2xlarge,1 year,0.25368
+AWS,Spain,c7i.2xlarge,3 years,0.17474
+AWS,Spain,c7i.2xlarge,No commitment,0.383
+AWS,Spain,c7i.4xlarge,1 year,0.50735
+AWS,Spain,c7i.4xlarge,3 years,0.34948
+AWS,Spain,c7i.4xlarge,No commitment,0.766
+AWS,Spain,c7i.8xlarge,1 year,1.0147
+AWS,Spain,c7i.8xlarge,3 years,0.69897
+AWS,Spain,c7i.8xlarge,No commitment,1.532
+AWS,Spain,c7i.large,1 year,0.06342
+AWS,Spain,c7i.large,3 years,0.04369
+AWS,Spain,c7i.large,No commitment,0.09575
+AWS,Spain,c7i.xlarge,1 year,0.12684
+AWS,Spain,c7i.xlarge,3 years,0.08737
+AWS,Spain,c7i.xlarge,No commitment,0.1915
+AWS,Spain,c8g.2xlarge,1 year,0.22548
+AWS,Spain,c8g.2xlarge,3 years,0.15541
+AWS,Spain,c8g.2xlarge,No commitment,0.34104
+AWS,Spain,c8g.4xlarge,1 year,0.45096
+AWS,Spain,c8g.4xlarge,3 years,0.31082
+AWS,Spain,c8g.4xlarge,No commitment,0.68208
+AWS,Spain,c8g.8xlarge,1 year,0.90193
+AWS,Spain,c8g.8xlarge,3 years,0.62163
+AWS,Spain,c8g.8xlarge,No commitment,1.36416
+AWS,Spain,c8g.large,1 year,0.05637
+AWS,Spain,c8g.large,3 years,0.03885
+AWS,Spain,c8g.large,No commitment,0.08526
+AWS,Spain,c8g.xlarge,1 year,0.11274
+AWS,Spain,c8g.xlarge,3 years,0.0777
+AWS,Spain,c8g.xlarge,No commitment,0.17052
+AWS,Spain,m7i.2xlarge,1 year,0.29728
+AWS,Spain,m7i.2xlarge,3 years,0.20385
+AWS,Spain,m7i.2xlarge,No commitment,0.4494
+AWS,Spain,m7i.4xlarge,1 year,0.59456
+AWS,Spain,m7i.4xlarge,3 years,0.4077
+AWS,Spain,m7i.4xlarge,No commitment,0.8988
+AWS,Spain,m7i.8xlarge,1 year,1.18911
+AWS,Spain,m7i.8xlarge,3 years,0.81539
+AWS,Spain,m7i.8xlarge,No commitment,1.7976
+AWS,Spain,m7i.large,1 year,0.07432
+AWS,Spain,m7i.large,3 years,0.05096
+AWS,Spain,m7i.large,No commitment,0.11235
+AWS,Spain,m7i.xlarge,1 year,0.14864
+AWS,Spain,m7i.xlarge,3 years,0.10192
+AWS,Spain,m7i.xlarge,No commitment,0.2247
+AWS,Spain,m8g.2xlarge,1 year,0.26424
+AWS,Spain,m8g.2xlarge,3 years,0.18103
+AWS,Spain,m8g.2xlarge,No commitment,0.39992
+AWS,Spain,m8g.4xlarge,1 year,0.52848
+AWS,Spain,m8g.4xlarge,3 years,0.36207
+AWS,Spain,m8g.4xlarge,No commitment,0.79984
+AWS,Spain,m8g.8xlarge,1 year,1.05695
+AWS,Spain,m8g.8xlarge,3 years,0.72413
+AWS,Spain,m8g.8xlarge,No commitment,1.59968
+AWS,Spain,m8g.large,1 year,0.06606
+AWS,Spain,m8g.large,3 years,0.04526
+AWS,Spain,m8g.large,No commitment,0.09998
+AWS,Spain,m8g.xlarge,1 year,0.13212
+AWS,Spain,m8g.xlarge,3 years,0.09052
+AWS,Spain,m8g.xlarge,No commitment,0.19996
+AWS,Spain,r7i.2xlarge,1 year,0.39174
+AWS,Spain,r7i.2xlarge,3 years,0.26862
+AWS,Spain,r7i.2xlarge,No commitment,0.5922
+AWS,Spain,r7i.4xlarge,1 year,0.78348
+AWS,Spain,r7i.4xlarge,3 years,0.53724
+AWS,Spain,r7i.4xlarge,No commitment,1.1844
+AWS,Spain,r7i.8xlarge,1 year,1.56696
+AWS,Spain,r7i.8xlarge,3 years,1.07449
+AWS,Spain,r7i.8xlarge,No commitment,2.3688
+AWS,Spain,r7i.large,1 year,0.09794
+AWS,Spain,r7i.large,3 years,0.06716
+AWS,Spain,r7i.large,No commitment,0.14805
+AWS,Spain,r7i.xlarge,1 year,0.19587
+AWS,Spain,r7i.xlarge,3 years,0.13431
+AWS,Spain,r7i.xlarge,No commitment,0.2961
+AWS,Spain,r8g.2xlarge,1 year,0.34881
+AWS,Spain,r8g.2xlarge,3 years,0.23903
+AWS,Spain,r8g.2xlarge,No commitment,0.52712
+AWS,Spain,r8g.4xlarge,1 year,0.69762
+AWS,Spain,r8g.4xlarge,3 years,0.47805
+AWS,Spain,r8g.4xlarge,No commitment,1.05424
+AWS,Spain,r8g.8xlarge,1 year,1.39524
+AWS,Spain,r8g.8xlarge,3 years,0.9561
+AWS,Spain,r8g.8xlarge,No commitment,2.10848
+AWS,Spain,r8g.large,1 year,0.0872
+AWS,Spain,r8g.large,3 years,0.05976
+AWS,Spain,r8g.large,No commitment,0.13178
+AWS,Spain,r8g.xlarge,1 year,0.1744
+AWS,Spain,r8g.xlarge,3 years,0.11951
+AWS,Spain,r8g.xlarge,No commitment,0.26356
+AWS,UK,c7i.2xlarge,1 year,0.28003
+AWS,UK,c7i.2xlarge,3 years,0.19278
+AWS,UK,c7i.2xlarge,No commitment,0.4242
+AWS,UK,c7i.4xlarge,1 year,0.56007
+AWS,UK,c7i.4xlarge,3 years,0.38556
+AWS,UK,c7i.4xlarge,No commitment,0.8484
+AWS,UK,c7i.8xlarge,1 year,1.12013
+AWS,UK,c7i.8xlarge,3 years,0.77112
+AWS,UK,c7i.8xlarge,No commitment,1.6968
+AWS,UK,c7i.large,1 year,0.07001
+AWS,UK,c7i.large,3 years,0.04819
+AWS,UK,c7i.large,No commitment,0.10605
+AWS,UK,c7i.xlarge,1 year,0.14002
+AWS,UK,c7i.xlarge,3 years,0.09639
+AWS,UK,c7i.xlarge,No commitment,0.2121
+AWS,UK,c8g.2xlarge,1 year,0.24938
+AWS,UK,c8g.2xlarge,3 years,0.17167
+AWS,UK,c8g.2xlarge,No commitment,0.37776
+AWS,UK,c8g.4xlarge,1 year,0.49875
+AWS,UK,c8g.4xlarge,3 years,0.34335
+AWS,UK,c8g.4xlarge,No commitment,0.75552
+AWS,UK,c8g.8xlarge,1 year,0.99751
+AWS,UK,c8g.8xlarge,3 years,0.6867
+AWS,UK,c8g.8xlarge,No commitment,1.51104
+AWS,UK,c8g.large,1 year,0.06234
+AWS,UK,c8g.large,3 years,0.04292
+AWS,UK,c8g.large,No commitment,0.09444
+AWS,UK,c8g.xlarge,1 year,0.12469
+AWS,UK,c8g.xlarge,3 years,0.08584
+AWS,UK,c8g.xlarge,No commitment,0.18888
+AWS,UK,m7i.2xlarge,1 year,0.30793
+AWS,UK,m7i.2xlarge,3 years,0.21195
+AWS,UK,m7i.2xlarge,No commitment,0.4662
+AWS,UK,m7i.4xlarge,1 year,0.61585
+AWS,UK,m7i.4xlarge,3 years,0.42389
+AWS,UK,m7i.4xlarge,No commitment,0.9324
+AWS,UK,m7i.8xlarge,1 year,1.23171
+AWS,UK,m7i.8xlarge,3 years,0.84779
+AWS,UK,m7i.8xlarge,No commitment,1.8648
+AWS,UK,m7i.large,1 year,0.07698
+AWS,UK,m7i.large,3 years,0.05299
+AWS,UK,m7i.large,No commitment,0.11655
+AWS,UK,m7i.xlarge,1 year,0.15396
+AWS,UK,m7i.xlarge,3 years,0.10597
+AWS,UK,m7i.xlarge,No commitment,0.2331
+AWS,UK,m8g.2xlarge,1 year,0.27422
+AWS,UK,m8g.2xlarge,3 years,0.18878
+AWS,UK,m8g.2xlarge,No commitment,0.4152
+AWS,UK,m8g.4xlarge,1 year,0.54844
+AWS,UK,m8g.4xlarge,3 years,0.37757
+AWS,UK,m8g.4xlarge,No commitment,0.8304
+AWS,UK,m8g.8xlarge,1 year,1.09688
+AWS,UK,m8g.8xlarge,3 years,0.75513
+AWS,UK,m8g.8xlarge,No commitment,1.6608
+AWS,UK,m8g.large,1 year,0.06855
+AWS,UK,m8g.large,3 years,0.0472
+AWS,UK,m8g.large,No commitment,0.1038
+AWS,UK,m8g.xlarge,1 year,0.13711
+AWS,UK,m8g.xlarge,3 years,0.09439
+AWS,UK,m8g.xlarge,No commitment,0.2076
+AWS,UK,r7i.2xlarge,1 year,0.41212
+AWS,UK,r7i.2xlarge,3 years,0.281
+AWS,UK,r7i.2xlarge,No commitment,0.6216
+AWS,UK,r7i.4xlarge,1 year,0.82423
+AWS,UK,r7i.4xlarge,3 years,0.56201
+AWS,UK,r7i.4xlarge,No commitment,1.2432
+AWS,UK,r7i.8xlarge,1 year,1.64846
+AWS,UK,r7i.8xlarge,3 years,1.12402
+AWS,UK,r7i.8xlarge,No commitment,2.4864
+AWS,UK,r7i.large,1 year,0.10303
+AWS,UK,r7i.large,3 years,0.07025
+AWS,UK,r7i.large,No commitment,0.1554
+AWS,UK,r7i.xlarge,1 year,0.20606
+AWS,UK,r7i.xlarge,3 years,0.1405
+AWS,UK,r7i.xlarge,No commitment,0.3108
+AWS,UK,r8g.2xlarge,1 year,0.36697
+AWS,UK,r8g.2xlarge,3 years,0.25024
+AWS,UK,r8g.2xlarge,No commitment,0.55352
+AWS,UK,r8g.4xlarge,1 year,0.73393
+AWS,UK,r8g.4xlarge,3 years,0.50048
+AWS,UK,r8g.4xlarge,No commitment,1.10704
+AWS,UK,r8g.8xlarge,1 year,1.46787
+AWS,UK,r8g.8xlarge,3 years,1.00096
+AWS,UK,r8g.8xlarge,No commitment,2.21408
+AWS,UK,r8g.large,1 year,0.09174
+AWS,UK,r8g.large,3 years,0.06256
+AWS,UK,r8g.large,No commitment,0.13838
+AWS,UK,r8g.xlarge,1 year,0.18348
+AWS,UK,r8g.xlarge,3 years,0.12512
+AWS,UK,r8g.xlarge,No commitment,0.27676
+AWS,US East,c7i.2xlarge,1 year,0.23616
+AWS,US East,c7i.2xlarge,3 years,0.15717
+AWS,US East,c7i.2xlarge,No commitment,0.357
+AWS,US East,c7i.4xlarge,1 year,0.47231
+AWS,US East,c7i.4xlarge,3 years,0.31435
+AWS,US East,c7i.4xlarge,No commitment,0.714
+AWS,US East,c7i.8xlarge,1 year,0.94462
+AWS,US East,c7i.8xlarge,3 years,0.62869
+AWS,US East,c7i.8xlarge,No commitment,1.428
+AWS,US East,c7i.large,1 year,0.05904
+AWS,US East,c7i.large,3 years,0.03929
+AWS,US East,c7i.large,No commitment,0.08925
+AWS,US East,c7i.xlarge,1 year,0.11808
+AWS,US East,c7i.xlarge,3 years,0.07859
+AWS,US East,c7i.xlarge,No commitment,0.1785
+AWS,US East,c8g.2xlarge,1 year,0.21024
+AWS,US East,c8g.2xlarge,3 years,0.1402
+AWS,US East,c8g.2xlarge,No commitment,0.31904
+AWS,US East,c8g.4xlarge,1 year,0.42047
+AWS,US East,c8g.4xlarge,3 years,0.2804
+AWS,US East,c8g.4xlarge,No commitment,0.63808
+AWS,US East,c8g.8xlarge,1 year,0.84095
+AWS,US East,c8g.8xlarge,3 years,0.56081
+AWS,US East,c8g.8xlarge,No commitment,1.27616
+AWS,US East,c8g.large,1 year,0.05256
+AWS,US East,c8g.large,3 years,0.03505
+AWS,US East,c8g.large,No commitment,0.07976
+AWS,US East,c8g.xlarge,1 year,0.10512
+AWS,US East,c8g.xlarge,3 years,0.0701
+AWS,US East,c8g.xlarge,No commitment,0.15952
+AWS,US East,m7i.2xlarge,1 year,0.26672
+AWS,US East,m7i.2xlarge,3 years,0.18289
+AWS,US East,m7i.2xlarge,No commitment,0.4032
+AWS,US East,m7i.4xlarge,1 year,0.53343
+AWS,US East,m7i.4xlarge,3 years,0.36578
+AWS,US East,m7i.4xlarge,No commitment,0.8064
+AWS,US East,m7i.8xlarge,1 year,1.06687
+AWS,US East,m7i.8xlarge,3 years,0.73157
+AWS,US East,m7i.8xlarge,No commitment,1.6128
+AWS,US East,m7i.large,1 year,0.06668
+AWS,US East,m7i.large,3 years,0.04572
+AWS,US East,m7i.large,No commitment,0.1008
+AWS,US East,m7i.xlarge,1 year,0.13336
+AWS,US East,m7i.xlarge,3 years,0.09145
+AWS,US East,m7i.xlarge,No commitment,0.2016
+AWS,US East,m8g.2xlarge,1 year,0.2375
+AWS,US East,m8g.2xlarge,3 years,0.16286
+AWS,US East,m8g.2xlarge,No commitment,0.35904
+AWS,US East,m8g.4xlarge,1 year,0.47501
+AWS,US East,m8g.4xlarge,3 years,0.32572
+AWS,US East,m8g.4xlarge,No commitment,0.71808
+AWS,US East,m8g.8xlarge,1 year,0.95002
+AWS,US East,m8g.8xlarge,3 years,0.65144
+AWS,US East,m8g.8xlarge,No commitment,1.43616
+AWS,US East,m8g.large,1 year,0.05938
+AWS,US East,m8g.large,3 years,0.04072
+AWS,US East,m8g.large,No commitment,0.08976
+AWS,US East,m8g.xlarge,1 year,0.11875
+AWS,US East,m8g.xlarge,3 years,0.08143
+AWS,US East,m8g.xlarge,No commitment,0.17952
+AWS,US East,r7i.2xlarge,1 year,0.35007
+AWS,US East,r7i.2xlarge,3 years,0.24005
+AWS,US East,r7i.2xlarge,No commitment,0.5292
+AWS,US East,r7i.4xlarge,1 year,0.70013
+AWS,US East,r7i.4xlarge,3 years,0.48009
+AWS,US East,r7i.4xlarge,No commitment,1.0584
+AWS,US East,r7i.8xlarge,1 year,1.40026
+AWS,US East,r7i.8xlarge,3 years,0.96018
+AWS,US East,r7i.8xlarge,No commitment,2.1168
+AWS,US East,r7i.large,1 year,0.08752
+AWS,US East,r7i.large,3 years,0.06001
+AWS,US East,r7i.large,No commitment,0.1323
+AWS,US East,r7i.xlarge,1 year,0.17503
+AWS,US East,r7i.xlarge,3 years,0.12002
+AWS,US East,r7i.xlarge,No commitment,0.2646
+AWS,US East,r8g.2xlarge,1 year,0.31175
+AWS,US East,r8g.2xlarge,3 years,0.21377
+AWS,US East,r8g.2xlarge,No commitment,0.47128
+AWS,US East,r8g.4xlarge,1 year,0.6235
+AWS,US East,r8g.4xlarge,3 years,0.42755
+AWS,US East,r8g.4xlarge,No commitment,0.94256
+AWS,US East,r8g.8xlarge,1 year,1.24701
+AWS,US East,r8g.8xlarge,3 years,0.85509
+AWS,US East,r8g.8xlarge,No commitment,1.88512
+AWS,US East,r8g.large,1 year,0.07794
+AWS,US East,r8g.large,3 years,0.05344
+AWS,US East,r8g.large,No commitment,0.11782
+AWS,US East,r8g.xlarge,1 year,0.15588
+AWS,US East,r8g.xlarge,3 years,0.10689
+AWS,US East,r8g.xlarge,No commitment,0.23564
+Azure,France,Standard_D16ls_v6,1 year,0.5260273972602739
+Azure,France,Standard_D16ls_v6,3 years,0.3308980213089802
+Azure,France,Standard_D16ls_v6,No commitment,0.848
+Azure,France,Standard_D16pls_v6,1 year,0.3426940639269406
+Azure,France,Standard_D16pls_v6,3 years,0.2207001522070015
+Azure,France,Standard_D16pls_v6,No commitment,0.581
+Azure,France,Standard_D16ps_v6,1 year,0.386986301369863
+Azure,France,Standard_D16ps_v6,3 years,0.2492770167427701
+Azure,France,Standard_D16ps_v6,No commitment,0.656
+Azure,France,Standard_D16s_v6,1 year,0.5833333333333334
+Azure,France,Standard_D16s_v6,3 years,0.3668949771689497
+Azure,France,Standard_D16s_v6,No commitment,0.941
+Azure,France,Standard_D2ls_v6,1 year,0.0657534246575342
+Azure,France,Standard_D2ls_v6,3 years,0.0413622526636225
+Azure,France,Standard_D2ls_v6,No commitment,0.106
+Azure,France,Standard_D2pls_v6,1 year,0.0428082191780821
+Azure,France,Standard_D2pls_v6,3 years,0.0275875190258751
+Azure,France,Standard_D2pls_v6,No commitment,0.0726
+Azure,France,Standard_D2ps_v6,1 year,0.0484018264840182
+Azure,France,Standard_D2ps_v6,3 years,0.0311643835616438
+Azure,France,Standard_D2ps_v6,No commitment,0.082
+Azure,France,Standard_D2s_v6,1 year,0.072945205479452
+Azure,France,Standard_D2s_v6,3 years,0.0458523592085235
+Azure,France,Standard_D2s_v6,No commitment,0.118
+Azure,France,Standard_D32ls_v6,1 year,1.0521689497716895
+Azure,France,Standard_D32ls_v6,3 years,0.6617960426179604
+Azure,France,Standard_D32ls_v6,No commitment,1.697
+Azure,France,Standard_D32pls_v6,1 year,0.6853881278538813
+Azure,France,Standard_D32pls_v6,3 years,0.441400304414003
+Azure,France,Standard_D32pls_v6,No commitment,1.162
+Azure,France,Standard_D32ps_v6,1 year,0.7740867579908676
+Azure,France,Standard_D32ps_v6,3 years,0.4985540334855403
+Azure,France,Standard_D32ps_v6,No commitment,1.312
+Azure,France,Standard_D32s_v6,1 year,1.166552511415525
+Azure,France,Standard_D32s_v6,3 years,0.73382800608828
+Azure,France,Standard_D32s_v6,No commitment,1.882
+Azure,France,Standard_D4ls_v6,1 year,0.1315068493150684
+Azure,France,Standard_D4ls_v6,3 years,0.082724505327245
+Azure,France,Standard_D4ls_v6,No commitment,0.212
+Azure,France,Standard_D4pls_v6,1 year,0.0856164383561643
+Azure,France,Standard_D4pls_v6,3 years,0.0551750380517503
+Azure,France,Standard_D4pls_v6,No commitment,0.145
+Azure,France,Standard_D4ps_v6,1 year,0.0968036529680365
+Azure,France,Standard_D4ps_v6,3 years,0.0623287671232876
+Azure,France,Standard_D4ps_v6,No commitment,0.164
+Azure,France,Standard_D4s_v6,1 year,0.1457762557077625
+Azure,France,Standard_D4s_v6,3 years,0.0917427701674277
+Azure,France,Standard_D4s_v6,No commitment,0.235
+Azure,France,Standard_D8ls_v6,1 year,0.2630136986301369
+Azure,France,Standard_D8ls_v6,3 years,0.1654490106544901
+Azure,France,Standard_D8ls_v6,No commitment,0.424
+Azure,France,Standard_D8pls_v6,1 year,0.1713470319634703
+Azure,France,Standard_D8pls_v6,3 years,0.1103500761035007
+Azure,France,Standard_D8pls_v6,No commitment,0.29
+Azure,France,Standard_D8ps_v6,1 year,0.1934931506849315
+Azure,France,Standard_D8ps_v6,3 years,0.1246575342465753
+Azure,France,Standard_D8ps_v6,No commitment,0.328
+Azure,France,Standard_D8s_v6,1 year,0.2916666666666667
+Azure,France,Standard_D8s_v6,3 years,0.1834474885844748
+Azure,France,Standard_D8s_v6,No commitment,0.47
+Azure,France,Standard_E16ps_v6,1 year,0.5087899543378995
+Azure,France,Standard_E16ps_v6,3 years,0.3277016742770167
+Azure,France,Standard_E16ps_v6,No commitment,0.862
+Azure,France,Standard_E16s_v6,1 year,0.7707762557077625
+Azure,France,Standard_E16s_v6,3 years,0.484855403348554
+Azure,France,Standard_E16s_v6,No commitment,1.243
+Azure,France,Standard_E2ps_v6,1 year,0.0635844748858447
+Azure,France,Standard_E2ps_v6,3 years,0.0409817351598173
+Azure,France,Standard_E2ps_v6,No commitment,0.108
+Azure,France,Standard_E2s_v6,1 year,0.0963470319634703
+Azure,France,Standard_E2s_v6,3 years,0.0606164383561643
+Azure,France,Standard_E2s_v6,No commitment,0.155
+Azure,France,Standard_E32ps_v6,1 year,1.017579908675799
+Azure,France,Standard_E32ps_v6,3 years,0.655441400304414
+Azure,France,Standard_E32ps_v6,No commitment,1.725
+Azure,France,Standard_E32s_v6,1 year,1.541552511415525
+Azure,France,Standard_E32s_v6,3 years,0.969710806697108
+Azure,France,Standard_E32s_v6,No commitment,2.486
+Azure,France,Standard_E4ps_v6,1 year,0.1271689497716895
+Azure,France,Standard_E4ps_v6,3 years,0.0819254185692541
+Azure,France,Standard_E4ps_v6,No commitment,0.216
+Azure,France,Standard_E4s_v6,1 year,0.1926940639269406
+Azure,France,Standard_E4s_v6,3 years,0.1211948249619482
+Azure,France,Standard_E4s_v6,No commitment,0.311
+Azure,France,Standard_E8ps_v6,1 year,0.2544520547945205
+Azure,France,Standard_E8ps_v6,3 years,0.1638508371385083
+Azure,France,Standard_E8ps_v6,No commitment,0.431
+Azure,France,Standard_E8s_v6,1 year,0.3853881278538812
+Azure,France,Standard_E8s_v6,3 years,0.242427701674277
+Azure,France,Standard_E8s_v6,No commitment,0.622
+Azure,Germany,Standard_D16ls_v6,1 year,0.5052511415525114
+Azure,Germany,Standard_D16ls_v6,3 years,0.3178082191780822
+Azure,Germany,Standard_D16ls_v6,No commitment,0.815
+Azure,Germany,Standard_D16pls_v6,1 year,0.3502283105022831
+Azure,Germany,Standard_D16pls_v6,3 years,0.2255707762557077
+Azure,Germany,Standard_D16pls_v6,No commitment,0.594
+Azure,Germany,Standard_D16ps_v6,1 year,0.3955479452054795
+Azure,Germany,Standard_D16ps_v6,3 years,0.2547564687975647
+Azure,Germany,Standard_D16ps_v6,No commitment,0.67
+Azure,Germany,Standard_D16s_v6,1 year,0.5989726027397261
+Azure,Germany,Standard_D16s_v6,3 years,0.3767884322678843
+Azure,Germany,Standard_D16s_v6,No commitment,0.966
+Azure,Germany,Standard_D2ls_v6,1 year,0.0631278538812785
+Azure,Germany,Standard_D2ls_v6,3 years,0.0397260273972602
+Azure,Germany,Standard_D2ls_v6,No commitment,0.102
+Azure,Germany,Standard_D2pls_v6,1 year,0.0437214611872146
+Azure,Germany,Standard_D2pls_v6,3 years,0.0281963470319634
+Azure,Germany,Standard_D2pls_v6,No commitment,0.0742
+Azure,Germany,Standard_D2ps_v6,1 year,0.0494292237442922
+Azure,Germany,Standard_D2ps_v6,3 years,0.0318493150684931
+Azure,Germany,Standard_D2ps_v6,No commitment,0.0838
+Azure,Germany,Standard_D2s_v6,1 year,0.0748858447488584
+Azure,Germany,Standard_D2s_v6,3 years,0.0471080669710806
+Azure,Germany,Standard_D2s_v6,No commitment,0.121
+Azure,Germany,Standard_D32ls_v6,1 year,1.0105022831050228
+Azure,Germany,Standard_D32ls_v6,3 years,0.6356164383561644
+Azure,Germany,Standard_D32ls_v6,No commitment,1.63
+Azure,Germany,Standard_D32pls_v6,1 year,0.7004566210045662
+Azure,Germany,Standard_D32pls_v6,3 years,0.4511415525114155
+Azure,Germany,Standard_D32pls_v6,No commitment,1.187
+Azure,Germany,Standard_D32ps_v6,1 year,0.791095890410959
+Azure,Germany,Standard_D32ps_v6,3 years,0.5095129375951294
+Azure,Germany,Standard_D32ps_v6,No commitment,1.341
+Azure,Germany,Standard_D32s_v6,1 year,1.1979452054794522
+Azure,Germany,Standard_D32s_v6,3 years,0.7535388127853881
+Azure,Germany,Standard_D32s_v6,No commitment,1.932
+Azure,Germany,Standard_D4ls_v6,1 year,0.126255707762557
+Azure,Germany,Standard_D4ls_v6,3 years,0.0794520547945205
+Azure,Germany,Standard_D4ls_v6,No commitment,0.204
+Azure,Germany,Standard_D4pls_v6,1 year,0.0875570776255707
+Azure,Germany,Standard_D4pls_v6,3 years,0.0563926940639269
+Azure,Germany,Standard_D4pls_v6,No commitment,0.148
+Azure,Germany,Standard_D4ps_v6,1 year,0.0988584474885844
+Azure,Germany,Standard_D4ps_v6,3 years,0.0636986301369863
+Azure,Germany,Standard_D4ps_v6,No commitment,0.168
+Azure,Germany,Standard_D4s_v6,1 year,0.1497716894977168
+Azure,Germany,Standard_D4s_v6,3 years,0.0941780821917808
+Azure,Germany,Standard_D4s_v6,No commitment,0.242
+Azure,Germany,Standard_D8ls_v6,1 year,0.2526255707762557
+Azure,Germany,Standard_D8ls_v6,3 years,0.1589041095890411
+Azure,Germany,Standard_D8ls_v6,No commitment,0.407
+Azure,Germany,Standard_D8pls_v6,1 year,0.1751141552511415
+Azure,Germany,Standard_D8pls_v6,3 years,0.1127853881278538
+Azure,Germany,Standard_D8pls_v6,No commitment,0.297
+Azure,Germany,Standard_D8ps_v6,1 year,0.1977168949771689
+Azure,Germany,Standard_D8ps_v6,3 years,0.1273592085235921
+Azure,Germany,Standard_D8ps_v6,No commitment,0.335
+Azure,Germany,Standard_D8s_v6,1 year,0.2994292237442922
+Azure,Germany,Standard_D8s_v6,3 years,0.1883942161339421
+Azure,Germany,Standard_D8s_v6,No commitment,0.483
+Azure,Germany,Standard_E16ps_v6,1 year,0.5200913242009132
+Azure,Germany,Standard_E16ps_v6,3 years,0.3350076103500761
+Azure,Germany,Standard_E16ps_v6,No commitment,0.882
+Azure,Germany,Standard_E16s_v6,1 year,0.7916666666666666
+Azure,Germany,Standard_E16s_v6,3 years,0.497945205479452
+Azure,Germany,Standard_E16s_v6,No commitment,1.277
+Azure,Germany,Standard_E2ps_v6,1 year,0.0650684931506849
+Azure,Germany,Standard_E2ps_v6,3 years,0.0418949771689497
+Azure,Germany,Standard_E2ps_v6,No commitment,0.11
+Azure,Germany,Standard_E2s_v6,1 year,0.098972602739726
+Azure,Germany,Standard_E2s_v6,3 years,0.0622526636225266
+Azure,Germany,Standard_E2s_v6,No commitment,0.16
+Azure,Germany,Standard_E32ps_v6,1 year,1.040296803652968
+Azure,Germany,Standard_E32ps_v6,3 years,0.6700152207001522
+Azure,Germany,Standard_E32ps_v6,No commitment,1.763
+Azure,Germany,Standard_E32s_v6,1 year,1.5832191780821918
+Azure,Germany,Standard_E32s_v6,3 years,0.995890410958904
+Azure,Germany,Standard_E32s_v6,No commitment,2.554
+Azure,Germany,Standard_E4ps_v6,1 year,0.1300228310502283
+Azure,Germany,Standard_E4ps_v6,3 years,0.083751902587519
+Azure,Germany,Standard_E4ps_v6,No commitment,0.22
+Azure,Germany,Standard_E4s_v6,1 year,0.197945205479452
+Azure,Germany,Standard_E4s_v6,3 years,0.1245053272450532
+Azure,Germany,Standard_E4s_v6,No commitment,0.319
+Azure,Germany,Standard_E8ps_v6,1 year,0.2600456621004566
+Azure,Germany,Standard_E8ps_v6,3 years,0.167503805175038
+Azure,Germany,Standard_E8ps_v6,No commitment,0.441
+Azure,Germany,Standard_E8s_v6,1 year,0.3957762557077625
+Azure,Germany,Standard_E8s_v6,3 years,0.248972602739726
+Azure,Germany,Standard_E8s_v6,No commitment,0.638
+Azure,Ireland,Standard_D16ls_v6,1 year,0.475
+Azure,Ireland,Standard_D16ls_v6,3 years,0.2987823439878234
+Azure,Ireland,Standard_D16ls_v6,No commitment,0.766
+Azure,Ireland,Standard_D16pls_v6,1 year,0.3275114155251141
+Azure,Ireland,Standard_D16pls_v6,3 years,0.210958904109589
+Azure,Ireland,Standard_D16pls_v6,No commitment,0.555
+Azure,Ireland,Standard_D16ps_v6,1 year,0.3700913242009132
+Azure,Ireland,Standard_D16ps_v6,3 years,0.2383181126331811
+Azure,Ireland,Standard_D16ps_v6,No commitment,0.627
+Azure,Ireland,Standard_D16s_v6,1 year,0.5573059360730593
+Azure,Ireland,Standard_D16s_v6,3 years,0.3505707762557077
+Azure,Ireland,Standard_D16s_v6,No commitment,0.899
+Azure,Ireland,Standard_D2ls_v6,1 year,0.0593607305936073
+Azure,Ireland,Standard_D2ls_v6,3 years,0.0373287671232876
+Azure,Ireland,Standard_D2ls_v6,No commitment,0.0958
+Azure,Ireland,Standard_D2pls_v6,1 year,0.0409817351598173
+Azure,Ireland,Standard_D2pls_v6,3 years,0.0263698630136986
+Azure,Ireland,Standard_D2pls_v6,No commitment,0.0694
+Azure,Ireland,Standard_D2ps_v6,1 year,0.0462328767123287
+Azure,Ireland,Standard_D2ps_v6,3 years,0.0297945205479452
+Azure,Ireland,Standard_D2ps_v6,No commitment,0.0784
+Azure,Ireland,Standard_D2s_v6,1 year,0.069634703196347
+Azure,Ireland,Standard_D2s_v6,3 years,0.0438356164383561
+Azure,Ireland,Standard_D2s_v6,No commitment,0.112
+Azure,Ireland,Standard_D32ls_v6,1 year,0.9498858447488584
+Azure,Ireland,Standard_D32ls_v6,3 years,0.5975266362252664
+Azure,Ireland,Standard_D32ls_v6,No commitment,1.532
+Azure,Ireland,Standard_D32pls_v6,1 year,0.6551369863013699
+Azure,Ireland,Standard_D32pls_v6,3 years,0.4219558599695586
+Azure,Ireland,Standard_D32pls_v6,No commitment,1.11
+Azure,Ireland,Standard_D32ps_v6,1 year,0.7400684931506849
+Azure,Ireland,Standard_D32ps_v6,3 years,0.4766742770167427
+Azure,Ireland,Standard_D32ps_v6,No commitment,1.254
+Azure,Ireland,Standard_D32s_v6,1 year,1.114611872146119
+Azure,Ireland,Standard_D32s_v6,3 years,0.7011415525114155
+Azure,Ireland,Standard_D32s_v6,No commitment,1.798
+Azure,Ireland,Standard_D4ls_v6,1 year,0.1187214611872146
+Azure,Ireland,Standard_D4ls_v6,3 years,0.0746955859969558
+Azure,Ireland,Standard_D4ls_v6,No commitment,0.192
+Azure,Ireland,Standard_D4pls_v6,1 year,0.0818493150684931
+Azure,Ireland,Standard_D4pls_v6,3 years,0.0527397260273972
+Azure,Ireland,Standard_D4pls_v6,No commitment,0.139
+Azure,Ireland,Standard_D4ps_v6,1 year,0.0924657534246575
+Azure,Ireland,Standard_D4ps_v6,3 years,0.0595890410958904
+Azure,Ireland,Standard_D4ps_v6,No commitment,0.157
+Azure,Ireland,Standard_D4s_v6,1 year,0.139269406392694
+Azure,Ireland,Standard_D4s_v6,3 years,0.0876331811263318
+Azure,Ireland,Standard_D4s_v6,No commitment,0.225
+Azure,Ireland,Standard_D8ls_v6,1 year,0.2374429223744292
+Azure,Ireland,Standard_D8ls_v6,3 years,0.1493911719939117
+Azure,Ireland,Standard_D8ls_v6,No commitment,0.383
+Azure,Ireland,Standard_D8pls_v6,1 year,0.1638127853881278
+Azure,Ireland,Standard_D8pls_v6,3 years,0.1054794520547945
+Azure,Ireland,Standard_D8pls_v6,No commitment,0.278
+Azure,Ireland,Standard_D8ps_v6,1 year,0.1850456621004566
+Azure,Ireland,Standard_D8ps_v6,3 years,0.1191780821917808
+Azure,Ireland,Standard_D8ps_v6,No commitment,0.314
+Azure,Ireland,Standard_D8s_v6,1 year,0.2786529680365296
+Azure,Ireland,Standard_D8s_v6,3 years,0.1752663622526636
+Azure,Ireland,Standard_D8s_v6,No commitment,0.449
+Azure,Ireland,Standard_E16ps_v6,1 year,0.4861872146118721
+Azure,Ireland,Standard_E16ps_v6,3 years,0.3131278538812785
+Azure,Ireland,Standard_E16ps_v6,No commitment,0.824
+Azure,Ireland,Standard_E16s_v6,1 year,0.7343607305936073
+Azure,Ireland,Standard_E16s_v6,3 years,0.4619482496194825
+Azure,Ireland,Standard_E16s_v6,No commitment,1.184
+Azure,Ireland,Standard_E2ps_v6,1 year,0.0607305936073059
+Azure,Ireland,Standard_E2ps_v6,3 years,0.0391552511415525
+Azure,Ireland,Standard_E2ps_v6,No commitment,0.103
+Azure,Ireland,Standard_E2s_v6,1 year,0.0917808219178082
+Azure,Ireland,Standard_E2s_v6,3 years,0.057724505327245
+Azure,Ireland,Standard_E2s_v6,No commitment,0.148
+Azure,Ireland,Standard_E32ps_v6,1 year,0.9723744292237444
+Azure,Ireland,Standard_E32ps_v6,3 years,0.6262557077625571
+Azure,Ireland,Standard_E32ps_v6,No commitment,1.648
+Azure,Ireland,Standard_E32s_v6,1 year,1.4687214611872146
+Azure,Ireland,Standard_E32s_v6,3 years,0.923896499238965
+Azure,Ireland,Standard_E32s_v6,No commitment,2.369
+Azure,Ireland,Standard_E4ps_v6,1 year,0.1215753424657534
+Azure,Ireland,Standard_E4ps_v6,3 years,0.0782724505327245
+Azure,Ireland,Standard_E4ps_v6,No commitment,0.206
+Azure,Ireland,Standard_E4s_v6,1 year,0.1835616438356164
+Azure,Ireland,Standard_E4s_v6,3 years,0.1154870624048706
+Azure,Ireland,Standard_E4s_v6,No commitment,0.296
+Azure,Ireland,Standard_E8ps_v6,1 year,0.2430365296803653
+Azure,Ireland,Standard_E8ps_v6,3 years,0.156544901065449
+Azure,Ireland,Standard_E8ps_v6,No commitment,0.412
+Azure,Ireland,Standard_E8s_v6,1 year,0.3672374429223744
+Azure,Ireland,Standard_E8s_v6,3 years,0.2309741248097412
+Azure,Ireland,Standard_E8s_v6,No commitment,0.592
+Azure,Spain,Standard_D16ls_v6,1 year,0.5
+Azure,Spain,Standard_D16ls_v6,3 years,0.3144977168949772
+Azure,Spain,Standard_D16ls_v6,No commitment,0.806
+Azure,Spain,Standard_D16pls_v6,1 year,0.3275114155251141
+Azure,Spain,Standard_D16pls_v6,3 years,0.210958904109589
+Azure,Spain,Standard_D16pls_v6,No commitment,0.555
+Azure,Spain,Standard_D16ps_v6,1 year,0.3700913242009132
+Azure,Spain,Standard_D16ps_v6,3 years,0.2383181126331811
+Azure,Spain,Standard_D16ps_v6,No commitment,0.627
+Azure,Spain,Standard_D16s_v6,1 year,0.5573059360730593
+Azure,Spain,Standard_D16s_v6,3 years,0.3505707762557077
+Azure,Spain,Standard_D16s_v6,No commitment,0.899
+Azure,Spain,Standard_D2ls_v6,1 year,0.0624429223744292
+Azure,Spain,Standard_D2ls_v6,3 years,0.0393074581430745
+Azure,Spain,Standard_D2ls_v6,No commitment,0.101
+Azure,Spain,Standard_D2pls_v6,1 year,0.0409817351598173
+Azure,Spain,Standard_D2pls_v6,3 years,0.0263698630136986
+Azure,Spain,Standard_D2pls_v6,No commitment,0.0694
+Azure,Spain,Standard_D2ps_v6,1 year,0.0462328767123287
+Azure,Spain,Standard_D2ps_v6,3 years,0.0297945205479452
+Azure,Spain,Standard_D2ps_v6,No commitment,0.0784
+Azure,Spain,Standard_D2s_v6,1 year,0.069634703196347
+Azure,Spain,Standard_D2s_v6,3 years,0.0438356164383561
+Azure,Spain,Standard_D2s_v6,No commitment,0.112
+Azure,Spain,Standard_D32ls_v6,1 year,0.9998858447488584
+Azure,Spain,Standard_D32ls_v6,3 years,0.6289954337899544
+Azure,Spain,Standard_D32ls_v6,No commitment,1.613
+Azure,Spain,Standard_D32pls_v6,1 year,0.6551369863013699
+Azure,Spain,Standard_D32pls_v6,3 years,0.4219558599695586
+Azure,Spain,Standard_D32pls_v6,No commitment,1.11
+Azure,Spain,Standard_D32ps_v6,1 year,0.7400684931506849
+Azure,Spain,Standard_D32ps_v6,3 years,0.4766742770167427
+Azure,Spain,Standard_D32ps_v6,No commitment,1.254
+Azure,Spain,Standard_D32s_v6,1 year,1.114611872146119
+Azure,Spain,Standard_D32s_v6,3 years,0.7011415525114155
+Azure,Spain,Standard_D32s_v6,No commitment,1.798
+Azure,Spain,Standard_D4ls_v6,1 year,0.125
+Azure,Spain,Standard_D4ls_v6,3 years,0.0786149162861491
+Azure,Spain,Standard_D4ls_v6,No commitment,0.202
+Azure,Spain,Standard_D4pls_v6,1 year,0.0818493150684931
+Azure,Spain,Standard_D4pls_v6,3 years,0.0527397260273972
+Azure,Spain,Standard_D4pls_v6,No commitment,0.139
+Azure,Spain,Standard_D4ps_v6,1 year,0.0924657534246575
+Azure,Spain,Standard_D4ps_v6,3 years,0.0595890410958904
+Azure,Spain,Standard_D4ps_v6,No commitment,0.157
+Azure,Spain,Standard_D4s_v6,1 year,0.139269406392694
+Azure,Spain,Standard_D4s_v6,3 years,0.0876331811263318
+Azure,Spain,Standard_D4s_v6,No commitment,0.225
+Azure,Spain,Standard_D8ls_v6,1 year,0.25
+Azure,Spain,Standard_D8ls_v6,3 years,0.1572298325722983
+Azure,Spain,Standard_D8ls_v6,No commitment,0.403
+Azure,Spain,Standard_D8pls_v6,1 year,0.1638127853881278
+Azure,Spain,Standard_D8pls_v6,3 years,0.1054794520547945
+Azure,Spain,Standard_D8pls_v6,No commitment,0.278
+Azure,Spain,Standard_D8ps_v6,1 year,0.1850456621004566
+Azure,Spain,Standard_D8ps_v6,3 years,0.1191780821917808
+Azure,Spain,Standard_D8ps_v6,No commitment,0.314
+Azure,Spain,Standard_D8s_v6,1 year,0.2786529680365296
+Azure,Spain,Standard_D8s_v6,3 years,0.1752663622526636
+Azure,Spain,Standard_D8s_v6,No commitment,0.449
+Azure,Spain,Standard_E16ps_v6,1 year,0.4861872146118721
+Azure,Spain,Standard_E16ps_v6,3 years,0.3131278538812785
+Azure,Spain,Standard_E16ps_v6,No commitment,0.824
+Azure,Spain,Standard_E16s_v6,1 year,0.7343607305936073
+Azure,Spain,Standard_E16s_v6,3 years,0.4619482496194825
+Azure,Spain,Standard_E16s_v6,No commitment,1.184
+Azure,Spain,Standard_E2ps_v6,1 year,0.0607305936073059
+Azure,Spain,Standard_E2ps_v6,3 years,0.0391552511415525
+Azure,Spain,Standard_E2ps_v6,No commitment,0.103
+Azure,Spain,Standard_E2s_v6,1 year,0.0917808219178082
+Azure,Spain,Standard_E2s_v6,3 years,0.057724505327245
+Azure,Spain,Standard_E2s_v6,No commitment,0.148
+Azure,Spain,Standard_E32ps_v6,1 year,0.9723744292237444
+Azure,Spain,Standard_E32ps_v6,3 years,0.6262557077625571
+Azure,Spain,Standard_E32ps_v6,No commitment,1.648
+Azure,Spain,Standard_E32s_v6,1 year,1.4687214611872146
+Azure,Spain,Standard_E32s_v6,3 years,0.923896499238965
+Azure,Spain,Standard_E32s_v6,No commitment,2.369
+Azure,Spain,Standard_E4ps_v6,1 year,0.1215753424657534
+Azure,Spain,Standard_E4ps_v6,3 years,0.0782724505327245
+Azure,Spain,Standard_E4ps_v6,No commitment,0.206
+Azure,Spain,Standard_E4s_v6,1 year,0.1835616438356164
+Azure,Spain,Standard_E4s_v6,3 years,0.1154870624048706
+Azure,Spain,Standard_E4s_v6,No commitment,0.296
+Azure,Spain,Standard_E8ps_v6,1 year,0.2430365296803653
+Azure,Spain,Standard_E8ps_v6,3 years,0.156544901065449
+Azure,Spain,Standard_E8ps_v6,No commitment,0.412
+Azure,Spain,Standard_E8s_v6,1 year,0.3672374429223744
+Azure,Spain,Standard_E8s_v6,3 years,0.2309741248097412
+Azure,Spain,Standard_E8s_v6,No commitment,0.592
+Azure,UK,Standard_D16ls_v6,1 year,0.5260273972602739
+Azure,UK,Standard_D16ls_v6,3 years,0.3308980213089802
+Azure,UK,Standard_D16ls_v6,No commitment,0.848
+Azure,UK,Standard_D16pls_v6,1 year,0.3378995433789954
+Azure,UK,Standard_D16pls_v6,3 years,0.2176560121765601
+Azure,UK,Standard_D16pls_v6,No commitment,0.573
+Azure,UK,Standard_D16ps_v6,1 year,0.3823059360730593
+Azure,UK,Standard_D16ps_v6,3 years,0.2462328767123287
+Azure,UK,Standard_D16ps_v6,No commitment,0.648
+Azure,UK,Standard_D16s_v6,1 year,0.5780821917808219
+Azure,UK,Standard_D16s_v6,3 years,0.3636605783866057
+Azure,UK,Standard_D16s_v6,No commitment,0.932
+Azure,UK,Standard_D2ls_v6,1 year,0.0657534246575342
+Azure,UK,Standard_D2ls_v6,3 years,0.0413622526636225
+Azure,UK,Standard_D2ls_v6,No commitment,0.106
+Azure,UK,Standard_D2pls_v6,1 year,0.0422374429223744
+Azure,UK,Standard_D2pls_v6,3 years,0.02720700152207
+Azure,UK,Standard_D2pls_v6,No commitment,0.0716
+Azure,UK,Standard_D2ps_v6,1 year,0.0478310502283105
+Azure,UK,Standard_D2ps_v6,3 years,0.0307838660578386
+Azure,UK,Standard_D2ps_v6,No commitment,0.081
+Azure,UK,Standard_D2s_v6,1 year,0.0722602739726027
+Azure,UK,Standard_D2s_v6,3 years,0.0454718417047184
+Azure,UK,Standard_D2s_v6,No commitment,0.117
+Azure,UK,Standard_D32ls_v6,1 year,1.0521689497716895
+Azure,UK,Standard_D32ls_v6,3 years,0.6617960426179604
+Azure,UK,Standard_D32ls_v6,No commitment,1.697
+Azure,UK,Standard_D32pls_v6,1 year,0.6759132420091324
+Azure,UK,Standard_D32pls_v6,3 years,0.4353120243531202
+Azure,UK,Standard_D32pls_v6,No commitment,1.146
+Azure,UK,Standard_D32ps_v6,1 year,0.7646118721461187
+Azure,UK,Standard_D32ps_v6,3 years,0.4924657534246575
+Azure,UK,Standard_D32ps_v6,No commitment,1.296
+Azure,UK,Standard_D32s_v6,1 year,1.1562785388127854
+Azure,UK,Standard_D32s_v6,3 years,0.7273211567732115
+Azure,UK,Standard_D32s_v6,No commitment,1.865
+Azure,UK,Standard_D4ls_v6,1 year,0.1315068493150684
+Azure,UK,Standard_D4ls_v6,3 years,0.082724505327245
+Azure,UK,Standard_D4ls_v6,No commitment,0.212
+Azure,UK,Standard_D4pls_v6,1 year,0.0844748858447488
+Azure,UK,Standard_D4pls_v6,3 years,0.05441400304414
+Azure,UK,Standard_D4pls_v6,No commitment,0.143
+Azure,UK,Standard_D4ps_v6,1 year,0.0955479452054794
+Azure,UK,Standard_D4ps_v6,3 years,0.0615677321156773
+Azure,UK,Standard_D4ps_v6,No commitment,0.162
+Azure,UK,Standard_D4s_v6,1 year,0.1445205479452054
+Azure,UK,Standard_D4s_v6,3 years,0.0909056316590563
+Azure,UK,Standard_D4s_v6,No commitment,0.233
+Azure,UK,Standard_D8ls_v6,1 year,0.2630136986301369
+Azure,UK,Standard_D8ls_v6,3 years,0.1654490106544901
+Azure,UK,Standard_D8ls_v6,No commitment,0.424
+Azure,UK,Standard_D8pls_v6,1 year,0.1689497716894977
+Azure,UK,Standard_D8pls_v6,3 years,0.10882800608828
+Azure,UK,Standard_D8pls_v6,No commitment,0.286
+Azure,UK,Standard_D8ps_v6,1 year,0.1912100456621004
+Azure,UK,Standard_D8ps_v6,3 years,0.1231354642313546
+Azure,UK,Standard_D8ps_v6,No commitment,0.324
+Azure,UK,Standard_D8s_v6,1 year,0.2890410958904109
+Azure,UK,Standard_D8s_v6,3 years,0.1818493150684931
+Azure,UK,Standard_D8s_v6,No commitment,0.466
+Azure,UK,Standard_E16ps_v6,1 year,0.5012557077625571
+Azure,UK,Standard_E16ps_v6,3 years,0.3228310502283105
+Azure,UK,Standard_E16ps_v6,No commitment,0.85
+Azure,UK,Standard_E16s_v6,1 year,0.7707762557077625
+Azure,UK,Standard_E16s_v6,3 years,0.484855403348554
+Azure,UK,Standard_E16s_v6,No commitment,1.243
+Azure,UK,Standard_E2ps_v6,1 year,0.0626712328767123
+Azure,UK,Standard_E2ps_v6,3 years,0.040372907153729
+Azure,UK,Standard_E2ps_v6,No commitment,0.106
+Azure,UK,Standard_E2s_v6,1 year,0.0963470319634703
+Azure,UK,Standard_E2s_v6,3 years,0.0606164383561643
+Azure,UK,Standard_E2s_v6,No commitment,0.155
+Azure,UK,Standard_E32ps_v6,1 year,1.0025114155251142
+Azure,UK,Standard_E32ps_v6,3 years,0.6457001522070015
+Azure,UK,Standard_E32ps_v6,No commitment,1.699
+Azure,UK,Standard_E32s_v6,1 year,1.541552511415525
+Azure,UK,Standard_E32s_v6,3 years,0.969710806697108
+Azure,UK,Standard_E32s_v6,No commitment,2.486
+Azure,UK,Standard_E4ps_v6,1 year,0.1253424657534246
+Azure,UK,Standard_E4ps_v6,3 years,0.0807077625570776
+Azure,UK,Standard_E4ps_v6,No commitment,0.212
+Azure,UK,Standard_E4s_v6,1 year,0.1926940639269406
+Azure,UK,Standard_E4s_v6,3 years,0.1211948249619482
+Azure,UK,Standard_E4s_v6,No commitment,0.311
+Azure,UK,Standard_E8ps_v6,1 year,0.2506849315068493
+Azure,UK,Standard_E8ps_v6,3 years,0.1614155251141552
+Azure,UK,Standard_E8ps_v6,No commitment,0.425
+Azure,UK,Standard_E8s_v6,1 year,0.3853881278538812
+Azure,UK,Standard_E8s_v6,3 years,0.242427701674277
+Azure,UK,Standard_E8s_v6,No commitment,0.622
+Azure,US East,Standard_D16ls_v6,1 year,0.4426940639269406
+Azure,US East,Standard_D16ls_v6,3 years,0.2785007610350076
+Azure,US East,Standard_D16ls_v6,No commitment,0.714
+Azure,US East,Standard_D16pls_v6,1 year,0.2926940639269406
+Azure,US East,Standard_D16pls_v6,3 years,0.1884703196347032
+Azure,US East,Standard_D16pls_v6,No commitment,0.496
+Azure,US East,Standard_D16ps_v6,1 year,0.3313926940639269
+Azure,US East,Standard_D16ps_v6,3 years,0.2133942161339421
+Azure,US East,Standard_D16ps_v6,No commitment,0.562
+Azure,US East,Standard_D16s_v6,1 year,0.5
+Azure,US East,Standard_D16s_v6,3 years,0.3144977168949772
+Azure,US East,Standard_D16s_v6,No commitment,0.806
+Azure,US East,Standard_D2ls_v6,1 year,0.0553652968036529
+Azure,US East,Standard_D2ls_v6,3 years,0.0348173515981735
+Azure,US East,Standard_D2ls_v6,No commitment,0.0893
+Azure,US East,Standard_D2pls_v6,1 year,0.0365296803652968
+Azure,US East,Standard_D2pls_v6,3 years,0.0235540334855403
+Azure,US East,Standard_D2pls_v6,No commitment,0.062
+Azure,US East,Standard_D2ps_v6,1 year,0.0414383561643835
+Azure,US East,Standard_D2ps_v6,3 years,0.0266742770167427
+Azure,US East,Standard_D2ps_v6,No commitment,0.0702
+Azure,US East,Standard_D2s_v6,1 year,0.0624429223744292
+Azure,US East,Standard_D2s_v6,3 years,0.0393074581430745
+Azure,US East,Standard_D2s_v6,No commitment,0.101
+Azure,US East,Standard_D32ls_v6,1 year,0.8855022831050229
+Azure,US East,Standard_D32ls_v6,3 years,0.5569634703196347
+Azure,US East,Standard_D32ls_v6,No commitment,1.428
+Azure,US East,Standard_D32pls_v6,1 year,0.5852739726027397
+Azure,US East,Standard_D32pls_v6,3 years,0.3769786910197869
+Azure,US East,Standard_D32pls_v6,No commitment,0.992
+Azure,US East,Standard_D32ps_v6,1 year,0.6626712328767124
+Azure,US East,Standard_D32ps_v6,3 years,0.4268264840182648
+Azure,US East,Standard_D32ps_v6,No commitment,1.123
+Azure,US East,Standard_D32s_v6,1 year,0.9998858447488584
+Azure,US East,Standard_D32s_v6,3 years,0.6289954337899544
+Azure,US East,Standard_D32s_v6,No commitment,1.613
+Azure,US East,Standard_D4ls_v6,1 year,0.1107305936073059
+Azure,US East,Standard_D4ls_v6,3 years,0.069634703196347
+Azure,US East,Standard_D4ls_v6,No commitment,0.179
+Azure,US East,Standard_D4pls_v6,1 year,0.0731735159817351
+Azure,US East,Standard_D4pls_v6,3 years,0.0471080669710806
+Azure,US East,Standard_D4pls_v6,No commitment,0.124
+Azure,US East,Standard_D4ps_v6,1 year,0.0828767123287671
+Azure,US East,Standard_D4ps_v6,3 years,0.0533485540334855
+Azure,US East,Standard_D4ps_v6,No commitment,0.14
+Azure,US East,Standard_D4s_v6,1 year,0.125
+Azure,US East,Standard_D4s_v6,3 years,0.0786149162861491
+Azure,US East,Standard_D4s_v6,No commitment,0.202
+Azure,US East,Standard_D8ls_v6,1 year,0.2213470319634703
+Azure,US East,Standard_D8ls_v6,3 years,0.1392313546423135
+Azure,US East,Standard_D8ls_v6,No commitment,0.357
+Azure,US East,Standard_D8pls_v6,1 year,0.1463470319634703
+Azure,US East,Standard_D8pls_v6,3 years,0.0942541856925418
+Azure,US East,Standard_D8pls_v6,No commitment,0.248
+Azure,US East,Standard_D8ps_v6,1 year,0.1656392694063927
+Azure,US East,Standard_D8ps_v6,3 years,0.106697108066971
+Azure,US East,Standard_D8ps_v6,No commitment,0.281
+Azure,US East,Standard_D8s_v6,1 year,0.25
+Azure,US East,Standard_D8s_v6,3 years,0.1572298325722983
+Azure,US East,Standard_D8s_v6,No commitment,0.403
+Azure,US East,Standard_E16ps_v6,1 year,0.4351598173515982
+Azure,US East,Standard_E16ps_v6,3 years,0.2802891933028919
+Azure,US East,Standard_E16ps_v6,No commitment,0.738
+Azure,US East,Standard_E16s_v6,1 year,0.6561643835616439
+Azure,US East,Standard_E16s_v6,3 years,0.4127853881278538
+Azure,US East,Standard_E16s_v6,No commitment,1.058
+Azure,US East,Standard_E2ps_v6,1 year,0.0544520547945205
+Azure,US East,Standard_E2ps_v6,3 years,0.0350456621004566
+Azure,US East,Standard_E2ps_v6,No commitment,0.0922
+Azure,US East,Standard_E2s_v6,1 year,0.0820776255707762
+Azure,US East,Standard_E2s_v6,3 years,0.0515981735159817
+Azure,US East,Standard_E2s_v6,No commitment,0.132
+Azure,US East,Standard_E32ps_v6,1 year,0.8703196347031964
+Azure,US East,Standard_E32ps_v6,3 years,0.5605783866057839
+Azure,US East,Standard_E32ps_v6,No commitment,1.475
+Azure,US East,Standard_E32s_v6,1 year,1.3124429223744292
+Azure,US East,Standard_E32s_v6,3 years,0.8255707762557077
+Azure,US East,Standard_E32s_v6,No commitment,2.117
+Azure,US East,Standard_E4ps_v6,1 year,0.1087899543378995
+Azure,US East,Standard_E4ps_v6,3 years,0.0700532724505327
+Azure,US East,Standard_E4ps_v6,No commitment,0.184
+Azure,US East,Standard_E4s_v6,1 year,0.1640410958904109
+Azure,US East,Standard_E4s_v6,3 years,0.1031963470319634
+Azure,US East,Standard_E4s_v6,No commitment,0.265
+Azure,US East,Standard_E8ps_v6,1 year,0.2175799086757991
+Azure,US East,Standard_E8ps_v6,3 years,0.1401445966514459
+Azure,US East,Standard_E8ps_v6,No commitment,0.369
+Azure,US East,Standard_E8s_v6,1 year,0.3280821917808219
+Azure,US East,Standard_E8s_v6,3 years,0.2063926940639269
+Azure,US East,Standard_E8s_v6,No commitment,0.529
+Google,Belgium,c4a-highcpu-16,1 year,0.44026384
+Google,Belgium,c4a-highcpu-16,3 years,0.30038016
+Google,Belgium,c4a-highcpu-16,No commitment,0.66735472
+Google,Belgium,c4a-highcpu-2,1 year,0.05503298
+Google,Belgium,c4a-highcpu-2,3 years,0.03754752
+Google,Belgium,c4a-highcpu-2,No commitment,0.08341934
+Google,Belgium,c4a-highcpu-32,1 year,0.88052768
+Google,Belgium,c4a-highcpu-32,3 years,0.60076032
+Google,Belgium,c4a-highcpu-32,No commitment,1.33470944
+Google,Belgium,c4a-highcpu-4,1 year,0.11006596
+Google,Belgium,c4a-highcpu-4,3 years,0.07509504
+Google,Belgium,c4a-highcpu-4,No commitment,0.16683868
+Google,Belgium,c4a-highcpu-8,1 year,0.22013192
+Google,Belgium,c4a-highcpu-8,3 years,0.15019008
+Google,Belgium,c4a-highcpu-8,No commitment,0.33367736
+Google,Belgium,c4a-highmem-16,1 year,0.68444368
+Google,Belgium,c4a-highmem-16,3 years,0.4673951999999999
+Google,Belgium,c4a-highmem-16,No commitment,1.03838128
+Google,Belgium,c4a-highmem-2,1 year,0.08555546
+Google,Belgium,c4a-highmem-2,3 years,0.0584243999999999
+Google,Belgium,c4a-highmem-2,No commitment,0.12979766
+Google,Belgium,c4a-highmem-32,1 year,1.36888736
+Google,Belgium,c4a-highmem-32,3 years,0.9347904
+Google,Belgium,c4a-highmem-32,No commitment,2.07676256
+Google,Belgium,c4a-highmem-4,1 year,0.17111092
+Google,Belgium,c4a-highmem-4,3 years,0.1168487999999999
+Google,Belgium,c4a-highmem-4,No commitment,0.25959532
+Google,Belgium,c4a-highmem-8,1 year,0.34222184
+Google,Belgium,c4a-highmem-8,3 years,0.2336975999999999
+Google,Belgium,c4a-highmem-8,No commitment,0.51919064
+Google,Belgium,c4a-standard-16,1 year,0.52165712
+Google,Belgium,c4a-standard-16,3 years,0.35605184
+Google,Belgium,c4a-standard-16,No commitment,0.79103024
+Google,Belgium,c4a-standard-2,1 year,0.06520714
+Google,Belgium,c4a-standard-2,3 years,0.04450648
+Google,Belgium,c4a-standard-2,No commitment,0.09887878
+Google,Belgium,c4a-standard-32,1 year,1.04331424
+Google,Belgium,c4a-standard-32,3 years,0.71210368
+Google,Belgium,c4a-standard-32,No commitment,1.58206048
+Google,Belgium,c4a-standard-4,1 year,0.13041428
+Google,Belgium,c4a-standard-4,3 years,0.08901296
+Google,Belgium,c4a-standard-4,No commitment,0.19775756
+Google,Belgium,c4a-standard-8,1 year,0.26082856
+Google,Belgium,c4a-standard-8,3 years,0.17802592
+Google,Belgium,c4a-standard-8,No commitment,0.39551512
+Google,Belgium,n4-highcpu-16,1 year,0.424760416
+Google,Belgium,n4-highcpu-16,3 years,0.3034103039999999
+Google,Belgium,n4-highcpu-16,No commitment,0.674225568
+Google,Belgium,n4-highcpu-2,1 year,0.053095052
+Google,Belgium,n4-highcpu-2,3 years,0.0379262879999999
+Google,Belgium,n4-highcpu-2,No commitment,0.084278196
+Google,Belgium,n4-highcpu-32,1 year,0.849520832
+Google,Belgium,n4-highcpu-32,3 years,0.6068206079999999
+Google,Belgium,n4-highcpu-32,No commitment,1.348451136
+Google,Belgium,n4-highcpu-4,1 year,0.106190104
+Google,Belgium,n4-highcpu-4,3 years,0.0758525759999999
+Google,Belgium,n4-highcpu-4,No commitment,0.168556392
+Google,Belgium,n4-highcpu-8,1 year,0.212380208
+Google,Belgium,n4-highcpu-8,3 years,0.1517051519999999
+Google,Belgium,n4-highcpu-8,No commitment,0.337112784
+Google,Belgium,n4-highmem-16,1 year,0.660483904
+Google,Belgium,n4-highmem-16,3 years,0.471799296
+Google,Belgium,n4-highmem-16,No commitment,1.048423392
+Google,Belgium,n4-highmem-2,1 year,0.082560488
+Google,Belgium,n4-highmem-2,3 years,0.058974912
+Google,Belgium,n4-highmem-2,No commitment,0.131052924
+Google,Belgium,n4-highmem-32,1 year,1.320967808
+Google,Belgium,n4-highmem-32,3 years,0.943598592
+Google,Belgium,n4-highmem-32,No commitment,2.096846784
+Google,Belgium,n4-highmem-4,1 year,0.165120976
+Google,Belgium,n4-highmem-4,3 years,0.117949824
+Google,Belgium,n4-highmem-4,No commitment,0.262105848
+Google,Belgium,n4-highmem-8,1 year,0.330241952
+Google,Belgium,n4-highmem-8,3 years,0.235899648
+Google,Belgium,n4-highmem-8,No commitment,0.524211696
+Google,Belgium,n4-standard-16,1 year,0.5033349119999999
+Google,Belgium,n4-standard-16,3 years,0.359539968
+Google,Belgium,n4-standard-16,No commitment,0.798958176
+Google,Belgium,n4-standard-2,1 year,0.0629168639999999
+Google,Belgium,n4-standard-2,3 years,0.044942496
+Google,Belgium,n4-standard-2,No commitment,0.099869772
+Google,Belgium,n4-standard-32,1 year,1.0066698239999998
+Google,Belgium,n4-standard-32,3 years,0.719079936
+Google,Belgium,n4-standard-32,No commitment,1.597916352
+Google,Belgium,n4-standard-4,1 year,0.1258337279999999
+Google,Belgium,n4-standard-4,3 years,0.089884992
+Google,Belgium,n4-standard-4,No commitment,0.199739544
+Google,Belgium,n4-standard-8,1 year,0.2516674559999999
+Google,Belgium,n4-standard-8,3 years,0.179769984
+Google,Belgium,n4-standard-8,No commitment,0.399479088
+Google,France,n4-highcpu-16,1 year,0.4474816
+Google,France,n4-highcpu-16,3 years,0.31964032
+Google,France,n4-highcpu-16,No commitment,0.7102912
+Google,France,n4-highcpu-2,1 year,0.0559352
+Google,France,n4-highcpu-2,3 years,0.03995504
+Google,France,n4-highcpu-2,No commitment,0.0887864
+Google,France,n4-highcpu-32,1 year,0.8949632
+Google,France,n4-highcpu-32,3 years,0.63928064
+Google,France,n4-highcpu-32,No commitment,1.4205824
+Google,France,n4-highcpu-4,1 year,0.1118704
+Google,France,n4-highcpu-4,3 years,0.07991008
+Google,France,n4-highcpu-4,No commitment,0.1775728
+Google,France,n4-highcpu-8,1 year,0.2237408
+Google,France,n4-highcpu-8,3 years,0.15982016
+Google,France,n4-highcpu-8,No commitment,0.3551456
+Google,France,n4-highmem-16,1 year,0.6958143999999999
+Google,France,n4-highmem-16,3 years,0.4970368
+Google,France,n4-highmem-16,No commitment,1.1045056
+Google,France,n4-highmem-2,1 year,0.0869767999999999
+Google,France,n4-highmem-2,3 years,0.0621296
+Google,France,n4-highmem-2,No commitment,0.1380632
+Google,France,n4-highmem-32,1 year,1.3916288
+Google,France,n4-highmem-32,3 years,0.9940736
+Google,France,n4-highmem-32,No commitment,2.2090112
+Google,France,n4-highmem-4,1 year,0.1739535999999999
+Google,France,n4-highmem-4,3 years,0.1242592
+Google,France,n4-highmem-4,No commitment,0.2761264
+Google,France,n4-highmem-8,1 year,0.3479071999999999
+Google,France,n4-highmem-8,3 years,0.2485184
+Google,France,n4-highmem-8,No commitment,0.5522528
+Google,France,n4-standard-16,1 year,0.5302592
+Google,France,n4-standard-16,3 years,0.3787724799999999
+Google,France,n4-standard-16,No commitment,0.841696
+Google,France,n4-standard-2,1 year,0.0662824
+Google,France,n4-standard-2,3 years,0.0473465599999999
+Google,France,n4-standard-2,No commitment,0.105212
+Google,France,n4-standard-32,1 year,1.0605184
+Google,France,n4-standard-32,3 years,0.7575449599999999
+Google,France,n4-standard-32,No commitment,1.683392
+Google,France,n4-standard-4,1 year,0.1325648
+Google,France,n4-standard-4,3 years,0.0946931199999999
+Google,France,n4-standard-4,No commitment,0.210424
+Google,France,n4-standard-8,1 year,0.2651296
+Google,France,n4-standard-8,3 years,0.1893862399999999
+Google,France,n4-standard-8,No commitment,0.420848
+Google,Germany,c4a-highcpu-16,1 year,0.4718239999999999
+Google,Germany,c4a-highcpu-16,3 years,0.321888
+Google,Germany,c4a-highcpu-16,No commitment,0.715184
+Google,Germany,c4a-highcpu-2,1 year,0.0589779999999999
+Google,Germany,c4a-highcpu-2,3 years,0.040236
+Google,Germany,c4a-highcpu-2,No commitment,0.089398
+Google,Germany,c4a-highcpu-32,1 year,0.943648
+Google,Germany,c4a-highcpu-32,3 years,0.643776
+Google,Germany,c4a-highcpu-32,No commitment,1.430368
+Google,Germany,c4a-highcpu-4,1 year,0.1179559999999999
+Google,Germany,c4a-highcpu-4,3 years,0.080472
+Google,Germany,c4a-highcpu-4,No commitment,0.178796
+Google,Germany,c4a-highcpu-8,1 year,0.2359119999999999
+Google,Germany,c4a-highcpu-8,3 years,0.160944
+Google,Germany,c4a-highcpu-8,No commitment,0.357592
+Google,Germany,c4a-highmem-16,1 year,0.7335200000000001
+Google,Germany,c4a-highmem-16,3 years,0.500832
+Google,Germany,c4a-highmem-16,No commitment,1.112816
+Google,Germany,c4a-highmem-2,1 year,0.09169
+Google,Germany,c4a-highmem-2,3 years,0.062604
+Google,Germany,c4a-highmem-2,No commitment,0.139102
+Google,Germany,c4a-highmem-32,1 year,1.46704
+Google,Germany,c4a-highmem-32,3 years,1.001664
+Google,Germany,c4a-highmem-32,No commitment,2.225632
+Google,Germany,c4a-highmem-4,1 year,0.18338
+Google,Germany,c4a-highmem-4,3 years,0.125208
+Google,Germany,c4a-highmem-4,No commitment,0.278204
+Google,Germany,c4a-highmem-8,1 year,0.36676
+Google,Germany,c4a-highmem-8,3 years,0.250416
+Google,Germany,c4a-highmem-8,No commitment,0.556408
+Google,Germany,c4a-standard-16,1 year,0.559056
+Google,Germany,c4a-standard-16,3 years,0.381536
+Google,Germany,c4a-standard-16,No commitment,0.847728
+Google,Germany,c4a-standard-2,1 year,0.069882
+Google,Germany,c4a-standard-2,3 years,0.047692
+Google,Germany,c4a-standard-2,No commitment,0.105966
+Google,Germany,c4a-standard-32,1 year,1.118112
+Google,Germany,c4a-standard-32,3 years,0.763072
+Google,Germany,c4a-standard-32,No commitment,1.695456
+Google,Germany,c4a-standard-4,1 year,0.139764
+Google,Germany,c4a-standard-4,3 years,0.095384
+Google,Germany,c4a-standard-4,No commitment,0.211932
+Google,Germany,c4a-standard-8,1 year,0.279528
+Google,Germany,c4a-standard-8,3 years,0.190768
+Google,Germany,c4a-standard-8,No commitment,0.423864
+Google,Germany,n4-highcpu-16,1 year,0.4551967999999999
+Google,Germany,n4-highcpu-16,3 years,0.32515136
+Google,Germany,n4-highcpu-16,No commitment,0.7225376
+Google,Germany,n4-highcpu-2,1 year,0.0568995999999999
+Google,Germany,n4-highcpu-2,3 years,0.04064392
+Google,Germany,n4-highcpu-2,No commitment,0.0903172
+Google,Germany,n4-highcpu-32,1 year,0.9103936
+Google,Germany,n4-highcpu-32,3 years,0.65030272
+Google,Germany,n4-highcpu-32,No commitment,1.4450752
+Google,Germany,n4-highcpu-4,1 year,0.1137991999999999
+Google,Germany,n4-highcpu-4,3 years,0.08128784
+Google,Germany,n4-highcpu-4,No commitment,0.1806344
+Google,Germany,n4-highcpu-8,1 year,0.2275983999999999
+Google,Germany,n4-highcpu-8,3 years,0.16257568
+Google,Germany,n4-highcpu-8,No commitment,0.3612688
+Google,Germany,n4-highmem-16,1 year,0.7078112
+Google,Germany,n4-highmem-16,3 years,0.5056064
+Google,Germany,n4-highmem-16,No commitment,1.1235488
+Google,Germany,n4-highmem-2,1 year,0.0884764
+Google,Germany,n4-highmem-2,3 years,0.0632008
+Google,Germany,n4-highmem-2,No commitment,0.1404436
+Google,Germany,n4-highmem-32,1 year,1.4156224
+Google,Germany,n4-highmem-32,3 years,1.0112128
+Google,Germany,n4-highmem-32,No commitment,2.2470976
+Google,Germany,n4-highmem-4,1 year,0.1769528
+Google,Germany,n4-highmem-4,3 years,0.1264016
+Google,Germany,n4-highmem-4,No commitment,0.2808872
+Google,Germany,n4-highmem-8,1 year,0.3539056
+Google,Germany,n4-highmem-8,3 years,0.2528032
+Google,Germany,n4-highmem-8,No commitment,0.5617744
+Google,Germany,n4-standard-16,1 year,0.5394016
+Google,Germany,n4-standard-16,3 years,0.38530304
+Google,Germany,n4-standard-16,No commitment,0.856208
+Google,Germany,n4-standard-2,1 year,0.0674252
+Google,Germany,n4-standard-2,3 years,0.04816288
+Google,Germany,n4-standard-2,No commitment,0.107026
+Google,Germany,n4-standard-32,1 year,1.0788032
+Google,Germany,n4-standard-32,3 years,0.7706060800000001
+Google,Germany,n4-standard-32,No commitment,1.712416
+Google,Germany,n4-standard-4,1 year,0.1348504
+Google,Germany,n4-standard-4,3 years,0.09632576
+Google,Germany,n4-standard-4,No commitment,0.214052
+Google,Germany,n4-standard-8,1 year,0.2697008
+Google,Germany,n4-standard-8,3 years,0.19265152
+Google,Germany,n4-standard-8,No commitment,0.428104
+Google,Spain,c4a-highcpu-16,1 year,0.4718239999999999
+Google,Spain,c4a-highcpu-16,3 years,0.321888
+Google,Spain,c4a-highcpu-16,No commitment,0.715184
+Google,Spain,c4a-highcpu-2,1 year,0.0589779999999999
+Google,Spain,c4a-highcpu-2,3 years,0.040236
+Google,Spain,c4a-highcpu-2,No commitment,0.089398
+Google,Spain,c4a-highcpu-32,1 year,0.943648
+Google,Spain,c4a-highcpu-32,3 years,0.643776
+Google,Spain,c4a-highcpu-32,No commitment,1.430368
+Google,Spain,c4a-highcpu-4,1 year,0.1179559999999999
+Google,Spain,c4a-highcpu-4,3 years,0.080472
+Google,Spain,c4a-highcpu-4,No commitment,0.178796
+Google,Spain,c4a-highcpu-8,1 year,0.2359119999999999
+Google,Spain,c4a-highcpu-8,3 years,0.160944
+Google,Spain,c4a-highcpu-8,No commitment,0.357592
+Google,Spain,c4a-highmem-16,1 year,0.7335200000000001
+Google,Spain,c4a-highmem-16,3 years,0.500832
+Google,Spain,c4a-highmem-16,No commitment,1.112816
+Google,Spain,c4a-highmem-2,1 year,0.09169
+Google,Spain,c4a-highmem-2,3 years,0.062604
+Google,Spain,c4a-highmem-2,No commitment,0.139102
+Google,Spain,c4a-highmem-32,1 year,1.46704
+Google,Spain,c4a-highmem-32,3 years,1.001664
+Google,Spain,c4a-highmem-32,No commitment,2.225632
+Google,Spain,c4a-highmem-4,1 year,0.18338
+Google,Spain,c4a-highmem-4,3 years,0.125208
+Google,Spain,c4a-highmem-4,No commitment,0.278204
+Google,Spain,c4a-highmem-8,1 year,0.36676
+Google,Spain,c4a-highmem-8,3 years,0.250416
+Google,Spain,c4a-highmem-8,No commitment,0.556408
+Google,Spain,c4a-standard-16,1 year,0.559056
+Google,Spain,c4a-standard-16,3 years,0.381536
+Google,Spain,c4a-standard-16,No commitment,0.847728
+Google,Spain,c4a-standard-2,1 year,0.069882
+Google,Spain,c4a-standard-2,3 years,0.047692
+Google,Spain,c4a-standard-2,No commitment,0.105966
+Google,Spain,c4a-standard-32,1 year,1.118112
+Google,Spain,c4a-standard-32,3 years,0.763072
+Google,Spain,c4a-standard-32,No commitment,1.695456
+Google,Spain,c4a-standard-4,1 year,0.139764
+Google,Spain,c4a-standard-4,3 years,0.095384
+Google,Spain,c4a-standard-4,No commitment,0.211932
+Google,Spain,c4a-standard-8,1 year,0.279528
+Google,Spain,c4a-standard-8,3 years,0.190768
+Google,Spain,c4a-standard-8,No commitment,0.423864
+Google,Spain,n4-highcpu-16,1 year,0.4551967999999999
+Google,Spain,n4-highcpu-16,3 years,0.32515136
+Google,Spain,n4-highcpu-16,No commitment,0.7225376
+Google,Spain,n4-highcpu-2,1 year,0.0568995999999999
+Google,Spain,n4-highcpu-2,3 years,0.04064392
+Google,Spain,n4-highcpu-2,No commitment,0.0903172
+Google,Spain,n4-highcpu-32,1 year,0.9103936
+Google,Spain,n4-highcpu-32,3 years,0.65030272
+Google,Spain,n4-highcpu-32,No commitment,1.4450752
+Google,Spain,n4-highcpu-4,1 year,0.1137991999999999
+Google,Spain,n4-highcpu-4,3 years,0.08128784
+Google,Spain,n4-highcpu-4,No commitment,0.1806344
+Google,Spain,n4-highcpu-8,1 year,0.2275983999999999
+Google,Spain,n4-highcpu-8,3 years,0.16257568
+Google,Spain,n4-highcpu-8,No commitment,0.3612688
+Google,Spain,n4-highmem-16,1 year,0.7078112
+Google,Spain,n4-highmem-16,3 years,0.5056064
+Google,Spain,n4-highmem-16,No commitment,1.1235488
+Google,Spain,n4-highmem-2,1 year,0.0884764
+Google,Spain,n4-highmem-2,3 years,0.0632008
+Google,Spain,n4-highmem-2,No commitment,0.1404436
+Google,Spain,n4-highmem-32,1 year,1.4156224
+Google,Spain,n4-highmem-32,3 years,1.0112128
+Google,Spain,n4-highmem-32,No commitment,2.2470976
+Google,Spain,n4-highmem-4,1 year,0.1769528
+Google,Spain,n4-highmem-4,3 years,0.1264016
+Google,Spain,n4-highmem-4,No commitment,0.2808872
+Google,Spain,n4-highmem-8,1 year,0.3539056
+Google,Spain,n4-highmem-8,3 years,0.2528032
+Google,Spain,n4-highmem-8,No commitment,0.5617744
+Google,Spain,n4-standard-16,1 year,0.5394016
+Google,Spain,n4-standard-16,3 years,0.38530304
+Google,Spain,n4-standard-16,No commitment,0.856208
+Google,Spain,n4-standard-2,1 year,0.0674252
+Google,Spain,n4-standard-2,3 years,0.04816288
+Google,Spain,n4-standard-2,No commitment,0.107026
+Google,Spain,n4-standard-32,1 year,1.0788032
+Google,Spain,n4-standard-32,3 years,0.7706060800000001
+Google,Spain,n4-standard-32,No commitment,1.712416
+Google,Spain,n4-standard-4,1 year,0.1348504
+Google,Spain,n4-standard-4,3 years,0.09632576
+Google,Spain,n4-standard-4,No commitment,0.214052
+Google,Spain,n4-standard-8,1 year,0.2697008
+Google,Spain,n4-standard-8,3 years,0.19265152
+Google,Spain,n4-standard-8,No commitment,0.428104
+Google,UK,c4a-highcpu-16,1 year,0.455808
+Google,UK,c4a-highcpu-16,3 years,0.3109119999999999
+Google,UK,c4a-highcpu-16,No commitment,0.690912
+Google,UK,c4a-highcpu-2,1 year,0.056976
+Google,UK,c4a-highcpu-2,3 years,0.0388639999999999
+Google,UK,c4a-highcpu-2,No commitment,0.086364
+Google,UK,c4a-highcpu-32,1 year,0.911616
+Google,UK,c4a-highcpu-32,3 years,0.6218239999999999
+Google,UK,c4a-highcpu-32,No commitment,1.381824
+Google,UK,c4a-highcpu-4,1 year,0.113952
+Google,UK,c4a-highcpu-4,3 years,0.0777279999999999
+Google,UK,c4a-highcpu-4,No commitment,0.172728
+Google,UK,c4a-highcpu-8,1 year,0.227904
+Google,UK,c4a-highcpu-8,3 years,0.1554559999999999
+Google,UK,c4a-highcpu-8,No commitment,0.345456
+Google,UK,c4a-highmem-16,1 year,0.7085760000000001
+Google,UK,c4a-highmem-16,3 years,0.483808
+Google,UK,c4a-highmem-16,No commitment,1.075008
+Google,UK,c4a-highmem-2,1 year,0.088572
+Google,UK,c4a-highmem-2,3 years,0.060476
+Google,UK,c4a-highmem-2,No commitment,0.134376
+Google,UK,c4a-highmem-32,1 year,1.4171520000000002
+Google,UK,c4a-highmem-32,3 years,0.967616
+Google,UK,c4a-highmem-32,No commitment,2.150016
+Google,UK,c4a-highmem-4,1 year,0.177144
+Google,UK,c4a-highmem-4,3 years,0.120952
+Google,UK,c4a-highmem-4,No commitment,0.268752
+Google,UK,c4a-highmem-8,1 year,0.354288
+Google,UK,c4a-highmem-8,3 years,0.241904
+Google,UK,c4a-highmem-8,No commitment,0.537504
+Google,UK,c4a-standard-16,1 year,0.540064
+Google,UK,c4a-standard-16,3 years,0.368544
+Google,UK,c4a-standard-16,No commitment,0.818944
+Google,UK,c4a-standard-2,1 year,0.067508
+Google,UK,c4a-standard-2,3 years,0.046068
+Google,UK,c4a-standard-2,No commitment,0.102368
+Google,UK,c4a-standard-32,1 year,1.080128
+Google,UK,c4a-standard-32,3 years,0.7370880000000001
+Google,UK,c4a-standard-32,No commitment,1.637888
+Google,UK,c4a-standard-4,1 year,0.135016
+Google,UK,c4a-standard-4,3 years,0.092136
+Google,UK,c4a-standard-4,No commitment,0.204736
+Google,UK,c4a-standard-8,1 year,0.270032
+Google,UK,c4a-standard-8,3 years,0.184272
+Google,UK,c4a-standard-8,No commitment,0.409472
+Google,UK,n4-highcpu-16,1 year,0.4397664
+Google,UK,n4-highcpu-16,3 years,0.31412928
+Google,UK,n4-highcpu-16,No commitment,0.6980448
+Google,UK,n4-highcpu-2,1 year,0.0549708
+Google,UK,n4-highcpu-2,3 years,0.03926616
+Google,UK,n4-highcpu-2,No commitment,0.0872556
+Google,UK,n4-highcpu-32,1 year,0.8795328
+Google,UK,n4-highcpu-32,3 years,0.62825856
+Google,UK,n4-highcpu-32,No commitment,1.3960896
+Google,UK,n4-highcpu-4,1 year,0.1099416
+Google,UK,n4-highcpu-4,3 years,0.07853232
+Google,UK,n4-highcpu-4,No commitment,0.1745112
+Google,UK,n4-highcpu-8,1 year,0.2198832
+Google,UK,n4-highcpu-8,3 years,0.15706464
+Google,UK,n4-highcpu-8,No commitment,0.3490224
+Google,UK,n4-highmem-16,1 year,0.6838176
+Google,UK,n4-highmem-16,3 years,0.4884672
+Google,UK,n4-highmem-16,No commitment,1.0854624
+Google,UK,n4-highmem-2,1 year,0.0854772
+Google,UK,n4-highmem-2,3 years,0.0610584
+Google,UK,n4-highmem-2,No commitment,0.1356828
+Google,UK,n4-highmem-32,1 year,1.3676352
+Google,UK,n4-highmem-32,3 years,0.9769344
+Google,UK,n4-highmem-32,No commitment,2.1709248
+Google,UK,n4-highmem-4,1 year,0.1709544
+Google,UK,n4-highmem-4,3 years,0.1221168
+Google,UK,n4-highmem-4,No commitment,0.2713656
+Google,UK,n4-highmem-8,1 year,0.3419088
+Google,UK,n4-highmem-8,3 years,0.2442336
+Google,UK,n4-highmem-8,No commitment,0.5427312
+Google,UK,n4-standard-16,1 year,0.5211167999999999
+Google,UK,n4-standard-16,3 years,0.3722419199999999
+Google,UK,n4-standard-16,No commitment,0.827184
+Google,UK,n4-standard-2,1 year,0.0651395999999999
+Google,UK,n4-standard-2,3 years,0.0465302399999999
+Google,UK,n4-standard-2,No commitment,0.103398
+Google,UK,n4-standard-32,1 year,1.0422336
+Google,UK,n4-standard-32,3 years,0.7444838399999999
+Google,UK,n4-standard-32,No commitment,1.654368
+Google,UK,n4-standard-4,1 year,0.1302791999999999
+Google,UK,n4-standard-4,3 years,0.0930604799999999
+Google,UK,n4-standard-4,No commitment,0.206796
+Google,UK,n4-standard-8,1 year,0.2605583999999999
+Google,UK,n4-standard-8,3 years,0.1861209599999999
+Google,UK,n4-standard-8,No commitment,0.413592
+Google,US East,c4a-highcpu-16,1 year,0.39984
+Google,US East,c4a-highcpu-16,3 years,0.2728
+Google,US East,c4a-highcpu-16,No commitment,0.60608
+Google,US East,c4a-highcpu-2,1 year,0.04998
+Google,US East,c4a-highcpu-2,3 years,0.0341
+Google,US East,c4a-highcpu-2,No commitment,0.07576
+Google,US East,c4a-highcpu-32,1 year,0.79968
+Google,US East,c4a-highcpu-32,3 years,0.5456
+Google,US East,c4a-highcpu-32,No commitment,1.21216
+Google,US East,c4a-highcpu-4,1 year,0.09996
+Google,US East,c4a-highcpu-4,3 years,0.0682
+Google,US East,c4a-highcpu-4,No commitment,0.15152
+Google,US East,c4a-highcpu-8,1 year,0.19992
+Google,US East,c4a-highcpu-8,3 years,0.1364
+Google,US East,c4a-highcpu-8,No commitment,0.30304
+Google,US East,c4a-highmem-16,1 year,0.6215999999999999
+Google,US East,c4a-highmem-16,3 years,0.42448
+Google,US East,c4a-highmem-16,No commitment,0.94304
+Google,US East,c4a-highmem-2,1 year,0.0776999999999999
+Google,US East,c4a-highmem-2,3 years,0.05306
+Google,US East,c4a-highmem-2,No commitment,0.11788
+Google,US East,c4a-highmem-32,1 year,1.2432
+Google,US East,c4a-highmem-32,3 years,0.84896
+Google,US East,c4a-highmem-32,No commitment,1.88608
+Google,US East,c4a-highmem-4,1 year,0.1553999999999999
+Google,US East,c4a-highmem-4,3 years,0.10612
+Google,US East,c4a-highmem-4,No commitment,0.23576
+Google,US East,c4a-highmem-8,1 year,0.3107999999999999
+Google,US East,c4a-highmem-8,3 years,0.21224
+Google,US East,c4a-highmem-8,No commitment,0.47152
+Google,US East,c4a-standard-16,1 year,0.47376
+Google,US East,c4a-standard-16,3 years,0.32336
+Google,US East,c4a-standard-16,No commitment,0.7184
+Google,US East,c4a-standard-2,1 year,0.05922
+Google,US East,c4a-standard-2,3 years,0.04042
+Google,US East,c4a-standard-2,No commitment,0.0898
+Google,US East,c4a-standard-32,1 year,0.94752
+Google,US East,c4a-standard-32,3 years,0.64672
+Google,US East,c4a-standard-32,No commitment,1.4368
+Google,US East,c4a-standard-4,1 year,0.11844
+Google,US East,c4a-standard-4,3 years,0.08084
+Google,US East,c4a-standard-4,No commitment,0.1796
+Google,US East,c4a-standard-8,1 year,0.23688
+Google,US East,c4a-standard-8,3 years,0.16168
+Google,US East,c4a-standard-8,No commitment,0.3592
+Google,US East,n4-highcpu-16,1 year,0.38576
+Google,US East,n4-highcpu-16,3 years,0.275552
+Google,US East,n4-highcpu-16,No commitment,0.61232
+Google,US East,n4-highcpu-2,1 year,0.04822
+Google,US East,n4-highcpu-2,3 years,0.034444
+Google,US East,n4-highcpu-2,No commitment,0.07654
+Google,US East,n4-highcpu-32,1 year,0.77152
+Google,US East,n4-highcpu-32,3 years,0.551104
+Google,US East,n4-highcpu-32,No commitment,1.22464
+Google,US East,n4-highcpu-4,1 year,0.09644
+Google,US East,n4-highcpu-4,3 years,0.068888
+Google,US East,n4-highcpu-4,No commitment,0.15308
+Google,US East,n4-highcpu-8,1 year,0.19288
+Google,US East,n4-highcpu-8,3 years,0.137776
+Google,US East,n4-highcpu-8,No commitment,0.30616
+Google,US East,n4-highmem-16,1 year,0.5998399999999999
+Google,US East,n4-highmem-16,3 years,0.4284799999999999
+Google,US East,n4-highmem-16,No commitment,0.95216
+Google,US East,n4-highmem-2,1 year,0.0749799999999999
+Google,US East,n4-highmem-2,3 years,0.0535599999999999
+Google,US East,n4-highmem-2,No commitment,0.11902
+Google,US East,n4-highmem-32,1 year,1.19968
+Google,US East,n4-highmem-32,3 years,0.8569599999999999
+Google,US East,n4-highmem-32,No commitment,1.90432
+Google,US East,n4-highmem-4,1 year,0.1499599999999999
+Google,US East,n4-highmem-4,3 years,0.1071199999999999
+Google,US East,n4-highmem-4,No commitment,0.23804
+Google,US East,n4-highmem-8,1 year,0.2999199999999999
+Google,US East,n4-highmem-8,3 years,0.2142399999999999
+Google,US East,n4-highmem-8,No commitment,0.47608
+Google,US East,n4-standard-16,1 year,0.45712
+Google,US East,n4-standard-16,3 years,0.326528
+Google,US East,n4-standard-16,No commitment,0.7256
+Google,US East,n4-standard-2,1 year,0.05714
+Google,US East,n4-standard-2,3 years,0.040816
+Google,US East,n4-standard-2,No commitment,0.0907
+Google,US East,n4-standard-32,1 year,0.91424
+Google,US East,n4-standard-32,3 years,0.653056
+Google,US East,n4-standard-32,No commitment,1.4512
+Google,US East,n4-standard-4,1 year,0.11428
+Google,US East,n4-standard-4,3 years,0.081632
+Google,US East,n4-standard-4,No commitment,0.1814
+Google,US East,n4-standard-8,1 year,0.22856
+Google,US East,n4-standard-8,3 years,0.163264
+Google,US East,n4-standard-8,No commitment,0.3628

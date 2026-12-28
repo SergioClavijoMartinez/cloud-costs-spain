@@ -1,0 +1,44 @@
+name: monthly prices
+
+# github sometimes skips a scheduled run, so it tries three days
+# if the month is already saved the other two do nothing
+on:
+  schedule:
+    - cron: "23 4 2,3,4 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - id: month
+        run: |
+          file="data/history/$(date +%Y-%m).csv"
+          if [ -f "$file" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "done=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.month.outputs.done != 'yes'
+        with:
+          python-version: "3.12"
+      - name: download and calculate
+        if: steps.month.outputs.done != 'yes'
+        run: |
+          pip install -r requirements.txt
+          python src/01_download_prices.py
+          python src/02_google_prices.py
+          python src/03_prepare_tables.py
+          python src/04_run_sql.py
+          python src/07_save_history.py
+      - name: save only the history
+        if: steps.month.outputs.done != 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history
+          git diff --cached --quiet || git commit -m "Prices of $(date +%Y-%m)"
+          git pull --rebase --autostash origin main
+          git push

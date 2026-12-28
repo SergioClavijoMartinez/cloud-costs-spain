@@ -14,7 +14,7 @@ prices = pd.read_csv(BASE / "results" / "equal_servers.csv")
 keys = ["use_case", "chip", "vcpu", "memory_gb"]
 servers = prices[keys].drop_duplicates().reset_index(drop=True)
 servers.insert(0, "server_id", servers.index + 1)
-servers["server"] = (servers["use_case"] + " " + servers["vcpu"].astype(str) + " cores / "
+servers["server"] = (servers["use_case"] + " " + servers["vcpu"].astype(str) + " vCPU / "
                      + servers["memory_gb"].astype(str) + " GB")
 
 fact = prices.merge(servers, on=keys)[["server_id", "cloud", "place", "commitment", "machine", "usd_hour"]]

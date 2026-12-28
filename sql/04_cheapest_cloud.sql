@@ -1,5 +1,5 @@
 -- Question 1: which cloud is cheaper in Spain for the same server
--- Servers of 4 cores, the other sizes cost the same per core
+-- Servers of 4 vCPU, the other sizes cost the same per vCPU
 
 WITH ranking AS (
     SELECT use_case, chip, commitment, cloud, machine, usd_hour * 730 AS usd_month,

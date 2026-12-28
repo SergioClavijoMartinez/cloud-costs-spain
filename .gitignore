@@ -6,3 +6,4 @@ __pycache__/
 powerbi/*.pbip
 powerbi/*.Report/
 powerbi/*.SemanticModel/
+.pytest_cache/
