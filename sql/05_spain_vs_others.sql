@@ -1,5 +1,6 @@
 -- Question 2: is it more expensive to keep the servers in Spain
 -- Each server is compared with itself in the other places
+-- The + 0.0 at the end only avoids a "-0.0" after rounding
 
 WITH spain AS (
     SELECT cloud, machine, usd_hour AS usd_spain

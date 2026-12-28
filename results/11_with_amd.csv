@@ -1,0 +1,10 @@
+commitment,cloud,cheapest_machine,usd_month
+1 year,Google,n4d-standard-4,85.7
+1 year,Azure,Standard_D4as_v6,91.8
+1 year,AWS,m7i-flex.xlarge,103.1
+3 years,Azure,Standard_D4as_v6,59.1
+3 years,Google,n4d-standard-4,61.2
+3 years,AWS,m7i-flex.xlarge,70.7
+No commitment,Google,n4d-standard-4,136.0
+No commitment,Azure,Standard_D4as_v6,155.5
+No commitment,AWS,m7i-flex.xlarge,155.8

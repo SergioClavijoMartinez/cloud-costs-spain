@@ -45,6 +45,15 @@ def test_bill_of_the_company_calculated_again():
     assert (bill["start_usd_month"] - start).abs().max() < 1
 
 
+def test_no_cloud_always_wins_also_with_amd():
+    for name in ["04_cheapest_cloud", "11_with_amd"]:
+        t = result(name)
+        if "use_case" in t:
+            t = t[(t["use_case"] == "General") & (t["chip"] == "Intel")]
+        best = t.loc[t.groupby("commitment")["usd_month"].idxmin()].set_index("commitment")["cloud"]
+        assert best.to_dict() == {"No commitment": "Google", "1 year": "Google", "3 years": "Azure"}
+
+
 def test_what_if_never_goes_down_when_less_is_used():
     t = result("08_what_if").sort_values(["cloud", "used_pct"])
     assert (t.groupby("cloud")["saving_pct"].diff().dropna() <= 0).all()

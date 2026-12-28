@@ -2,7 +2,8 @@
 --   0  everything on all day, Intel servers, no commitment
 --   1  switch off what is not being used
 --   2  sign 1 year for what is always on
---   3  move the web servers to Arm chips
+--   3  move the web servers to Arm chips (in Google the bill goes up a bit,
+--      it is kept to see the difference between the clouds)
 
 WITH prices AS (
     SELECT cloud, use_case, vcpu,

@@ -1,5 +1,6 @@
-duckdb
-matplotlib
-openpyxl
-pandas
-pyyaml
+duckdb>=2.0,<3
+matplotlib>=3.11,<4
+openpyxl>=3.1,<4
+pandas>=3.0,<4
+pytest
+pyyaml>=6.0,<7
