@@ -50,7 +50,7 @@ def main():
     files = [f for f in sorted(HISTORY.glob("????-??.csv")) if f != path]
     last = pd.read_csv(files[-1]) if files else None
 
-    new = pd.read_csv(BASE / "results" / "equal_servers.csv")[[*KEYS, "usd_hour"]].sort_values(KEYS)
+    new = pd.read_csv(BASE / "results" / "equal_servers.csv")[[*KEYS, "usd_hour"]].sort_values(KEYS).round(6)
     bad = problems(new, last)
     if bad:
         sys.exit("Nothing saved:\n- " + "\n- ".join(bad))
